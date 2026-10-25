@@ -1,0 +1,90 @@
+{
+  "description": "Hulk",
+  "seed": 3105,
+  "image_description": "Hulk",
+  "context": "The Hulk is a superhero appearing in American comic books published by Marvel Comics. Created by writer Stan Lee and artist Jack Kirby, the character first appeared in the debut issue of The Incredible Hulk. In his comic book appearances, the character, who has dissociative identity disorder (DID), is primarily represented by the alter ego Hulk, an immense, green-skinned, hulking brute, possessing a limitless degree of physical strength, and the alter ego Dr. Robert Bruce Banner, a physically weak, socially withdrawn, and emotionally reserved physicist, both of whom typically resent each other. Lee stated that the Hulk's creation was inspired by a combination of Frankenstein and Dr. Jekyll and Mr. Hyde.",
+  "catchphrase": "Hulk smashes!",
+  "enriched_description": "Hulk, male, green-skinned, physically weak, immense, hulking brute",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\hulk\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\hulk\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\hulk\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Hulk, male, green-skinned, physically weak, immense, hulking brute",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Hulk, male, green-skinned, physically weak, immense, hulking brute. The character is an adult man.",
+  "special_attack": {
+    "name": "Hulk Smash",
+    "pose_description": "The Hulk swings a glowing green stone fist, the air rippling around the massive, muscular arm."
+  },
+  "special_moves": [
+    {
+      "name": "Fist of Rage",
+      "pose_description": "Banner transforms, gripping a massive stone fist, swinging it forward with explosive force."
+    },
+    {
+      "name": "Golem Rush",
+      "pose_description": "Green energy pulses from the character's hands, forming a rolling stone golem that hurtles forward at blinding speed."
+    },
+    {
+      "name": "Thunderclap Ascend",
+      "pose_description": "Banner raises both hands, summoning a thunderous explosion that propels him skyward with a deafening boom."
+    },
+    {
+      "name": "Crush Cataclysm",
+      "pose_description": "Banner stomps the ground, causing a shockwave to radiate outwards, while his boots transform into massive boulders."
+    }
+  ],
+  "particle": {
+    "noun": "Radioactive Dart",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\hulk\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Hulk Taco Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Hulk",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/31umw7.jpg"
+  },
+  "sounds": {
+    "query": "Hulk",
+    "files": [
+      "1_smash.wav",
+      "2_hulk-roar.wav"
+    ]
+  }
+}

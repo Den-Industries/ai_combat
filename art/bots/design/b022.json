@@ -1,0 +1,25 @@
+{
+  "face_hair": "Young adult man with a lean build, featuring a mod-style short haircut with a heavy fringe and a defiant, arrogant expression",
+  "outfit": "A navy blue button-down tactical tunic under a heavy dark parka-style ninja jacket with a high collar",
+  "props": "A heavy electric guitar modified into a bladed weapon with a silver metallic finish",
+  "palette": "Navy blue, white, and silver",
+  "motif": "A small glowing sun symbol around the hands, representing optimism and the 'Champagne Supernova'",
+  "songs": "Wonderwall (longing/support), Don't Look Back in Anger (regret/moving on), Champagne Supernova (psychedelic transition)",
+  "signature": "The mod-style parka jacket",
+  "logo": "none",
+  "id": "b022",
+  "group": "Oasis",
+  "en": "Oasis",
+  "seed": 30231,
+  "photos": [
+    "web_reference_0.png",
+    "web_reference_1.png",
+    "web_reference_2.png",
+    "web_reference_3.png"
+  ],
+  "seen": [
+    "The musicians wear dark or blue button-down shirts and jackets. They have short hair and hold electric guitars and a microphone.",
+    "The person in the foreground wears a white long-sleeved shirt with a red and black collar and black accents on the sleeves. He has short dark hair and holds a small silver object in his hands.",
+    "The musician wears a dark grey or black jacket and round glasses. He is bald and holds a dark-colored electric guitar."
+  ]
+}

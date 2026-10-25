@@ -1,0 +1,175 @@
+{
+  "description": "Iron man from marvel",
+  "seed": 3005,
+  "image_description": "Iron man from marvel",
+  "context": "Iron Man is a superhero appearing in American comic books published by Marvel Comics. Co-created by writer and editor Stan Lee, developed by scripter Larry Lieber, and designed by artists Don Heck and Jack Kirby, the character first appeared in Tales of Suspense #39 in 1962 and received his own title with Iron Man #1 in 1968. Shortly after his creation, Iron Man became a founding member of the superhero team the Avengers, alongside Thor, Ant-Man, the Wasp, and the Hulk.",
+  "catchphrase": "Riise to the miietal!",
+  "enriched_description": "Iron man from marvel, male",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\iron_man\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\iron_man\\web_reference_1.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Iron man from marvel, male",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Iron Man wears a red and gold suit with a helmet that covers his head, featuring a signature repulsor beam emitter.",
+  "face_covered": false,
+  "identity": "Iron man from marvel, male. The character is an adult man. Iron Man wears a red and gold suit with a helmet that covers his head, featuring a signature repulsor beam emitter.",
+  "special_attack": {
+    "name": "Arc Pulse Smash",
+    "pose_description": "Tony Stark stands firm, Arc Reactor emitting blue energy. He raises his left arm, a powerful blue pulse of energy forming at his fingertips, while his right arm remains at his side. The pulse crashes into the ground, sending shockwaves and a ring of blue sparks outward."
+  },
+  "special_moves": [
+    {
+      "name": "Repulsor Blast",
+      "pose_description": "Tony Stark focuses, then thrusts both arms forward, sending explosive energy blasts from repulsors."
+    },
+    {
+      "name": "Rapid Strike",
+      "pose_description": "Tony leaps forward, fists clenched, beams of energy erupt from his palms as he charges."
+    },
+    {
+      "name": "Boosted Leap",
+      "pose_description": "Tony powers up, legs straight, arms extended, launching high into the air with repulsor propulsion."
+    },
+    {
+      "name": "Ground Shock",
+      "pose_description": "Tony hurls a repulsor-powered hammer, then strikes the ground with both fists, shaking the earth."
+    }
+  ],
+  "particle": {
+    "noun": "Repulsor Beam",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "robotic",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\iron_man\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Iron Man from Marvel Avengers Video Game Trailer Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Iron%20man%20from%20marvel",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/339njr.jpg"
+  },
+  "sounds": {
+    "query": "Iron man from marvel",
+    "files": [
+      "1_maximum-pulse_vfQwHu8.wav",
+      "2_sorry-im-late-had-to-buy-a-company.wav",
+      "3_tell-me-this-isnt-a-kids-birthday-party.wav"
+    ]
+  },
+  "faces": [],
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "red",
+        "sleeves": "none"
+      },
+      {
+        "item": "pants",
+        "colour": "red",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "logo",
+        "colour": "white",
+        "where": "chest"
+      },
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      }
+    ],
+    "hair": "none none",
+    "shoes": "red",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a red suit jacket, a red pants, a white logo on the chest, a red tie on the chest, none none hair, red shoes.",
+    "accents": [
+      {
+        "colour": "white",
+        "item": "a small detail"
+      },
+      {
+        "colour": "red",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "white sleeves",
+      "white arms",
+      "white trousers",
+      "white legs",
+      "white belt",
+      "white shorts",
+      "red belt",
+      "red shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        72,
+        9,
+        19
+      ],
+      "lower": [
+        67,
+        10,
+        20
+      ],
+      "shoes": [
+        68,
+        9,
+        18
+      ],
+      "hair": "",
+      "accents": [
+        {
+          "item": "logo",
+          "colour": "white"
+        },
+        {
+          "item": "tie",
+          "colour": "red"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

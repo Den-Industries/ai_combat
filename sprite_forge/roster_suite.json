@@ -1,0 +1,14 @@
+[
+  {"slug": "spiderman", "description": "Spider-Man", "seed": 3101},
+  {"slug": "darth_vader", "description": "Darth Vader", "seed": 3102},
+  {"slug": "mario", "description": "Mario from Super Mario", "seed": 3103},
+  {"slug": "sonic", "description": "Sonic the Hedgehog", "seed": 3104},
+  {"slug": "hulk", "description": "Hulk", "seed": 3105},
+  {"slug": "wonder_woman", "description": "Wonder Woman", "seed": 3106},
+  {"slug": "shrek", "description": "Shrek", "seed": 3107},
+  {"slug": "homer", "description": "Homer Simpson", "seed": 3108},
+  {"slug": "einstein", "description": "Albert Einstein", "seed": 3109},
+  {"slug": "terminator", "description": "Terminator T-800", "seed": 3110},
+  {"slug": "goku", "description": "Goku from Dragon Ball", "seed": 3111},
+  {"slug": "cheburashka", "description": "Чебурашка", "seed": 3112}
+]

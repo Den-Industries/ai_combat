@@ -1,0 +1,55 @@
+# ---------- environments and third-party installs (rebuilt, not ours)
+zenv/
+tts_env/
+searxng_env/
+searxng_src/
+searxng_app/
+searxng.zip
+searxng/
+ComfyUI_windows_portable/
+sd-scripts/
+__pycache__/
+*.pyc
+.dl_done
+
+# ---------- model weights (downloaded, far too big for git)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+sprite_forge/cv_models/
+sprite_forge/tts_voices/
+
+# ---------- datasets and big inputs
+lora_dataset/
+pose_packs/
+
+# ---------- generated output
+_logs/
+*.log
+art/bots_final/
+art/bots_out/
+art/bots/design/*/
+pika_g/
+pika_h/
+pika_view/
+sprite_forge/_*/
+sprite_forge/_*.png
+sprite_forge/tts_test/
+sprite_forge/references/
+
+# characters: only what defines one (its plan and the approved reference), not the hundreds of drawn frames
+sprite_forge/characters/**
+!sprite_forge/characters/*/
+!sprite_forge/characters/*/plan.json
+!sprite_forge/characters/*/reference.png
+!sprite_forge/characters/*/reference_rgba.png
+
+# ---------- local and private
+.claude/settings.local.json
+*.docx
+.env
+*.key

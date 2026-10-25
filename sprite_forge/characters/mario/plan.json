@@ -1,0 +1,91 @@
+{
+  "description": "Mario from Super Mario",
+  "seed": 3103,
+  "image_description": "Mario from Super Mario",
+  "context": "Mario is a character created by Japanese video game designer Shigeru Miyamoto. He is the star of the Mario franchise, a recurring character in the Donkey Kong franchise, and the mascot of their owner, the Japanese company Nintendo. Mario is an Italian-American plumber who lives in the Mushroom Kingdom with his younger twin brother, Luigi. Their adventures generally involve rescuing Princess Peach from the villain Bowser while using power-ups that give them different abilities. Mario is distinguished by his large nose and mustache, overalls, red cap, and high-pitched, exaggerated Italian accent. Prior to being named Mario, the character was referred to as Ossan, Mr. Video, and Jumpman.",
+  "catchphrase": "It's time to save the princess!",
+  "enriched_description": "Mario from Super Mario, male, large nose, mustache, overalls, red cap",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\mario\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\mario\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\mario\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Mario from Super Mario, male, large nose, mustache, overalls, red cap",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Red cap, overalls, large nose, mustache, usually rescuing Princess Peach with power-ups.",
+  "face_covered": false,
+  "identity": "Mario from Super Mario, male, large nose, mustache, overalls, red cap. The character is an adult man. Red cap, overalls, large nose, mustache, usually rescuing Princess Peach with power-ups.",
+  "special_attack": {
+    "name": "Rescue Charge",
+    "pose_description": "Mario lunges forward, arms wide, a fiery Luigi in his right hand, protecting Princess Peach in his left as he charges towards Bowser."
+  },
+  "special_moves": [
+    {
+      "name": "Toad Toss",
+      "pose_description": "Mario throws a small green toad forward, launching it with a powerful arm swing."
+    },
+    {
+      "name": "Rocket Run",
+      "pose_description": "Mario crouches low, propelling himself forward in a burst of speed with both fists clenched."
+    },
+    {
+      "name": "Skyward Leap",
+      "pose_description": "Mario leaps into the air with both arms stretched high, a tiny Mario clone floating at his side."
+    },
+    {
+      "name": "Stomp Shock",
+      "pose_description": "Mario stands firm, stomping the ground with both feet to create a shockwave in the arena."
+    }
+  ],
+  "particle": {
+    "noun": "Mushroom",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\mario\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Drake alternative with Boo ghost from Super Mario (dark) Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Mario%20from%20Super%20Mario",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/4sjyf5.jpg"
+  },
+  "sounds": {
+    "query": "Mario from Super Mario",
+    "files": [
+      "1_super-mario-beedoo_F3cwLoe.wav",
+      "2_mario-coin-sound-effect.wav",
+      "3_super-mario-beedoo-normalized.wav"
+    ]
+  }
+}

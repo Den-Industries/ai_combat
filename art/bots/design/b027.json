@@ -1,0 +1,22 @@
+{
+  "ninja_base": "A hooded shinobi suit with a face-covering cowl, wrapped shozoku sleeves, a wide waist sash, forearm wraps, and tabi boots",
+  "band_twist": "The suit is made of matte black fabric with a red and black plaid pattern on the sash and forearm wraps, and a grey tactical jacket material for the hood and shoulder guards",
+  "face_hair": "Short dark hair completely hidden under a black baseball cap pulled low, no hair visible at all, light stubble, adult man, lean build",
+  "props": "A large katana whose blade is shaped like a stylized electric guitar neck, carried on the back",
+  "palette": "Black, red, and grey",
+  "motif": "Abstract jagged shards of glass floating around the hands",
+  "songs": "In the End (persistence and failure), Numb (emotional detachment), Crawling (internal struggle)",
+  "signature": "A red and black plaid pattern integrated into the gear",
+  "logo": "none",
+  "id": "b027",
+  "group": "Linkin Park",
+  "en": "Linkin Park",
+  "seed": 30286,
+  "photos": [
+    "web_reference_0.png"
+  ],
+  "seen": [
+    "The musicians wear casual clothing: a black t-shirt and light-colored pants, a red and black plaid shirt with black pants and a black cap, and a grey jacket with black pants and a black cap. They hold electric guitars and one person holds a microphone, while a spectator in the foreground holds a smartphone."
+  ],
+  "outfit": "a red and black plaid shinobi vest over a black tunic with cargo pockets, a wide red sash, black wraps on the forearms"
+}

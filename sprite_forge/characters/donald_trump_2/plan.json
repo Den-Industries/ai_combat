@@ -1,0 +1,211 @@
+{
+  "description": "Donald Trump",
+  "seed": 3006,
+  "image_description": "Donald Trump",
+  "context": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.",
+  "catchphrase": "You're playin' with fire!",
+  "enriched_description": "Donald Trump, male",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\donald_trump_2\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\donald_trump_2\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\donald_trump_2\\web_reference_2.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\donald_trump_2\\web_reference_3.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\donald_trump_2\\web_reference_4.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Donald Trump, male",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Donald Trump, male. The character is an adult man.",
+  "special_attack": {
+    "name": "Business Typhoon",
+    "pose_description": "Donald Trump raises both arms, each grasping a megaphone, spinning in a fierce whirlwind, launching gusts of golden dollar signs and megaphone-shaped whirlwinds."
+  },
+  "special_moves": [
+    {
+      "name": "Megaphone Toss",
+      "pose_description": "Trump raises a megaphone, arm extended forward, and shouts loudly, sending the megaphone gliding in an arc."
+    },
+    {
+      "name": "Bullhorn Charge",
+      "pose_description": "Trump grasps a bullhorn with both hands, chest out, and runs straight forward, the bullhorn emitting a deafening roar as he advances."
+    },
+    {
+      "name": "Dove Ascend",
+      "pose_description": "Trump raises both hands, and a pair of doves, symbolizing peace, rise up from his palms, soaring high above his head in a graceful arc."
+    },
+    {
+      "name": "Rock Slam",
+      "pose_description": "Trump lifts a giant stone fist from the ground, arm bent, and forcefully smashes it into the earth, sending shockwaves and rubble flying in all directions."
+    }
+  ],
+  "particle": {
+    "noun": "Mic Stand",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\donald_trump_2\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Donald Trump Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Donald%20Trump",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/o02wv.jpg"
+  },
+  "sounds": {
+    "query": "Donald Trump",
+    "files": [
+      "1_my-movie_lu1KTdg.wav",
+      "2_donald-trump-fake-news-sound-effect.wav",
+      "3_i_will_build_a_great_great_wall_on_our_southern_bo.wav"
+    ]
+  },
+  "look": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "blue",
+        "sleeves": "none"
+      },
+      {
+        "item": "tie",
+        "colour": "red",
+        "sleeves": ""
+      }
+    ],
+    "accessories": [
+      {
+        "item": "logo",
+        "colour": "red",
+        "where": "suit jacket"
+      },
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      },
+      {
+        "item": "pin",
+        "colour": "red",
+        "where": ""
+      }
+    ],
+    "hair": "blonde wavy",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 3
+  },
+  "faces": [],
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "blue",
+        "sleeves": "long"
+      },
+      {
+        "item": "pants",
+        "colour": "blue",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "logo",
+        "colour": "red",
+        "where": "chest"
+      },
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      }
+    ],
+    "hair": "blonde short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a blue suit jacket, a red tie, a red logo on the chest, a red tie on the chest, a red pin, blonde wavy hair, black shoes.",
+    "accents": [
+      {
+        "colour": "red",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "red sleeves",
+      "red arms",
+      "red trousers",
+      "red legs",
+      "red belt",
+      "red shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        19,
+        37,
+        86
+      ],
+      "lower": [
+        18,
+        34,
+        81
+      ],
+      "shoes": [
+        37,
+        53,
+        93
+      ],
+      "hair": "",
+      "accents": [
+        {
+          "item": "logo",
+          "colour": "red"
+        },
+        {
+          "item": "tie",
+          "colour": "red"
+        },
+        {
+          "item": "pin",
+          "colour": "red"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "description": "Homer Simpson",
+  "seed": 3108,
+  "image_description": "Homer Simpson",
+  "context": "Homer Jay Simpson is a fictional character and the main protagonist of the American animated sitcom The Simpsons. Part of the titular family, Homer made his television debut in the short \"Good Night\" on The Tracey Ullman Show on April 19, 1987. Cartoonist Matt Groening crafted and designed Homer while waiting in the lobby of James L. Brooks's office. Initially called to pitch a series of shorts based on his comic strip Life in Hell, Groening instead developed a new set of characters. After two years on The Tracey Ullman Show, the Simpson family received their own series, which premiered on Fox on December 17, 1989.",
+  "catchphrase": "Eat a doughnut, punk!",
+  "enriched_description": "Homer Simpson, male",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\homer\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\homer\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\homer\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Homer Simpson, male",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Homer Simpson is always drawn in a red shirt, blue pants, and yellow shoes, with white hair and a blue hat.",
+  "face_covered": false,
+  "identity": "Homer Simpson, male. The character is an adult man. Homer Simpson is always drawn in a red shirt, blue pants, and yellow shoes, with white hair and a blue hat.",
+  "special_attack": {
+    "name": "Donut Tornado",
+    "pose_description": "Homer spins wildly, throwing donuts that spiral into a whirling tornado of dough and frosting."
+  },
+  "special_moves": [
+    {
+      "name": "Donut Toss",
+      "pose_description": "Homer stands, arm back, megaphone aloft, launching a donut with a loud 'Doh!' The air fills with the sweet scent of doughnut."
+    },
+    {
+      "name": "Nuclear Krust",
+      "pose_description": "Homer charges forward, fist clenched, releasing a burst of nuclear energy in the form of a Krusty Burger flame"
+    },
+    {
+      "name": "Sky High Doodle",
+      "pose_description": "Homer leaps into the air, arm stretched up, drawing a silly face in the sky with a stream of jelly donuts"
+    },
+    {
+      "name": "Rockin' Roll",
+      "pose_description": "Homer kneels, arm outstretched, summoning a large, cartoonish stone fist that smashes the ground"
+    }
+  ],
+  "particle": {
+    "noun": "Beer Bottle",
+    "parts": "Bottle, glass, brown, cylindrical"
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\homer\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Homer Simpson&#039;s Back Fat Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Homer%20Simpson",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/2lhzmp.jpg"
+  },
+  "sounds": {
+    "query": "Homer",
+    "files": [
+      "1_ta-gueule_6iavH8Q.wav",
+      "2_homer-lets-the-barts-out.wav",
+      "3_c_nul_homer.wav"
+    ]
+  }
+}

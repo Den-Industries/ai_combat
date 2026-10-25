@@ -1,0 +1,91 @@
+{
+  "description": "Albert Einstein",
+  "seed": 3109,
+  "image_description": "Albert Einstein",
+  "context": "Albert Einstein was a German-born theoretical physicist best known for developing the theory of relativity. Einstein also made important contributions to quantum theory. His mass–energy equivalence formula E = mc2, which arises from special relativity, has been called \"the world's most famous equation\". He received the 1921 Nobel Prize in Physics for \"his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\".",
+  "catchphrase": "E=mc2, time to bend space!",
+  "enriched_description": "Albert Einstein, male",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\einstein\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\einstein\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\einstein\\web_reference_2.png"
+  ],
+  "shared_trait": "black and white, monochrome, grayscale",
+  "base_description": "Albert Einstein, male, black and white, monochrome, grayscale",
+  "monochrome": true,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "gray",
+    "top_item": "",
+    "bottom_color": "gray",
+    "bottom_item": "",
+    "footwear_color": "gray",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Albert Einstein, male, black and white, monochrome, grayscale. The character is an adult man.",
+  "special_attack": {
+    "name": "Mass Eruption",
+    "pose_description": "Albert Einstein stands firm, raising his left hand to conjure a massive stone fist, his right hand glowing with blue relativistic energy, while a ring of red flames encircles his feet."
+  },
+  "special_moves": [
+    {
+      "name": "Lightning Throw",
+      "pose_description": "Einstein hurls a crackling bolt of energy from his outstretched hand, leaving a trail of light in its wake."
+    },
+    {
+      "name": "Rushing Gravity",
+      "pose_description": "Einstein strides forward, his body enveloped in a swirling gravitational field that pulls everything toward him."
+    },
+    {
+      "name": "Quantum Leap",
+      "pose_description": "Einstein leaps high into the air, his form warping and distorting as he launches himself skyward."
+    },
+    {
+      "name": "Massive Impact",
+      "pose_description": "Einstein plants both feet firmly on the ground, his body radiating energy as he smashes the earth, creating a shockwave around him."
+    }
+  ],
+  "particle": {
+    "noun": "Einsteinium Particle",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\einstein\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "albert einstein quotes Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Albert%20Einstein",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/1y0w2b.jpg"
+  },
+  "sounds": {
+    "query": "Albert Einstein",
+    "files": [
+      "1_albert-einstein.wav",
+      "2_albert-einstein-nikola-tesla.wav",
+      "3_tmnt-albert-einstein.wav"
+    ]
+  }
+}

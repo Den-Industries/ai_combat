@@ -1,0 +1,91 @@
+{
+  "description": "Terminator T-800",
+  "seed": 3110,
+  "image_description": "Terminator T-800",
+  "context": "It is a cyborg, with a tough computer-controlled metal endoskeleton covered in living tissue.",
+  "catchphrase": "Tough meat, time to fight!",
+  "enriched_description": "Terminator T-800, metal endoskeleton, living tissue",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\terminator\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\terminator\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\terminator\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Terminator T-800, metal endoskeleton, living tissue",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Terminator T-800, metal endoskeleton, living tissue. The character is an adult man.",
+  "special_attack": {
+    "name": "Living Metal Slash",
+    "pose_description": "The T-800's metal arms extend and flex, slicing through the air with a blue electric glow, sparks flying as the living metal edges gleam menacingly."
+  },
+  "special_moves": [
+    {
+      "name": "Metal Grasp",
+      "pose_description": "The T-800 extends both metal arms forward, clasping invisible energy in his metallic hands."
+    },
+    {
+      "name": "Raging Charge",
+      "pose_description": "The T-800 hunches his shoulders, arms extended, chest thrust forward, low growl rumbling from his throat, muscles bulging."
+    },
+    {
+      "name": "Skyward Strike",
+      "pose_description": "The T-800 leaps high, both arms lifting a giant stone fist each, soaring into the air with a powerful roar."
+    },
+    {
+      "name": "Shaking Earth",
+      "pose_description": "The T-800 stomps one foot into the ground, both arms held wide, releasing a shockwave that rumbles the area."
+    }
+  ],
+  "particle": {
+    "noun": "Rebel Carbine",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "robotic",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\terminator\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Terminator Robot T-800 Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Terminator%20T-800",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/b1j5h.jpg"
+  },
+  "sounds": {
+    "query": "Terminator",
+    "files": [
+      "1_terminator.wav",
+      "2_ill-be-back_T7Tkygy.wav",
+      "3_terminator-2-sound.wav"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "face_hair": "Young man with a lean build, featuring long, wavy brown hair and a focused, poetic gaze",
+  "outfit": "A dark-colored, high-collared ninja tunic and matching trousers made of matte fabric, paired with dark tabi boots",
+  "props": "A katana whose hilt is shaped like a vintage microphone stand",
+  "palette": "Black, deep gold, and leather brown",
+  "motif": "A single gold lizard emblem on the chest, symbolizing the desert and the wild",
+  "songs": "Light My Fire (passion and desire), Riders on the Storm (isolation and fate), The End (destruction and rebirth)",
+  "signature": "Long, wavy hair paired with dark sunglasses",
+  "logo": "none",
+  "id": "b012",
+  "group": "The Doors",
+  "en": "The Doors",
+  "seed": 30132,
+  "photos": [
+    "web_reference_0.png",
+    "web_reference_1.png",
+    "web_reference_2.png",
+    "web_reference_3.png"
+  ],
+  "seen": [
+    "The musicians wear dark-colored jackets and shirts, with one person wearing dark sunglasses. They have long, wavy hair and are not holding any instruments or objects.",
+    "The four men wear dark or grey collared shirts and one person wears dark sunglasses. They have medium-length, wavy or straight hair and hold no instruments or objects.",
+    "The musicians wear light-colored shirts and trousers, with one wearing a white hat. They are playing a drum set and a guitar."
+  ]
+}

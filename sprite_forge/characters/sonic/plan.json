@@ -1,0 +1,89 @@
+{
+  "description": "Sonic the Hedgehog",
+  "seed": 3104,
+  "image_description": "Sonic the Hedgehog",
+  "context": "Sonic hedgehog protein (SHH) is a major signaling molecule of embryonic development in planulozoan animals, encoded by the SHH gene.",
+  "catchphrase": "SHH gonna SHH you up!",
+  "enriched_description": "Sonic the Hedgehog",
+  "nonhuman": true,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\sonic\\web_reference_0.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Sonic the Hedgehog",
+  "monochrome": false,
+  "spec": {
+    "gender": "none",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Sonic the Hedgehog.",
+  "special_attack": {
+    "name": "Spine Surge",
+    "pose_description": "Sonic crouches, fists aglow with emerald rings, launching twin green blasts into the air."
+  },
+  "special_moves": [
+    {
+      "name": "SHH Blast",
+      "pose_description": "Sonic stretches his arms wide, blue plasma beams erupting from each hand, slicing through the air."
+    },
+    {
+      "name": "Speed Charge",
+      "pose_description": "Sonic flexes his muscles, legs braced, charging forward with a flash of speed, sending shockwaves in his wake."
+    },
+    {
+      "name": "Sky Leap",
+      "pose_description": "Sonic arches his back, arms stretched above his head, launching high into the air with a massive sonic boom."
+    },
+    {
+      "name": "Groundquake",
+      "pose_description": "Sonic claps his hands, sending shockwaves rippling outward, kicking up dust and debris in every direction."
+    }
+  ],
+  "particle": {
+    "noun": "Emerald",
+    "parts": "Emerald, gemstone, green, cylindrical, faceted"
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\sonic\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Sonic The Hedgehog Approves Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Sonic%20the%20Hedgehog",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/l429k.jpg"
+  },
+  "sounds": {
+    "query": "Sonic",
+    "files": [
+      "1_26f8b9_sonic_ring_sound_effect.wav",
+      "2_oh_no_1.wav",
+      "3_sonic-exe-scream.wav"
+    ]
+  }
+}

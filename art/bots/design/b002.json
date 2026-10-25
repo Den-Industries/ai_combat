@@ -1,0 +1,25 @@
+{
+  "face_hair": "lean build, middle-aged with sharp features and medium-length shaggy brown hair",
+  "outfit": "dark-colored ninja suit made of suit-jacket material, featuring a dark vest and a purple patterned scarf",
+  "props": "an electric guitar modified into a bladed weapon",
+  "palette": "black, deep purple, red",
+  "motif": "a shattered heart symbol on the chest",
+  "songs": "Satisfaction (frustration with consumerism), Paint It Black (grief and darkness), Sympathy for the Devil (temptation and evil)",
+  "signature": "the purple patterned scarf",
+  "logo": "a tongue",
+  "id": "b002",
+  "group": "The Rolling Stones",
+  "en": "The Rolling Stones",
+  "seed": 30028,
+  "photos": [
+    "web_reference_0.png",
+    "web_reference_1.png",
+    "web_reference_2.png",
+    "web_reference_3.png"
+  ],
+  "seen": [
+    "The musicians wear dark trousers and tops in shades of purple, black, and green, with one wearing a patterned scarf and another a small hat. They have brown or grey hair and hold electric guitars and drumsticks.",
+    "The men wear white shirts with dark ties and dark vests. They have short, styled hair and hold no instruments or objects.",
+    "The musicians wear dark-colored suits and jackets, with one wearing a light-colored long-sleeved shirt. They have medium-length, shaggy hairstyles and hold bottles."
+  ]
+}

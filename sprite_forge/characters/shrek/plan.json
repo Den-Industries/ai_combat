@@ -1,0 +1,89 @@
+{
+  "description": "Shrek",
+  "seed": 3107,
+  "image_description": "Shrek",
+  "context": "Shrek is a 2001 American animated fantasy comedy film directed by Andrew Adamson and Vicky Jenson, and written by Ted Elliott, Terry Rossio, Joe Stillman, and Roger S. H. Schulman, loosely based on the 1990 children's picture book Shrek! by William Steig. It is the first installment in the Shrek film series, and stars Mike Myers, Eddie Murphy, Cameron Diaz and John Lithgow. In the film, an embittered ogre named Shrek finds his home in the swamp overrun by fairy tale creatures banished by the obsessive ruler Lord Farquaad (Lithgow). With the help of Donkey (Murphy), Shrek makes a pact with Farquaad to rescue Princess Fiona (Diaz) in exchange for regaining control of his swamp.",
+  "catchphrase": "Fairy tales are stupid, let's fight!",
+  "enriched_description": "Shrek, ogre",
+  "nonhuman": true,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\shrek\\web_reference_0.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Shrek, ogre",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Green skin, pointy ears, brown hair, signature prop is a donkey.",
+  "face_covered": false,
+  "identity": "Shrek, ogre. Green skin, pointy ears, brown hair, signature prop is a donkey.",
+  "special_attack": {
+    "name": "Swampy Slam",
+    "pose_description": "Shrek raises his massive green arms, each clutching a giant swamp leaf, and brings them down with force, creating a wave of murky green water."
+  },
+  "special_moves": [
+    {
+      "name": "Fart Fog Cannon",
+      "pose_description": "Shrek raises his left arm, gripping a pointy green tube. He lets out a loud fart, thick fog billowing from his body."
+    },
+    {
+      "name": "Donkey Dash",
+      "pose_description": "Shrek grabs Donkey by the tail and charges forward, the donkey's hind legs swinging wildly."
+    },
+    {
+      "name": "Puff Up and Swoop",
+      "pose_description": "Shrek expands his body, raising his arms wide as he soars upwards, a small whirlwind forming around him."
+    },
+    {
+      "name": "Stomp of the Swamp",
+      "pose_description": "Shrek plants his feet, cracking the ground as he thrusts his fists into the earth, sending a shockwave outwards."
+    }
+  ],
+  "particle": {
+    "noun": "Shovel",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "monstrous",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\shrek\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Shrek running GIF Template meme",
+    "page": "https://imgflip.com/memesearch?q=Shrek",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/2/5cxb8b.jpg"
+  },
+  "sounds": {
+    "query": "Shrek",
+    "files": [
+      "1_shrek-oh-hello-there_nhnoZHY.wav",
+      "2_shrek-oh-hello-there.wav",
+      "3_somebodycena.wav"
+    ]
+  }
+}

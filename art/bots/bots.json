@@ -1,0 +1,654 @@
+[
+ {
+  "id": "b001",
+  "name": "The Beatles ninja",
+  "group": "The Beatles",
+  "seed": 30000,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, slim man in a narrow black suit-like shinobi outfit, neat mop-top fringe, clever mischievous eyes, holding a small notebook of ideas",
+  "en": "The Beatles"
+ },
+ {
+  "id": "b002",
+  "name": "The Rolling Stones ninja",
+  "group": "The Rolling Stones",
+  "seed": 30028,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, cocky dark-haired man with light stubble, black leather jacket over shinobi gear, a cigarette behind the ear, insolent grin",
+  "en": "The Rolling Stones"
+ },
+ {
+  "id": "b003",
+  "name": "Queen ninja",
+  "group": "Queen",
+  "seed": 30022,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, aristocratic man with a small crown tilted on his head, velvet jacket, many rings, theatrical cape, proud upright posture",
+  "en": "Queen"
+ },
+ {
+  "id": "b004",
+  "name": "Led Zeppelin ninja",
+  "group": "Led Zeppelin",
+  "seed": 30033,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, towering long-haired man with an unbuttoned shirt and a celtic amulet, stormy sky and drifting golden dust around him",
+  "en": "Led Zeppelin"
+ },
+ {
+  "id": "b005",
+  "name": "Pink Floyd ninja",
+  "group": "Pink Floyd",
+  "seed": 30044,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, thin detached man dressed in black, eyes of two different colors, a brick wall behind him and a rainbow beam of light",
+  "en": "Pink Floyd"
+ },
+ {
+  "id": "b006",
+  "name": "AC/DC ninja",
+  "group": "AC/DC",
+  "seed": 30055,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, stocky rebellious schoolboy in short shorts, loosened tie and a schoolboy cap, sparks flying, ready-to-brawl stance",
+  "en": "AC/DC"
+ },
+ {
+  "id": "b007",
+  "name": "Metallica ninja",
+  "group": "Metallica",
+  "seed": 30066,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, grim long-haired metalhead in a black t-shirt and leather wristbands, lightning and heavy air around him",
+  "en": "Metallica"
+ },
+ {
+  "id": "b008",
+  "name": "Nirvana ninja",
+  "group": "Nirvana",
+  "seed": 30146,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, scruffy blond man in a cardigan, ripped jeans and dirty sneakers, tired sad eyes",
+  "en": "Nirvana"
+ },
+ {
+  "id": "b009",
+  "name": "U2 ninja",
+  "group": "U2",
+  "seed": 30128,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, serious man in a black jacket, short haircut, statesman-like look, flags and a sunrise behind him",
+  "en": "U2"
+ },
+ {
+  "id": "b010",
+  "name": "Guns N' Roses ninja",
+  "group": "Guns N' Roses",
+  "seed": 30099,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, shaggy rebel in a biker jacket and bandana, holding a rose and a bottle, dangerous smile",
+  "en": "Guns N' Roses"
+ },
+ {
+  "id": "b011",
+  "name": "The Who ninja",
+  "group": "The Who",
+  "seed": 30179,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, sharp young man in a target-pattern t-shirt and a mod jacket, clenched fists, furious energy",
+  "en": "The Who"
+ },
+ {
+  "id": "b012",
+  "name": "The Doors ninja",
+  "group": "The Doors",
+  "seed": 30132,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, dark handsome man in a long leather coat, languid poet's gaze, a smoky night club behind him",
+  "en": "The Doors"
+ },
+ {
+  "id": "b013",
+  "name": "Eagles ninja",
+  "group": "Eagles",
+  "seed": 30132,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, calm cowboy in a denim jacket holding an eagle feather, desert, highway and sunset behind him",
+  "en": "Eagles"
+ },
+ {
+  "id": "b014",
+  "name": "Black Sabbath ninja",
+  "group": "Black Sabbath",
+  "seed": 30143,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, gloomy bearded sorcerer in a black cloak, cross pendant and rings, heavy stare",
+  "en": "Black Sabbath"
+ },
+ {
+  "id": "b015",
+  "name": "Deep Purple ninja",
+  "group": "Deep Purple",
+  "seed": 30154,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, elegant man in a purple suit, smoke around him, half gentleman and half demon",
+  "en": "Deep Purple"
+ },
+ {
+  "id": "b016",
+  "name": "Iron Maiden ninja",
+  "group": "Iron Maiden",
+  "seed": 30165,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, warrior in leather armor with a skull mask and a spear, a monstrous zombie shadow and a steel sunset behind him",
+  "en": "Iron Maiden"
+ },
+ {
+  "id": "b017",
+  "name": "Aerosmith ninja",
+  "group": "Aerosmith",
+  "seed": 30176,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, skinny shaggy man with a huge grin, colorful scarf and leather trousers, cheerful little demon",
+  "en": "Aerosmith"
+ },
+ {
+  "id": "b018",
+  "name": "Bon Jovi ninja",
+  "group": "Bon Jovi",
+  "seed": 30187,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, well-groomed handsome man with lush voluminous hair, denim jacket, million-dollar smile, rain around him",
+  "en": "Bon Jovi"
+ },
+ {
+  "id": "b019",
+  "name": "Red Hot Chili Peppers ninja",
+  "group": "Red Hot Chili Peppers",
+  "seed": 30198,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, shirtless man in shorts with tattoos, wide grin, california beach and chili peppers motif",
+  "en": "Red Hot Chili Peppers"
+ },
+ {
+  "id": "b020",
+  "name": "Radiohead ninja",
+  "group": "Radiohead",
+  "seed": 30226,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, pale thin man in a grey sweater, absent stare, digital rain and anxiety around him",
+  "en": "Radiohead"
+ },
+ {
+  "id": "b021",
+  "name": "Coldplay ninja",
+  "group": "Coldplay",
+  "seed": 30260,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, gentle man in a multicolored jacket with glowing wristbands, kind eyes, confetti of light",
+  "en": "Coldplay"
+ },
+ {
+  "id": "b022",
+  "name": "Oasis ninja",
+  "group": "Oasis",
+  "seed": 30231,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, arrogant britpop man in a parka with a cigarette and a cocky smirk, rainy gloomy city behind him",
+  "en": "Oasis"
+ },
+ {
+  "id": "b023",
+  "name": "The Clash ninja",
+  "group": "The Clash",
+  "seed": 30242,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, political punk in a studded leather jacket with patches and nails and a flat cap, holding a hopeful protest poster",
+  "en": "The Clash"
+ },
+ {
+  "id": "b024",
+  "name": "Ramones ninja",
+  "group": "Ramones",
+  "seed": 30253,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, lanky punk in a leather jacket, ripped jeans and sneakers, bowl-cut fringe, quick smile",
+  "en": "Ramones"
+ },
+ {
+  "id": "b025",
+  "name": "Sex Pistols ninja",
+  "group": "Sex Pistols",
+  "seed": 30264,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, anarchist with safety pins, a mohawk and a torn t-shirt, contemptuous grimace, chaos around him",
+  "en": "Sex Pistols"
+ },
+ {
+  "id": "b026",
+  "name": "Green Day ninja",
+  "group": "Green Day",
+  "seed": 30275,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, dyed-blond punk in a loose tie and a black shirt, a grown teenager who refuses to grow up",
+  "en": "Green Day"
+ },
+ {
+  "id": "b027",
+  "name": "Linkin Park ninja",
+  "group": "Linkin Park",
+  "seed": 30358,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, man in a hoodie with tired eyes, digital noise around him, inner struggle",
+  "en": "Linkin Park"
+ },
+ {
+  "id": "b028",
+  "name": "System of a Down ninja",
+  "group": "System of a Down",
+  "seed": 30297,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, nervous metalhead in a strange mask and a military jacket, crazy but aware gaze",
+  "en": "System of a Down"
+ },
+ {
+  "id": "b029",
+  "name": "Slipknot ninja",
+  "group": "Slipknot",
+  "seed": 30308,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, figure in a jumpsuit and a creepy mask, nine faint shadows behind him, ritual circle on the ground",
+  "en": "Slipknot"
+ },
+ {
+  "id": "b030",
+  "name": "Korn ninja",
+  "group": "Korn",
+  "seed": 30319,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, gloomy young man in a sports tracksuit and sneakers, broken stare, heavy air around him",
+  "en": "Korn"
+ },
+ {
+  "id": "b031",
+  "name": "Rammstein ninja",
+  "group": "Rammstein",
+  "seed": 30330,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, tall muscular man in black holding a flamethrower, stern face, a pyrotechnic engineer and an ancient god at once",
+  "en": "Rammstein"
+ },
+ {
+  "id": "b032",
+  "name": "Scorpions ninja",
+  "group": "Scorpions",
+  "seed": 30381,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, long-haired man in leather, wind of change in his eyes, a night highway behind him, scorpion tail motif",
+  "en": "Scorpions"
+ },
+ {
+  "id": "b033",
+  "name": "The Prodigy ninja",
+  "group": "The Prodigy",
+  "seed": 30352,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, bald shaven-headed raver in a tracksuit, serious face, punk energy, neon lights and a crowd",
+  "en": "The Prodigy"
+ },
+ {
+  "id": "b034",
+  "name": "The Chemical Brothers ninja",
+  "group": "The Chemical Brothers",
+  "seed": 30403,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, man in a lab-technician style jacket, neon glow and a dance explosion of light around him",
+  "en": "The Chemical Brothers"
+ },
+ {
+  "id": "b035",
+  "name": "Massive Attack ninja",
+  "group": "Massive Attack",
+  "seed": 30374,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, gloomy man in a dark hooded long coat, night-city gaze, rain and grey high-rise blocks",
+  "en": "Massive Attack"
+ },
+ {
+  "id": "b036",
+  "name": "Daft Punk ninja",
+  "group": "Daft Punk",
+  "seed": 30385,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, figure in a futuristic chrome helmet, gloves and a strict suit, silent, operating a small robot",
+  "en": "Daft Punk"
+ },
+ {
+  "id": "b037",
+  "name": "Kraftwerk ninja",
+  "group": "Kraftwerk",
+  "seed": 30396,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, impeccably dressed man in a shirt and tie like a retro-futuristic engineer, mannequin-like pose, retro synthesizer panels",
+  "en": "Kraftwerk"
+ },
+ {
+  "id": "b038",
+  "name": "Depeche Mode ninja",
+  "group": "Depeche Mode",
+  "seed": 30407,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, pale elegant man in a black suit, sad eyes, blue-grey light and a cathedral shadow",
+  "en": "Depeche Mode"
+ },
+ {
+  "id": "b039",
+  "name": "The Cure ninja",
+  "group": "The Cure",
+  "seed": 30435,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, pale gothic man with messy black hair, smeared red lipstick, black coat, romantic and gloomy",
+  "en": "The Cure"
+ },
+ {
+  "id": "b040",
+  "name": "Joy Division ninja",
+  "group": "Joy Division",
+  "seed": 30429,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, thin detached man in a grey overcoat, absent gaze, cold city, black-and-white emptiness",
+  "en": "Joy Division"
+ },
+ {
+  "id": "b041",
+  "name": "New Order ninja",
+  "group": "New Order",
+  "seed": 30457,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, gothic man now in a light sport jacket, caught in motion as if he escaped and became lighter",
+  "en": "New Order"
+ },
+ {
+  "id": "b042",
+  "name": "Duran Duran ninja",
+  "group": "Duran Duran",
+  "seed": 30491,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, groomed new-romantic man in a suit with eyeliner and styled hair, a yacht, neon and the eighties behind him",
+  "en": "Duran Duran"
+ },
+ {
+  "id": "b043",
+  "name": "The Smiths ninja",
+  "group": "The Smiths",
+  "seed": 30531,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, sad young man with a hearing aid holding flowers and a book of poetry, offended-at-the-world gaze",
+  "en": "The Smiths"
+ },
+ {
+  "id": "b044",
+  "name": "The Police ninja",
+  "group": "The Police",
+  "seed": 30508,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, blond man in a white t-shirt and black trousers, calm confidence, looks like a policeman who became a star",
+  "en": "The Police"
+ },
+ {
+  "id": "b045",
+  "name": "Dire Straits ninja",
+  "group": "Dire Straits",
+  "seed": 30501,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, calm bearded man in a denim shirt with a cigarette, night city and coolness around him",
+  "en": "Dire Straits"
+ },
+ {
+  "id": "b046",
+  "name": "Genesis ninja",
+  "group": "Genesis",
+  "seed": 30495,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, intelligent man in a suit with theatrical face paint, clever gaze, a feeling of a stage play",
+  "en": "Genesis"
+ },
+ {
+  "id": "b047",
+  "name": "Yes ninja",
+  "group": "Yes",
+  "seed": 30506,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, long-haired philosopher in a colorful cloak holding a star map, cosmos and fantasy around him",
+  "en": "Yes"
+ },
+ {
+  "id": "b048",
+  "name": "Kiss ninja",
+  "group": "Kiss",
+  "seed": 30517,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, stage-monster ninja in black and silver face paint, studded leather, platform boots, a demon-star-cat-spaceman mix in one figure",
+  "en": "Kiss"
+ },
+ {
+  "id": "b049",
+  "name": "Van Halen ninja",
+  "group": "Van Halen",
+  "seed": 30597,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, smiling man in a bright shirt caught mid-jump, sun and drive, striped pattern accents",
+  "en": "Van Halen"
+ },
+ {
+  "id": "b050",
+  "name": "Mötley Crüe ninja",
+  "group": "Mötley Crüe",
+  "seed": 30608,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, glam-metal man with hairspray, mascara and glossy hair, leather trousers, a pirate-star mix, chaos",
+  "en": "Mötley Crüe"
+ },
+ {
+  "id": "b051",
+  "name": "Def Leppard ninja",
+  "group": "Def Leppard",
+  "seed": 30550,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, handsome man in a ripped t-shirt and jeans with a single earring, stadium crowd behind him",
+  "en": "Def Leppard"
+ },
+ {
+  "id": "b052",
+  "name": "Motörhead ninja",
+  "group": "Motörhead",
+  "seed": 30578,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, bearded biker in a leather jacket holding a whiskey bottle, a fang, motorcycles roar behind him",
+  "en": "Motörhead"
+ },
+ {
+  "id": "b053",
+  "name": "Judas Priest ninja",
+  "group": "Judas Priest",
+  "seed": 30572,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, stern leather-clad metalhead with spikes and studs, a motorcycle, a high priest of metal",
+  "en": "Judas Priest"
+ },
+ {
+  "id": "b054",
+  "name": "Pantera ninja",
+  "group": "Pantera",
+  "seed": 30600,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, big Texan in a cowboy hat and a bandana holding a beer, meat and metal attitude",
+  "en": "Pantera"
+ },
+ {
+  "id": "b055",
+  "name": "Megadeth ninja",
+  "group": "Megadeth",
+  "seed": 30611,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, smart angry shaggy metalhead with a folded political newspaper in his hand, quick sharp gaze",
+  "en": "Megadeth"
+ },
+ {
+  "id": "b056",
+  "name": "Slayer ninja",
+  "group": "Slayer",
+  "seed": 30605,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, grim demon-like man in spiked leather armor, hellfire behind him, herald of the apocalypse",
+  "en": "Slayer"
+ },
+ {
+  "id": "b057",
+  "name": "Anthrax ninja",
+  "group": "Anthrax",
+  "seed": 30616,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, cheerful metalhead in sneakers, shorts and a comic-book t-shirt, thrash and punk humor",
+  "en": "Anthrax"
+ },
+ {
+  "id": "b058",
+  "name": "Tool ninja",
+  "group": "Tool",
+  "seed": 30667,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, mysterious thin man with a painted third eye on the forehead, dark hoodie robe, spirals, sacred geometry and occult symbols",
+  "en": "Tool"
+ },
+ {
+  "id": "b059",
+  "name": "Rage Against the Machine ninja",
+  "group": "Rage Against the Machine",
+  "seed": 30655,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, muscular man in a cap and a face mask holding a megaphone, a revolutionary, posters and smoke around him",
+  "en": "Rage Against the Machine"
+ },
+ {
+  "id": "b060",
+  "name": "Soundgarden ninja",
+  "group": "Soundgarden",
+  "seed": 30649,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, gloomy long-haired grunge man in a flannel shirt, heavy stare like a thunderstorm",
+  "en": "Soundgarden"
+ },
+ {
+  "id": "b061",
+  "name": "Pearl Jam ninja",
+  "group": "Pearl Jam",
+  "seed": 30707,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, serious man in a denim jacket and canvas sneakers, the conscience of the nineties, calm determination",
+  "en": "Pearl Jam"
+ },
+ {
+  "id": "b062",
+  "name": "Alice in Chains ninja",
+  "group": "Alice in Chains",
+  "seed": 30688,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, pale grunge man with dark circles under his eyes, chains and flannel, pain and fog around him",
+  "en": "Alice in Chains"
+ },
+ {
+  "id": "b063",
+  "name": "Foo Fighters ninja",
+  "group": "Foo Fighters",
+  "seed": 30722,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, smiling grey-haired leader in a t-shirt and sneakers, a kind leader of a big crew, warm light",
+  "en": "Foo Fighters"
+ },
+ {
+  "id": "b064",
+  "name": "The Offspring ninja",
+  "group": "The Offspring",
+  "seed": 30805,
+  "desc": "young adult ninja, shinobi gear: forehead protector, wrapped bandages, kunai pouch, punk man in glasses with a smirk, a cheerful californian hooligan, skate-park vibe",
+  "en": "The Offspring"
+ },
+ {
+  "id": "b065",
+  "name": "Skrillex ninja",
+  "group": "Skrillex",
+  "en": "Skrillex",
+  "seed": 30704,
+  "desc": "",
+  "solo": true
+ },
+ {
+  "id": "b066",
+  "name": "Abney Park ninja",
+  "group": "Abney Park",
+  "en": "Abney Park",
+  "seed": 30715,
+  "desc": ""
+ },
+ {
+  "id": "b067",
+  "name": "Kino ninja",
+  "group": "Кино",
+  "en": "Kino",
+  "seed": 30805,
+  "desc": ""
+ },
+ {
+  "id": "b068",
+  "name": "Korol i Shut ninja",
+  "group": "Король и Шут",
+  "en": "Korol i Shut",
+  "seed": 30737,
+  "desc": ""
+ },
+ {
+  "id": "b069",
+  "name": "Grazhdanskaya Oborona ninja",
+  "group": "Гражданская оборона",
+  "en": "Grazhdanskaya Oborona",
+  "seed": 30779,
+  "desc": ""
+ },
+ {
+  "id": "b070",
+  "name": "Agata Kristi ninja",
+  "group": "Агата Кристи",
+  "en": "Agata Kristi",
+  "seed": 30790,
+  "desc": ""
+ },
+ {
+  "id": "b071",
+  "name": "Eminem ninja",
+  "group": "Eminem",
+  "en": "Eminem",
+  "seed": 30770,
+  "desc": "",
+  "solo": true
+ },
+ {
+  "id": "b072",
+  "name": "Rob Zombie ninja",
+  "group": "Rob Zombie",
+  "en": "Rob Zombie",
+  "seed": 30781,
+  "desc": "",
+  "solo": true
+ },
+ {
+  "id": "b073",
+  "name": "Type O Negative ninja",
+  "group": "Type O Negative",
+  "en": "Type O Negative",
+  "seed": 30792,
+  "desc": ""
+ },
+ {
+  "id": "b074",
+  "name": "Disturbed ninja",
+  "group": "Disturbed",
+  "en": "Disturbed",
+  "seed": 30803,
+  "desc": ""
+ },
+ {
+  "id": "b075",
+  "name": "Dropkick Murphys ninja",
+  "group": "Dropkick Murphys",
+  "en": "Dropkick Murphys",
+  "seed": 30814,
+  "desc": ""
+ },
+ {
+  "id": "b076",
+  "name": "Ozzy Osbourne ninja",
+  "group": "Ozzy Osbourne",
+  "en": "Ozzy Osbourne",
+  "seed": 30825,
+  "desc": "",
+  "solo": true
+ },
+ {
+  "id": "b077",
+  "name": "ZZ Top ninja",
+  "group": "ZZ Top",
+  "en": "ZZ Top",
+  "seed": 30836,
+  "desc": ""
+ },
+ {
+  "id": "b078",
+  "name": "Twisted Sister ninja",
+  "group": "Twisted Sister",
+  "en": "Twisted Sister",
+  "seed": 30847,
+  "desc": ""
+ },
+ {
+  "id": "b079",
+  "name": "The HU ninja",
+  "group": "The HU",
+  "en": "The HU",
+  "seed": 30898,
+  "desc": ""
+ },
+ {
+  "id": "b080",
+  "name": "Static-X ninja",
+  "group": "Static-X",
+  "en": "Static-X",
+  "seed": 30869,
+  "desc": ""
+ },
+ {
+  "id": "b081",
+  "name": "Skillet ninja",
+  "group": "Skillet",
+  "en": "Skillet",
+  "seed": 30880,
+  "desc": ""
+ }
+]

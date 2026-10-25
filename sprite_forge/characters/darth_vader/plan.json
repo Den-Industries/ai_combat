@@ -1,0 +1,89 @@
+{
+  "description": "Darth Vader",
+  "seed": 3102,
+  "image_description": "Darth Vader",
+  "context": "Darth Vader is a fictional character in the Star Wars franchise. He first appeared in the original Star Wars film (1977) and its novelization (1976). He is a leader of the Galactic Empire, and is one of the two major villains in the original film trilogy. In the prequel trilogy, he transforms from the Jedi Knight Anakin Skywalker into the Sith Lord Darth Vader. His metamorphosis begins when he is lured to the dark side of the Force by Chancellor Palpatine, who later becomes the Galactic Emperor. After a lightsaber battle with his former mentor Obi-Wan Kenobi, Vader is severely injured and is transformed into a cyborg. He serves Palpatine for over two decades, hunting down the remaining Jedi and attempting to crush the Rebel Alliance. When Palpatine tries to kill Vader's son, Luke Skywalker, Vader turns against Palpatine and kills him. Vader is the husband of Padmé Amidala, the father of Luke and his twin sister Leia Organa, and the maternal grandfather of Ben Solo.",
+  "catchphrase": "I am your destiny, now face me!",
+  "enriched_description": "Darth Vader, male, cyborg",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\darth_vader\\web_reference_0.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Darth Vader, male, cyborg",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": true,
+  "identity": "Darth Vader, male, cyborg. The character is an adult man.",
+  "special_attack": {
+    "name": "Breath of Death",
+    "pose_description": "Vader raises both mechanical arms, and a torrent of crimson blade-shaped energy slices through the air, trailing red and blue plasma arcs."
+  },
+  "special_moves": [
+    {
+      "name": "Shadow Strike",
+      "pose_description": "Vader unsheathes his lightsaber, blade crackling, and slashes forward, dark energy slicing through the air."
+    },
+    {
+      "name": "Lunging Shadow",
+      "pose_description": "Vader suddenly bends forward, lightsaber at the ready, leaping with a low, powerful rush."
+    },
+    {
+      "name": "Ascent of Darkness",
+      "pose_description": "Vader raises both hands, lightsaber spinning, launching himself into the air with a burst of jetpack power."
+    },
+    {
+      "name": "Crushing Ground",
+      "pose_description": "Vader slams both fists into the ground, causing a massive tremor as rocks and debris rise around him."
+    }
+  ],
+  "particle": {
+    "noun": "Sith saber",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "raspy_villain",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\darth_vader\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Darth Vader Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Darth%20Vader",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/40iks.jpg"
+  },
+  "sounds": {
+    "query": "Darth Vader",
+    "files": [
+      "1_nooo.wav",
+      "2_darth-vader.wav",
+      "3_dark_side_calling_u223.wav"
+    ]
+  }
+}

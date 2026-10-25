@@ -1,0 +1,25 @@
+{
+  "face_hair": "Pale face with a wide-eyed gaze, long and voluminous wavy hair flowing past the shoulders, lean build, late 20s",
+  "outfit": "A dark-toned ninja shinobi shozoku made of heavy wool and velvet, featuring a textured black garment and a long coat with a fur collar",
+  "props": "A heavy metal SG-shaped guitar modified into a bladed battle-axe",
+  "palette": "Deep purple, charcoal black, earth brown",
+  "motif": "A glowing iron cross emblem on the chest",
+  "songs": "Paranoid (mental instability), Iron Man (fate and isolation), War Pigs (the folly of war)",
+  "signature": "Long, voluminous hair and a cross necklace",
+  "logo": "none",
+  "id": "b014",
+  "group": "Black Sabbath",
+  "en": "Black Sabbath",
+  "seed": 30143,
+  "photos": [
+    "web_reference_0.png",
+    "web_reference_1.png",
+    "web_reference_2.png",
+    "web_reference_3.png"
+  ],
+  "seen": [
+    "The musicians wear dark and light-colored jackets, shirts, and trousers, with one person wearing a textured black garment and another wearing a cross necklace. They all have long, voluminous hair and no one is wearing hats, makeup, or masks, nor are they holding any instruments or objects.",
+    "The musicians wear dark-colored jackets and trousers, with one wearing a white shirt and others in dark shirts. They have long, voluminous hair and hold no instruments or objects.",
+    "The musicians wear dark and earth-toned garments, including coats with fur collars and a patterned tunic. They have long, wavy hair and hold no instruments or objects."
+  ]
+}

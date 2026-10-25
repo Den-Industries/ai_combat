@@ -1,0 +1,91 @@
+{
+  "description": "Goku from Dragon Ball",
+  "seed": 3111,
+  "image_description": "Goku from Dragon Ball",
+  "context": "Son Goku is a fictional character and the main protagonist of the Dragon Ball manga series created by Akira Toriyama. He is based on Sun Wukong, a main character of the classic 16th-century Chinese novel Journey to the West, combined with influences from the Hong Kong action cinema of Jackie Chan and Bruce Lee. Goku made his debut in the first Dragon Ball chapter, Bulma and Son Goku, originally published in Japan's Weekly Shōnen Jump magazine on December 3, 1984.",
+  "catchphrase": "I'll protect the weak!",
+  "enriched_description": "Goku from Dragon Ball, male",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\goku\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\goku\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\goku\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Goku from Dragon Ball, male",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Goku is always depicted with yellow trunks, a red cape, and a black hair hairstyle. His signature prop is a Dragon Radar.",
+  "face_covered": false,
+  "identity": "Goku from Dragon Ball, male. The character is an adult man. Goku is always depicted with yellow trunks, a red cape, and a black hair hairstyle. His signature prop is a Dragon Radar.",
+  "special_attack": {
+    "name": "Super Saiyan Roar",
+    "pose_description": "Goku raises his right arm, forming a giant fist of golden energy. His left hand grips a flaming bird, which emits a loud, resonant roar. Red flames and golden energy burst from his mouth, creating a massive shockwave."
+  },
+  "special_moves": [
+    {
+      "name": "Saiyan Beam",
+      "pose_description": "Goku raises his arm, forming a massive energy beam from his index finger, which he fires in a sweeping arc."
+    },
+    {
+      "name": "Kamehameha Charge",
+      "pose_description": "Goku sprints forward, arms extended, fists clenching and releasing energy, charging a Kamehameha wave."
+    },
+    {
+      "name": "Skiesplitter Leap",
+      "pose_description": "Goku jumps skyward, arms stretched wide, a trail of sparkling energy trailing behind him as he soars high."
+    },
+    {
+      "name": "Crushing Cliff Crush",
+      "pose_description": "Goku bends down, lifting a massive boulder in each hand, then forcefully smashes it into the ground."
+    }
+  ],
+  "particle": {
+    "noun": "Golden Beam",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\goku\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Reese&#039;s Puffs Goku from Dragon Ball Cereal Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Goku%20from%20Dragon%20Ball",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/8ipu38.jpg"
+  },
+  "sounds": {
+    "query": "Goku from Dragon Ball",
+    "files": [
+      "1_tfs-goku-fix.wav",
+      "2_ssf2-dragon-ball-z-victory-theme-goku.wav",
+      "3_hit-time-skip-sound.wav"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+[
+ {
+  "slug": "charlie_kirk",
+  "description": "Charlie Kirk",
+  "seed": 3007
+ },
+ {
+  "slug": "cool_gorilla_in_sunglasses_2",
+  "description": "Cool gorilla in sunglasses",
+  "seed": 3002
+ },
+ {
+  "slug": "donald_trump_2",
+  "description": "Donald Trump",
+  "seed": 3006
+ },
+ {
+  "slug": "dvornik",
+  "description": "Дворник",
+  "seed": 3001
+ },
+ {
+  "slug": "gigachad",
+  "description": "Gigachad",
+  "seed": 3008
+ },
+ {
+  "slug": "iron_man",
+  "description": "Iron man from marvel",
+  "seed": 3005
+ },
+ {
+  "slug": "pikachu",
+  "description": "Pikachu",
+  "seed": 3004
+ },
+ {
+  "slug": "russian_alcoholic_ushanka",
+  "description": "Русский алкоголик в шапке ушанке",
+  "seed": 3003
+ },
+ {
+  "slug": "papich",
+  "description": "Стример Папич",
+  "seed": 3009,
+  "refs": "references/papich"
+ }
+]

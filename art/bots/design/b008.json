@@ -1,0 +1,24 @@
+{
+  "face_hair": "Young adult with a lean build, messy shoulder-length blonde hair covering one eye",
+  "outfit": "An oversized, distressed green and yellow striped knit sweater worn as a tunic over dark grey ninja trousers and tabi boots",
+  "props": "A white electric guitar modified into a heavy bladed axe",
+  "palette": "Mustard yellow, olive green, and off-white",
+  "motif": "A small, cracked porcelain doll emblem on the sleeve",
+  "songs": "Smells Like Teen Spirit (teenage angst), Come As You Are (acceptance), Heart-Shaped Box (emotional turmoil)",
+  "signature": "The oversized, fuzzy green and yellow striped sweater",
+  "logo": "none",
+  "id": "b008",
+  "group": "Nirvana",
+  "en": "Nirvana",
+  "seed": 30146,
+  "photos": [
+    "web_reference_0.png",
+    "web_reference_1.png",
+    "web_reference_2.png"
+  ],
+  "seen": [
+    "The musician in the foreground has blonde hair and wears a white floral-patterned shirt. He is singing into a microphone and playing a white electric guitar.\n\nThe musician in the background has long brown hair and wears a black shirt. He is playing a brown electric guitar.",
+    "The musicians wear dark-colored t-shirts, with one shirt featuring white text. They have long hair and hold no instruments or objects.",
+    "The person on the left wears a green and yellow striped shirt. The person on the right wears a tan fuzzy jacket and holds a black electric guitar."
+  ]
+}

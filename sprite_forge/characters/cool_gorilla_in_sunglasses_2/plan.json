@@ -1,0 +1,167 @@
+{
+  "description": "Cool gorilla in sunglasses",
+  "seed": 3002,
+  "image_description": "Cool gorilla in sunglasses",
+  "context": null,
+  "catchphrase": "Knockout or snack time!",
+  "enriched_description": "Cool gorilla in sunglasses",
+  "nonhuman": true,
+  "features": [
+    "sunglasses"
+  ],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_2.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_3.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_4.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Cool gorilla in sunglasses",
+  "monochrome": false,
+  "spec": {
+    "gender": "none",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": [
+      "sunglasses"
+    ]
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Cool gorilla in sunglasses. With sunglasses.",
+  "special_attack": {
+    "name": "Smoky Roar",
+    "pose_description": "The cool gorilla in sunglasses stands mighty, arms extended, roaring loudly, sending smoky rings swirling from his chest."
+  },
+  "special_moves": [
+    {
+      "name": "Gorilla Boma",
+      "pose_description": "The gorilla swings a large acorn from his right hand, sending it rocketing forward with a thunderous boom."
+    },
+    {
+      "name": "Charge Swing",
+      "pose_description": "He flexes his muscles, clenching a boulder in his left hand as he charges forward, the rock glowing with primordial energy."
+    },
+    {
+      "name": "Skybound Leap",
+      "pose_description": "The gorilla leaps skyward, swinging both arms to conjure a massive swarm of bees that swarm into the air with a buzz."
+    },
+    {
+      "name": "Stone Slam",
+      "pose_description": "He stumbles forward, both hands grasping and tossing a boulder that impacts the ground with a shattering boom, sending shockwaves outward."
+    }
+  ],
+  "particle": {
+    "noun": "Coconut",
+    "parts": "husk, flesh, brown, fibrous, meat, white, water-filled cavities"
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\cool_gorilla_in_sunglasses_2\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "cool monke Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Cool%20gorilla",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/722ke2.jpg"
+  },
+  "sounds": {
+    "query": "gorilla",
+    "files": [
+      "1_gorilla-tag-monkeys.wav",
+      "2_gorilla-tag-scary.wav",
+      "3_gorilla-tag-footstep-concrete.wav"
+    ]
+  },
+  "faces": [],
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "grey",
+        "sleeves": "long"
+      },
+      {
+        "item": "cape",
+        "colour": "red",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "gloves",
+        "colour": "red",
+        "where": "hand"
+      }
+    ],
+    "hair": "black short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a grey suit jacket, a red cape, a red gloves on the hand, black short hair, black shoes.",
+    "accents": [
+      {
+        "colour": "red",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "red sleeves",
+      "red arms",
+      "red trousers",
+      "red legs",
+      "red belt",
+      "red shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        41,
+        53,
+        74
+      ],
+      "lower": [
+        40,
+        51,
+        68
+      ],
+      "shoes": [
+        46,
+        54,
+        70
+      ],
+      "hair": "black",
+      "accents": [
+        {
+          "item": "gloves",
+          "colour": "red"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

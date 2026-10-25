@@ -1,0 +1,25 @@
+{
+  "face_hair": "Young man with a slender build and a distinctive 1960s mop-top haircut with long fringes covering the forehead",
+  "outfit": "A ninja tunic and trousers made of dark leather, paired with a light-colored, collarless suit jacket worn over the top",
+  "props": "A long-necked electric guitar modified with a hidden blade in the fretboard",
+  "palette": "Black, white, and light grey",
+  "motif": "A yellow submarine emblem on the shoulder",
+  "songs": "Yesterday (nostalgia and regret), Let It Be (acceptance and peace), Hey Jude (comfort and hope)",
+  "signature": "The mop-top hairstyle with fringes",
+  "logo": "none",
+  "id": "b001",
+  "group": "The Beatles",
+  "en": "The Beatles",
+  "seed": 30000,
+  "photos": [
+    "web_reference_0.png",
+    "web_reference_1.png",
+    "web_reference_2.png",
+    "web_reference_3.png"
+  ],
+  "seen": [
+    "The four men wear matching light-colored, collarless suit jackets over white shirts. They have short, styled dark hair and hold no instruments, though one man holds a small object between his fingers.",
+    "The musicians wear dark leather jackets and dark trousers. They have short hair and hold electric guitars.",
+    "The musicians wear dark and light-colored jackets and shirts, with one person wearing a dark hat. They have medium-length hair with fringes, and some hold microphones or papers."
+  ]
+}

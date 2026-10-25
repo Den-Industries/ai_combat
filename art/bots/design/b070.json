@@ -1,0 +1,25 @@
+{
+  "face_hair": "Young man with a lean build, pale skin, and long, dark, wavy hair framing a sharp face",
+  "outfit": "Ninja attire consisting of a black leather jacket over a high-collar black turtleneck, paired with black slim-fit hakama pants and tabi boots",
+  "props": "A sleek black electric guitar modified into a katana-blade weapon",
+  "palette": "Black, deep purple, silver",
+  "motif": "A stylized broken heart entwined with thorns around the wrists",
+  "songs": "Opium (addiction and decay), Skazka (dark fairy tales), Kobry (betrayal and danger)",
+  "signature": "The combination of a black leather jacket and long, dark, wavy hair",
+  "logo": "none",
+  "id": "b070",
+  "group": "Агата Кристи",
+  "en": "Agata Kristi",
+  "seed": 30790,
+  "frontman": "Вадим Самойлов",
+  "photos": [
+    "web_reference_0.png",
+    "web_reference_1.png",
+    "web_reference_2.png"
+  ],
+  "seen": [
+    "The person is wearing a black turtleneck and a black leather jacket. They have long, dark, wavy hair and are not holding any objects.",
+    "The person wears a black leather jacket over a black turtleneck. They have long, dark, wavy hair and hold no objects.",
+    "The man is wearing a black garment with a high collar. He has short, greyish hair and a beard, and he is holding a black earbud."
+  ]
+}

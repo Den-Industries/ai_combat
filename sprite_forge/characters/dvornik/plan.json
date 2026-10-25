@@ -1,0 +1,235 @@
+{
+  "description": "Дворник",
+  "seed": 3001,
+  "image_description": "Male street sweeper",
+  "context": "A crossing sweeper was a person working as a street sweeper who would sweep a path ahead of people crossing dirty urban streets in exchange for a gratuity. This practice was an informal occupation among the urban poor, primarily during the 19th century. It was the focus of fairly intense study and commentary, and attitudes toward the presence of crossing sweepers on city streets varied greatly among urban residents, ranging from appreciation for their work to feelings that they were a public nuisance. Crossing sweepers also found their way into 19th-century fiction and artwork, including a novel by Charles Dickens and a popular painting by William Powell Frith.",
+  "catchphrase": "Path clear, let's do this!",
+  "enriched_description": "Male street sweeper",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_2.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_3.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_4.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_5.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Male street sweeper",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Male street sweeper. The character is an adult man.",
+  "special_attack": {
+    "name": "Path Cleaner Barrage",
+    "pose_description": "The male street sweeper raises both arms, launching a flurry of miniature brooms that streak across the arena in a whirlwind of brown bristles, each a vivid shade of burnt umber."
+  },
+  "special_moves": [
+    {
+      "name": "Megaphone Blast",
+      "pose_description": "The street sweeper thrusts his megaphone forward, sending a powerful wave of sound that shatters glass and rocks nearby."
+    },
+    {
+      "name": "Flint Step",
+      "pose_description": "With a powerful lunge, the street sweeper stomps forward, causing the ground to crack and send shards flying in a wide arc."
+    },
+    {
+      "name": "Skyward Scream",
+      "pose_description": "The character leaps high, fists clenched into giant stones, emitting a piercing cry and sending a shockwave outward, ruffling the air around them."
+    },
+    {
+      "name": "Gust Kick",
+      "pose_description": "Planting his feet firmly, the sweeper sends a massive gust of wind shooting out from his legs, blowing leaves and dust in a wide radius."
+    }
+  ],
+  "particle": {
+    "noun": "Miniature Broom",
+    "parts": "Handle, bristles, wooden shaft, metal tip"
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\dvornik\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Sigma Male Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Male",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/5imrkq.jpg"
+  },
+  "sounds": {
+    "query": "street",
+    "files": [
+      "1_mlg-resource-street-fighter-ko-greenscreen.wav",
+      "2_perfect-street-fighter-sound-effect.wav",
+      "3_coin_1.wav"
+    ]
+  },
+  "faces": [],
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "brown",
+        "sleeves": "long"
+      },
+      {
+        "item": "cape",
+        "colour": "white",
+        "sleeves": "none"
+      },
+      {
+        "item": "pants",
+        "colour": "blue",
+        "sleeves": "none"
+      },
+      {
+        "item": "boots",
+        "colour": "black",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "hat",
+        "colour": "black",
+        "where": "head"
+      },
+      {
+        "item": "belt",
+        "colour": "brown",
+        "where": "waist"
+      },
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      },
+      {
+        "item": "scarf",
+        "colour": "white",
+        "where": "neck"
+      }
+    ],
+    "hair": "brown short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a brown suit jacket, a white cape, a blue pants, a black boots, a black hat on the head, a brown belt on the waist, a red tie on the chest, a white scarf on the neck, brown short hair, black shoes.",
+    "accents": [
+      {
+        "colour": "white",
+        "item": "a small detail"
+      },
+      {
+        "colour": "blue",
+        "item": "a small detail"
+      },
+      {
+        "colour": "black",
+        "item": "a small detail"
+      },
+      {
+        "colour": "brown",
+        "item": "a small detail"
+      },
+      {
+        "colour": "red",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "white sleeves",
+      "white arms",
+      "white trousers",
+      "white legs",
+      "white belt",
+      "white shorts",
+      "blue sleeves",
+      "blue arms",
+      "blue belt",
+      "blue shorts",
+      "black sleeves",
+      "black arms",
+      "black trousers",
+      "black legs",
+      "black belt",
+      "black shorts",
+      "brown trousers",
+      "brown legs",
+      "brown shorts",
+      "red sleeves",
+      "red arms",
+      "red trousers",
+      "red legs",
+      "red belt",
+      "red shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        253,
+        253,
+        251
+      ],
+      "lower": [
+        93,
+        155,
+        200
+      ],
+      "shoes": [
+        46,
+        63,
+        76
+      ],
+      "hair": "brown",
+      "accents": [
+        {
+          "item": "hat",
+          "colour": "black"
+        },
+        {
+          "item": "belt",
+          "colour": "brown"
+        },
+        {
+          "item": "tie",
+          "colour": "red"
+        },
+        {
+          "item": "scarf",
+          "colour": "white"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

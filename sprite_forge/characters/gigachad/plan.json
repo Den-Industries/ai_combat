@@ -1,0 +1,155 @@
+{
+  "description": "Gigachad",
+  "seed": 3008,
+  "image_description": "Gigachad",
+  "context": "Chad is a slang term for a type of young man. In the 2000s, it was used in Chicago as a derogatory description for young, upper-class, urban males. In modern internet slang, the term generally refers to a masculine white male, that being an \"alpha\" or simply a sexually successful male.",
+  "catchphrase": "Watch as I dominate!",
+  "enriched_description": "Gigachad",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\gigachad\\gigachad_manual_ref_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\gigachad\\gigachad_manual_ref_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\gigachad\\gigachad_manual_ref_2.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\gigachad\\gigachad_manual_ref_3.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\gigachad\\gigachad_manual_ref_wiki.png"
+  ],
+  "shared_trait": "black and white, monochrome, grayscale",
+  "base_description": "Gigachad, black and white, monochrome, grayscale",
+  "monochrome": true,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "gray",
+    "top_item": "",
+    "bottom_color": "gray",
+    "bottom_item": "",
+    "footwear_color": "gray",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Gigachad, black and white, monochrome, grayscale. The character is an adult man.",
+  "special_attack": {
+    "name": "Alpha Dominance",
+    "pose_description": "Gigachad stands tall, fists clenched, as a burst of blue electric energy crackles between his hands, forming a shimmering fist."
+  },
+  "special_moves": [
+    {
+      "name": "Thunder Shout",
+      "pose_description": "Gigachad claps his hands, sending a shockwave of thunderbolts flying in a wide arc."
+    },
+    {
+      "name": "Raging Charge",
+      "pose_description": "Gigachad lowers his head and charges forward, his fists glowing with a fiery aura."
+    },
+    {
+      "name": "Skyward Roar",
+      "pose_description": "Gigachad stands tall, arms raised, emitting a powerful roar that sends him soaring into the sky."
+    },
+    {
+      "name": "Earthquake Stomp",
+      "pose_description": "Gigachad plant his feet firmly, legs quaking the ground as he smashes down, creating a tremor in the area."
+    }
+  ],
+  "particle": {
+    "noun": "Lightning Bolt",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\gigachad\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Gigachad vs virgin GIF Template meme",
+    "page": "https://imgflip.com/memesearch?q=Gigachad",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/2/5xhpvi.jpg"
+  },
+  "sounds": {
+    "query": "Gigachad",
+    "files": [
+      "1_gigachad-theme-music.wav",
+      "2_gigachad-phonk-house.wav",
+      "3_drill-brainrot.wav"
+    ]
+  },
+  "faces": [],
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "black",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "belt",
+        "colour": "black",
+        "where": "waist"
+      }
+    ],
+    "hair": "brown short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a black suit jacket, a black belt on the waist, brown short hair, black shoes.",
+    "accents": [
+      {
+        "colour": "black",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "black trousers",
+      "black legs",
+      "black shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        69,
+        68,
+        71
+      ],
+      "lower": [
+        54,
+        54,
+        58
+      ],
+      "shoes": [
+        49,
+        49,
+        52
+      ],
+      "hair": "brown",
+      "accents": [
+        {
+          "item": "belt",
+          "colour": "black"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

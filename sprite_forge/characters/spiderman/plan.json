@@ -1,0 +1,84 @@
+{
+  "description": "Spider-Man",
+  "seed": 3101,
+  "image_description": "Spider-Man",
+  "context": "Spider-Man is a superhero in American comic books published by Marvel Comics. Created by writer-editor Stan Lee and artist Steve Ditko, he first appeared in the anthology comic book Amazing Fantasy #15 in the Silver Age of Comic Books. Widely regarded as one of the most popular and commercially successful superheroes, he has been featured in comic books, television shows, films, video games, novels, and plays.",
+  "catchphrase": "Web-slinging, time to party!",
+  "enriched_description": "Spider-Man, male",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\spiderman\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\spiderman\\web_reference_1.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Spider-Man, male",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Red and blue costume, no mask, spider symbol on chest, spider webs.",
+  "face_covered": false,
+  "identity": "Spider-Man, male. The character is an adult man. Red and blue costume, no mask, spider symbol on chest, spider webs.",
+  "special_attack": {
+    "name": "Web Tornado",
+    "pose_description": "Spider-Man leaps forward, spinning his web shooters into giant, spiraling rings of sticky silk that whirl in a tornado around him, blue and shimmering."
+  },
+  "special_moves": [
+    {
+      "name": "Web Dart",
+      "pose_description": "Spider-Man crouches low, arm extended, web dart zipping forward."
+    },
+    {
+      "name": "Speed Dash",
+      "pose_description": "Spider-Man sprints forward, legs pumping, a burst of web fluid igniting into a spinning web projectile."
+    },
+    {
+      "name": "Web Swing",
+      "pose_description": "Spider-Man leaps high, mid-air, web lines trailing behind him like a comet’s tail."
+    },
+    {
+      "name": "Ground Slam",
+      "pose_description": "Spider-Man lowers his body, both hands extended, a giant fist of webbing and force crashes into the ground."
+    }
+  ],
+  "particle": {
+    "noun": "Web Blaster",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\spiderman\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": null,
+  "sounds": {
+    "query": "Spider-Man",
+    "files": [
+      "1_miguel-oharris-spider-man-2099.wav",
+      "2_spiderman-meme-song-2-0.wav",
+      "3_prowler_sound.wav"
+    ]
+  }
+}

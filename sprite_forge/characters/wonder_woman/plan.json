@@ -1,0 +1,91 @@
+{
+  "description": "Wonder Woman",
+  "seed": 3106,
+  "image_description": "Wonder Woman",
+  "context": "Wonder Woman is a superheroine appearing in American comic books published by DC Comics. The character first appeared in All Star Comics #8, published October 21, 1941, with her first feature in Sensation Comics #1 in January 1942. She was created by the American psychologist and writer William Moulton Marston, and artist Harry G. Peter in 1941. Marston's wife, Elizabeth, and their life partner, Olive Byrne, are credited as being his inspiration for the character's appearance. She is the biological daughter of Zeus and Hippolyta. She is one of the first DC superheroes and is one of the most influential superheroes of all time. The Wonder Woman title has been published by DC Comics almost continuously ever since.",
+  "catchphrase": "Brace yourselves, Amazonian wrath!",
+  "enriched_description": "Wonder Woman, female",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\wonder_woman\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\wonder_woman\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\wonder_woman\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Wonder Woman, female",
+  "monochrome": false,
+  "spec": {
+    "gender": "female",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Red top, golden lasso, green skirt, golden bracelets, golden tiara.",
+  "face_covered": false,
+  "identity": "Wonder Woman, female. The character is an adult woman. Red top, golden lasso, green skirt, golden bracelets, golden tiara.",
+  "special_attack": {
+    "name": "Lasso Lock",
+    "pose_description": "Wonder Woman extends her arms, Lasso of Truth arcing golden and glowing, energy radiating from her fingertips."
+  },
+  "special_moves": [
+    {
+      "name": "Lasso Lock",
+      "pose_description": "Wonder Woman extends her arm, golden threads whip forward, entangling phantom limbs mid-air."
+    },
+    {
+      "name": "Hippolyta's Charge",
+      "pose_description": "Wonder Woman leaps forward, spinning with a glowing sword in each hand, slicing through the air."
+    },
+    {
+      "name": "Aerial Ascend",
+      "pose_description": "Wonder Woman soars upwards, her bracelets emitting a radiant blue light, propelling her high into the sky."
+    },
+    {
+      "name": "Earthquake Slam",
+      "pose_description": "Wonder Woman kneels and hammers the ground with both fists, sending shockwaves outward and down."
+    }
+  ],
+  "particle": {
+    "noun": "Golden Lasso",
+    "parts": "Golden rope, circular handle, woven, yellow, no adornments"
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "female"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\wonder_woman\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Badass Wonder Woman Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Wonder%20Woman",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/18ndkv.jpg"
+  },
+  "sounds": {
+    "query": "Woman",
+    "files": [
+      "1_soundwhich-woman-scream-sironboy.wav",
+      "2_woman-laughing.wav",
+      "3_trump-shut-up-silly-woman.wav"
+    ]
+  }
+}

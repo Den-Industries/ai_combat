@@ -1,0 +1,84 @@
+{
+  "description": "Чебурашка",
+  "seed": 3112,
+  "image_description": "Cheburashka male",
+  "context": "Cheburashka, also known as Topple in earlier English translations and Chebi in later English translations, is a fictional character created by Soviet writer Eduard Uspensky in his 1965 children's book Gena the Crocodile and His Friends. The character subsequently appeared as the protagonist in a series of stop-motion animated films directed by Roman Kachanov for Soyuzmultfilm, the first of which was made in 1969, with songs composed by Vladimir Shainsky.",
+  "catchphrase": "Cheburashka: Gonna make friends or fight?",
+  "enriched_description": "Cheburashka male, male",
+  "nonhuman": true,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cheburashka\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cheburashka\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cheburashka\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Cheburashka male, male",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Cheburashka is always drawn as a yellow and orange character with a big round body, wearing a red and white striped hat and carrying a banana.",
+  "face_covered": false,
+  "identity": "Cheburashka male, male. Cheburashka is always drawn as a yellow and orange character with a big round body, wearing a red and white striped hat and carrying a banana.",
+  "special_attack": {
+    "name": "Megaphone Roar",
+    "pose_description": "Cheburashka raises his megaphone, opening it wide to unleash a powerful roar that sends shockwaves in all directions, creating a ring of blue lightning."
+  },
+  "special_moves": [
+    {
+      "name": "Starburst Blast",
+      "pose_description": "Cheburashka hurls a red star from his megaphone, sending a burst of light and sound outward."
+    },
+    {
+      "name": "Fist of Friendship",
+      "pose_description": "Cheburashka charges forward, fists balled tightly as he delivers a powerful punch."
+    },
+    {
+      "name": "Skyward Leap",
+      "pose_description": "Cheburashka leaps high into the air, arms outstretched, launching himself upwards."
+    },
+    {
+      "name": "Groundshaker Stomp",
+      "pose_description": "Cheburashka stomps hard on the ground with both feet, causing the earth to tremble and shake."
+    }
+  ],
+  "particle": {
+    "noun": "Cucumber Slice",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\cheburashka\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "cheburashka Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Cheburashka",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/3u9a5y.jpg"
+  },
+  "sounds": null
+}

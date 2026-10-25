@@ -1,0 +1,178 @@
+{
+  "description": "Pikachu",
+  "seed": 3004,
+  "image_description": "Pikachu",
+  "context": "Pikachu is a Pokémon species in Nintendo and Game Freak's Pokémon media franchise, and the franchise's mascot. First introduced in the video games Pokémon Red and Blue, it was created by Atsuko Nishida at the request of lead designer Ken Sugimori, with the design finalized by Sugimori. Since Pikachu's debut, it has appeared in multiple games including Pokémon Go and the Pokémon Trading Card Game, as well as various merchandise.",
+  "catchphrase": "Thunder striking, battle's nigh!",
+  "enriched_description": "Pikachu, Pikachu has a yellow mouse body with a lightning bolt on its back",
+  "nonhuman": true,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\pikachu\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\pikachu\\web_reference_1.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Pikachu, Pikachu has a yellow mouse body with a lightning bolt on its back",
+  "monochrome": false,
+  "spec": {
+    "gender": "none",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Pikachu is always drawn as a yellow mouse with a red lightning bolt on its back, no helmet or mask, and a signature ball cap.",
+  "face_covered": false,
+  "identity": "Pikachu, Pikachu has a yellow mouse body with a lightning bolt on its back. Pikachu is always drawn as a yellow mouse with a red lightning bolt on its back, no helmet or mask, and a signature ball cap.",
+  "special_attack": {
+    "name": "Thunderbolt Surge",
+    "pose_description": "Pikachu charges, holding its lightning bolt in both fists, arcs of blue electricity crackling and glowing intensely around its body."
+  },
+  "special_moves": [
+    {
+      "name": "Thunder Blast",
+      "pose_description": "Pikachu clenches its cheeks, electricity crackling around it, focusing intently as a bolt of lightning erupts from its mouth."
+    },
+    {
+      "name": "Electric Charge",
+      "pose_description": "Pikachu leaps forward, holding a glowing red electric orb in both hands, which it smashes into the ground."
+    },
+    {
+      "name": "Sky Jump",
+      "pose_description": "Pikachu twists mid-air, launching upward as lightning crackles around it, discharging a massive bolt of electricity."
+    },
+    {
+      "name": "Ground Shaker",
+      "pose_description": "Pikachu plants both feet and clenches its cheeks, causing the earth to tremble as it sends a shockwave outward."
+    }
+  ],
+  "particle": {
+    "noun": "Thunderbolt",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\pikachu\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Surprised Pikachu Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Pikachu",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/2kbn1e.jpg"
+  },
+  "sounds": {
+    "query": "Pikachu",
+    "files": [
+      "1_pikachu-thunderbolt.wav",
+      "2_pickachu.wav",
+      "3_pikachu-pika-pika-sound-fx.wav"
+    ]
+  },
+  "faces": [],
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "yellow",
+        "sleeves": "none"
+      },
+      {
+        "item": "pants",
+        "colour": "yellow",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "belt",
+        "colour": "brown",
+        "where": "waist"
+      },
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      }
+    ],
+    "hair": "yellow short",
+    "shoes": "brown",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a yellow suit jacket, a yellow pants, a brown belt on the waist, a red tie on the chest, yellow short hair, brown shoes.",
+    "accents": [
+      {
+        "colour": "brown",
+        "item": "a small detail"
+      },
+      {
+        "colour": "red",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "brown sleeves",
+      "brown arms",
+      "brown trousers",
+      "brown legs",
+      "brown shorts",
+      "red sleeves",
+      "red arms",
+      "red trousers",
+      "red legs",
+      "red belt",
+      "red shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        244,
+        225,
+        115
+      ],
+      "lower": [
+        247,
+        228,
+        117
+      ],
+      "shoes": [
+        175,
+        134,
+        70
+      ],
+      "hair": "yellow",
+      "accents": [
+        {
+          "item": "belt",
+          "colour": "brown"
+        },
+        {
+          "item": "tie",
+          "colour": "red"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

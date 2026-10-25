@@ -1,0 +1,25 @@
+{
+  "face_hair": "early 30s, lean build, long messy curly hair and a rugged beard",
+  "outfit": "dark denim ninja tunic with a plaid flannel sash and a black beanie cap",
+  "props": "a heavy electric guitar modified into a battle-axe with a metallic blade",
+  "palette": "black, deep purple, forest green",
+  "motif": "a black hole swirling around the palms to represent existential void",
+  "songs": "Black Hole Sun (apocalyptic longing), Rusty Cage (feeling trapped), Outshined (self-loathing)",
+  "signature": "the combination of long curly hair and a plaid flannel shirt",
+  "logo": "none",
+  "id": "b060",
+  "group": "Soundgarden",
+  "en": "Soundgarden",
+  "seed": 30649,
+  "photos": [
+    "web_reference_0.png",
+    "web_reference_1.png",
+    "web_reference_2.png",
+    "web_reference_3.png"
+  ],
+  "seen": [
+    "The musicians wear dark-colored clothing, including a hat on the guitarist to the left and a jacket on the guitarist to the right. They have long or short hair and hold electric guitars and drumsticks.",
+    "The musicians wear light-colored t-shirts, a plaid shirt, and light-colored jeans. They have long or curly hair and hold a microphone and electric guitars.",
+    "The musicians wear denim jackets, a plaid shirt, and a black beanie, primarily in dark or neutral colors. They have long or messy hair, and one person holds a dark object that resembles a microphone or stand."
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "description": "Charlie Kirk",
+  "seed": 3007,
+  "image_description": "Charlie Kirk",
+  "context": "Charles James Kirk was an American right-wing political activist, entrepreneur, and media personality. He co‑founded the conservative student organization Turning Point USA (TPUSA) in 2012 and served as its executive director. A key ally of Donald Trump, he became one of the most prominent voices of the MAGA movement within the Republican Party, publishing several books and hosting The Charlie Kirk Show.",
+  "catchphrase": "Rally the troops!",
+  "enriched_description": "Charlie Kirk, male",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\charlie_kirk\\web_reference_0.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\charlie_kirk\\web_reference_1.png",
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\charlie_kirk\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Charlie Kirk, male",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Charlie Kirk, male. The character is an adult man.",
+  "special_attack": {
+    "name": "MAGA Rally Cry",
+    "pose_description": "Charlie Kirk raises both fists, each clutching a megaphone, spewing streams of red and blue digital pixels representing his rally cries."
+  },
+  "special_moves": [
+    {
+      "name": "MAGA Call",
+      "pose_description": "Charlie raises his megaphone, amplifying his voice as a fiery eagle soars forward."
+    },
+    {
+      "name": "Trump’s Truth",
+      "pose_description": "Charlie charges forward, holding a golden sword that shimmers with his conviction."
+    },
+    {
+      "name": "Sky’s the Limit",
+      "pose_description": "Charlie leaps upward, conjuring a soaring seagull to carry him to great heights."
+    },
+    {
+      "name": "Magna Ground",
+      "pose_description": "Charlie pounds the ground with both fists, sending a shockwave of solid stone outward in a massive explosion."
+    }
+  ],
+  "particle": {
+    "noun": "Purse String",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\charlie_kirk\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Charlie Kirk Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Charlie%20Kirk",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/a5rsiv.jpg"
+  },
+  "sounds": {
+    "query": "Charlie Kirk",
+    "files": [
+      "1_we-are-charlie-kirk-song.wav",
+      "2_we-are-charlie-kirk.wav",
+      "3_charlie-kirky-funk.wav"
+    ]
+  },
+  "look": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "blue",
+        "sleeves": "none"
+      },
+      {
+        "item": "shirt",
+        "colour": "white",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      }
+    ],
+    "hair": "brown short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 3
+  },
+  "faces": [],
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "blue",
+        "sleeves": "long"
+      },
+      {
+        "item": "pants",
+        "colour": "blue",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      }
+    ],
+    "hair": "brown short",
+    "shoes": "brown",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a blue suit jacket, a white shirt, a red tie on the chest, brown short hair, black shoes.",
+    "accents": [
+      {
+        "colour": "white",
+        "item": "a small detail"
+      },
+      {
+        "colour": "red",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "white sleeves",
+      "white arms",
+      "white trousers",
+      "white legs",
+      "white belt",
+      "white shorts",
+      "red sleeves",
+      "red arms",
+      "red trousers",
+      "red legs",
+      "red belt",
+      "red shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        74,
+        89,
+        143
+      ],
+      "lower": [
+        42,
+        50,
+        94
+      ],
+      "shoes": [
+        62,
+        23,
+        29
+      ],
+      "hair": "brown",
+      "accents": [
+        {
+          "item": "tie",
+          "colour": "red"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

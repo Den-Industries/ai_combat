@@ -1,0 +1,186 @@
+{
+  "description": "Русский алкоголик в шапке ушанке",
+  "seed": 3003,
+  "image_description": "Russian male alcoholic in a fur hat",
+  "context": null,
+  "catchphrase": "За шапкой сила!",
+  "enriched_description": "Russian male alcoholic in a fur hat",
+  "nonhuman": false,
+  "features": [
+    "ushanka (fur hat with ear flaps)"
+  ],
+  "photos": [],
+  "shared_trait": null,
+  "base_description": "Russian male alcoholic in a fur hat",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "middle-aged",
+    "build": "stocky",
+    "face": "round, weathered, with stubble",
+    "hair": "sparse, gray, unkempt",
+    "headwear": "brown ushanka (fur hat with ear flaps)",
+    "top_color": "dark brown",
+    "top_item": "coat",
+    "bottom_color": "gray",
+    "bottom_item": "trousers",
+    "footwear_color": "brown",
+    "footwear_item": "boots",
+    "skin_or_fur": "pale, with scars",
+    "mode": "designed",
+    "accessories": [
+      "scarf, brown",
+      "wristwatch, tarnished"
+    ]
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Russian male alcoholic in a fur hat. The character is a middle-aged man of stocky build. Face: round, weathered, with stubble. Hair: sparse, gray, unkempt. Skin: pale, with scars. Wearing a brown ushanka (fur hat with ear flaps), a dark brown coat, gray trousers, brown boots. With scarf, brown, wristwatch, tarnished.",
+  "special_attack": {
+    "name": "Fur Hat Smash",
+    "pose_description": "Raising his fur hat, the Russian alcoholic channels alcohol-fueled strength, sending snowflakes swirling from his outstretched fist."
+  },
+  "special_moves": [
+    {
+      "name": "Fur Furrier",
+      "pose_description": "The Russian man swings his wooden club wide, both arms extended, fur hat tilting, sending debris flying."
+    },
+    {
+      "name": "Bear Brawler",
+      "pose_description": "Raising both fists, each clutching a carved wooden bear, the man roars, muscles bulging, sending a gust of wind from his open mouth."
+    },
+    {
+      "name": "Sky Sleigh",
+      "pose_description": "Holding a sleigh made of fur, the man leaps high into the air, the sleigh spinning as it arcs through the sky, sending sparks and snowflakes flying."
+    },
+    {
+      "name": "Polar Plunge",
+      "pose_description": "The man clutches a large ice chunk, bringing it down heavily onto the ground, creating a shockwave that ripples outward in all directions, chilling the air."
+    }
+  ],
+  "particle": {
+    "noun": "Vodka Shot",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "raspy_villain",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\russian_alcoholic_ushanka\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Russian Doge Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=Russian",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/p1jb2.jpg"
+  },
+  "sounds": {
+    "query": "алкоголик",
+    "files": [
+      "1_im-not-alcoholic.wav",
+      "2_tapok-alkogolik.wav"
+    ]
+  },
+  "faces": [],
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "brown",
+        "sleeves": "long"
+      },
+      {
+        "item": "pants",
+        "colour": "grey",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "hat",
+        "colour": "brown",
+        "where": "head"
+      },
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      }
+    ],
+    "hair": "brown short",
+    "shoes": "brown",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a brown suit jacket, a grey pants, a brown hat on the head, a red tie on the chest, brown short hair, brown shoes.",
+    "accents": [
+      {
+        "colour": "grey",
+        "item": "a small detail"
+      },
+      {
+        "colour": "brown",
+        "item": "a small detail"
+      },
+      {
+        "colour": "red",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "grey sleeves",
+      "grey arms",
+      "grey belt",
+      "grey shorts",
+      "brown trousers",
+      "brown legs",
+      "brown belt",
+      "brown shorts",
+      "red sleeves",
+      "red arms",
+      "red trousers",
+      "red legs",
+      "red belt",
+      "red shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        54,
+        32,
+        15
+      ],
+      "lower": [
+        63,
+        63,
+        63
+      ],
+      "shoes": [
+        20,
+        20,
+        20
+      ],
+      "hair": "brown",
+      "accents": [
+        {
+          "item": "hat",
+          "colour": "brown"
+        },
+        {
+          "item": "tie",
+          "colour": "red"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}
