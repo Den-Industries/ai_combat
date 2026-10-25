@@ -51,7 +51,6 @@ def make_plan(description: str, seed: int, char_dir: Path, references_dir: Path 
         enriched = step("enriched_description",
                         lambda: llm_flavor.enrich_description_from_wikipedia(image_description, context))
         nonhuman = step("nonhuman", lambda: llm_flavor.classify_body_plan(image_description, context))
-        step("proportions", lambda: llm_flavor.body_proportions(image_description, context))
         # asked on the ORIGINAL text: the translation flattens a rare word ("ушанка") into "fur hat"
         features = step("features", lambda: llm_flavor.extract_named_items(description, context))
 

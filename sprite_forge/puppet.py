@@ -40,6 +40,15 @@ def _segments(points: list) -> np.ndarray:
     return np.array([[*_joint(points, a), *_joint(points, b)] for _, a, b, _ in BONES], dtype=np.float64)
 
 
+def _distance(px: np.ndarray, py: np.ndarray, seg: np.ndarray) -> np.ndarray:
+    """(bones, n): the distance of every pixel to every bone segment."""
+    x0, y0, x1, y1 = (seg[:, i][:, None] for i in range(4))
+    dx, dy = x1 - x0, y1 - y0
+    length2 = np.maximum(dx * dx + dy * dy, 1e-6)
+    t = np.clip(((px[None] - x0) * dx + (py[None] - y0) * dy) / length2, 0, 1)
+    return np.hypot(px[None] - (x0 + t * dx), py[None] - (y0 + t * dy))
+
+
 def _weights(px: np.ndarray, py: np.ndarray, seg: np.ndarray, falloff: float, size: int) -> np.ndarray:
     """The pull of every bone on every pixel: full inside the limb (its radius), dying with the distance beyond it."""
     radius = np.array([b[3] for b in BONES])[:, None] * size

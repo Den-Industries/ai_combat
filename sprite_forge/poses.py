@@ -114,7 +114,7 @@ def render_mannequin(points: list, path: Path, style: str | None = None) -> Path
 # 270 = backward. "lead" is the limb nearer the opponent.
 THIGH, SHIN, UPPER_ARM, FOREARM, TORSO, HEAD = 0.21, 0.20, 0.15, 0.14, 0.24, 0.08   # of the canvas
 HEAD_RISE = 0.085   # the head's center above the base of the neck, of the canvas (it was 0.06: the head sat low)
-# The proportions of THIS character against a human fighter (1.0 = the template above): llm_flavor.body_proportions writes them into the plan,
+# The proportions of THIS character against a human fighter (1.0 = the template above): model3d.front_pose uses them,
 # forge.Character sets them before anything is drawn. The skeleton and the depth map are built from them, so a big-headed short-legged
 # character gets a big-headed short-legged skeleton to be drawn on, and the warp bends the bones that are really there.
 PROFILE = dict(head=1.0, torso=1.0, legs=1.0, arms=1.0, width=1.0)
