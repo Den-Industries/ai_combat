@@ -35,6 +35,7 @@ import re
 import shutil
 import sys
 import time
+import traceback
 import zlib
 from pathlib import Path
 
@@ -50,6 +51,7 @@ import colour_guide
 import comfy
 import compose_master_sheet
 import demo
+import face_pass
 import llm_flavor
 import plan as planner
 import poses
@@ -76,10 +78,18 @@ REFERENCE_STEPS = 28       # the reference is the source of everything else: it 
 REFERENCE_WORDS = "Exactly two arms and two legs, both legs clearly visible and apart, one head, a complete anatomically correct body."
 REFERENCE_LORAS: list = [(sdxl.PIXEL, 0.4)]   # the reference: reference_lab.py: a weaker LoRA is far more appealing (smooth shading, real details), the sprites are pixelated in the end anyway
 GUIDE_DENOISE = 0.85
+EXTRAS_DEPTH = 0.0   # > 0: the tail, ears, horns, wings as a depth control of their own (0.9 / 1.1 made the body worse than one map at 0.8)
+BARE_WORDS = False   # a character that wears nothing is told so in the prompt (and its "avoid" weighted in the negative)
+CREATURE_DEPTH, CREATURE_POSE = 0.8, 0.8   # the reference of a non-human: a human body only as a hint (the recipe of the approved Pikachu H7)
 SPECIAL_SLOTS = llm_flavor.SPECIAL_SLOTS   # the direction of the stick of each special move (llm_flavor.SPECIAL_ROLES)
 PORTRAIT_WORDS = ("A close-up portrait of the face: the head fills most of the picture, the face large and clear, only the neck and the top "
                   "of the shoulders below it, facing the viewer, slightly turned to the right.")
-PORTRAIT_NEGATIVE = "full body, legs, standing figure, wide shot, hands, small head, far away"
+PORTRAIT_POSE = 0.8      # the bust skeleton behind a portrait (portrait_lab V1: without it, or at 0.35, the raised fist of the stance came along)
+PORTRAIT_REFERENCE = {False: (0.9, 0.3), True: (0.7, 0.0)}   # (weight, start) of the head view of the reference for a human, a creature:
+# it copies the layout of the view (the raised fist of the stance); for a human it acts after the bust is laid out (portrait_lab V7);
+# a creature needs it from the first step (without it the bust skeleton and the words made Pikachu a girl in a hood: V1)
+PORTRAIT_FACE = (0.8, 0.4)   # InstantID on a portrait of a real person: the face, the landmarks of the photo (a face turned to the viewer)
+PORTRAIT_NEGATIVE ="full body, legs, standing figure, wide shot, hands, small head, far away"
 SPECIAL_REFERENCE = 0.35   # the weight of the reference for a special move (0.9 gave every special the same stance)
 SPECIAL_CFG = 7.0
 SPECIAL_POSE = (0.45, 0.6)   # strength of the skeleton behind a special (poses.SPECIAL_POSES) and the share of the steps it acts for
@@ -105,6 +115,21 @@ def special_prompt(identity: str, colours: str, description: str, ultimate: bool
             f"game {'splash art' if ultimate else 'sprite'} with clean sharp outlines. Plain flat light gray background.")
 
 
+def avoid(plan: dict) -> str:
+    """The negative words of what this character does not have (plan["avoid"], llm_flavor.things_to_avoid), weighted: in a long generic
+    negative they were too weak against "a fighter" (a naked Pikachu got a vest and boots)."""
+    return ", ".join((f"({w}:1.4)" if BARE_WORDS else w) for w in dict.fromkeys(plan.get("avoid") or []))
+
+
+CLOTHES = ("clothes", "clothing", "shirt", "pants", "trousers", "shoes", "boots", "vest", "jacket")
+
+
+def bare(plan: dict) -> str:
+    """The positive words of a character that wears nothing (its "avoid" names clothes): said, not only forbidden."""
+    return ("It wears nothing at all: no clothes, no shoes, no gloves, its bare natural body. "
+            if any(w in " ".join(plan.get("avoid") or []).lower() for w in CLOTHES) else "")
+
+
 def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_") or "character"
 
@@ -119,7 +144,8 @@ class Character:
         self.state = (json.loads(self.state_path.read_text(encoding="utf-8")) if self.state_path.exists()
                       else {"frames": {}})
         self.seed = plan["seed"]
-        poses.set_profile(None)   # the human template: every character is drawn on the body of a human fighter
+        poses.set_profile(plan.get("proportions"), limits=True)   # the human template, nudged by the LLM's judgement of the build (mild limits)
+        poses.set_extras(plan.get("extras"))   # its tail, ears, horns, wings on the body (body_depth): the model sees where they grow
         self._look = self._expected_colors = self._context = None
 
     # ------------------------------------------------------------------ bookkeeping
@@ -230,24 +256,45 @@ class Character:
         """What the reference picture is drawn from: the prompt, the photos (the identity, through the IP-Adapter), the depth of
         the stance (the pose of the sprite) and the colour contract known before any sprite exists."""
         plan = self.plan
-        photos = [sheets.square(Path(p), self.frames / f"_photo_{i}.png") for i, p in enumerate(plan["photos"][:3])]
+        photos = [sheets.photo_figure(Path(p), self.frames / f"_photo_{i}.png") for i, p in enumerate(plan["photos"][:3])]
         covered = bool(plan.get("face_covered"))
         looks = ("The whole head is covered by a closed helmet or mask: no face, no skin and no hair are visible. "
                  if covered else "")
-        upright = "Standing upright on two legs like a human fighter. " if plan["nonhuman"] else ""
+        upright = (("An anthropomorphic character standing upright on two legs like a fighter. " + bare(plan)) if plan["nonhuman"] else bare(plan)) if BARE_WORDS else             ("An anthropomorphic character standing upright on two legs like a human fighter. " if plan["nonhuman"] else "")
         mono = " The whole picture is black and white, in shades of gray only." if plan["monochrome"] else ""
         passport = self.photo_contract()   # the colours the LLM designed (an invented character) or the VLM read on the photos
         words = (sheet_prompts.positive(passport) + " ") if passport else ""
         prompt = (f"{plan['identity']} {words}{looks}{upright}A relaxed fighting stance, side view facing right, full body "
                   f"from head to toe. {REFERENCE_WORDS} {STYLE_WORDS}{mono} Plain flat light gray background, no shadow.")
         stance = poses.Pose("stance", poses.side_pose(**poses.STANCE), "", 0.0)
-        depth = body_depth.render_body_depth(stance.points, self.frames / "_stance_depth.png", IMAGE, 1.0, 0.008)
+        separate = EXTRAS_DEPTH > 0 and any(v not in ("none", "normal", False) for v in poses.EXTRAS.values())
+        depth = body_depth.render_body_depth(stance.points, self.frames / "_stance_depth.png", IMAGE, 1.0, 0.008, only="body" if separate else None)
+        extras = None
+        if separate:   # its tail, ears ...: a depth control of their own
+            extras = body_depth.render_body_depth(stance.points, self.frames / "_stance_extras.png", IMAGE, 1.0, 0.008, only="extras")
+        body_depth.render_body_depth(stance.points, self.frames / "_stance_all.png", IMAGE, 1.0, 0.008)   # where the figure must be
         guide = None
         if passport and passport.get("paint"):   # the stance painted in the colours of the contract: the colours as pixels
             guide = colour_guide.render(stance.points, self.frames / "_stance_guide.png", IMAGE, 1.0, passport["paint"],
                                         colour_guide.SKIN)
         skeleton = poses.render_skeleton(stance.points, self.frames / "_stance_skeleton.png", IMAGE)
-        return {"prompt": prompt, "photos": photos, "depth": depth, "skeleton": skeleton, "passport": passport, "guide": guide}
+        return {"prompt": prompt, "photos": photos, "depth": depth, "extras": extras, "skeleton": skeleton, "passport": passport, "guide": guide,
+                "silhouette": self.frames / "_stance_all.png"}
+
+    @staticmethod
+    def stance_pixels() -> list:
+        """The points of the stance in the pixels of the reference: the reference is drawn on them (its head is where they put it)."""
+        k = IMAGE / poses.CANVAS
+        return [None if p is None else (p[0] * k, p[1] * k) for p in poses.side_pose(**poses.STANCE)]
+
+    def face_closeups(self) -> list[Path]:
+        """Close-ups of the human face on the photos (face_pass), for the likeness of a real person; [] for a creature, a covered
+        face, photos without one clear face."""
+        if self.plan.get("nonhuman") or self.plan.get("face_covered"):
+            return []
+        if self.reference.exists() and not face_pass.has_face(self.reference, self.stance_pixels()):   # drawn in a helmet: not its face
+            return []
+        return face_pass.closeups([Path(p) for p in self.plan.get("photos", [])[:4]], self.frames)
 
     def stage_reference(self) -> None:
         if self.reference.exists() and self.reference_rgba.exists():
@@ -257,14 +304,31 @@ class Character:
         prompt, depth, passport = inputs["prompt"], inputs["depth"], inputs["passport"]
         print(f"  reference prompt: {prompt}", flush=True)
 
-        def make(seed: int, raw: Path) -> Path:
-            return sdxl.render(prompt, seed, raw, IMAGE, IMAGE, references=inputs["photos"] or None, ref_weight=REFERENCE_PHOTOS,
-                               controls=[(depth, sdxl.DEPTH, 0.99), (inputs["skeleton"], sdxl.OPENPOSE, REFERENCE_POSE)], loras=REFERENCE_LORAS,
-                               init_image=inputs["guide"], denoise=GUIDE_DENOISE, steps=REFERENCE_STEPS,
-                               extra_negative=sheet_prompts.negative(passport) if passport else "")
+        # a creature is not held to the body of a human: the depth of the human stance at 0.99 and the stance painted as the start made a
+        # faceless yellow mannequin of Pikachu; its approved reference (H7) came from the skeleton 0.8, the body depth 0.6 and no painted start
+        creature = bool(self.plan.get("nonhuman"))
+        depth_s, pose_s, guide = (CREATURE_DEPTH, CREATURE_POSE, None) if creature else (0.99, REFERENCE_POSE, inputs["guide"])
 
-        drawn = self.draw("reference", make)
-        figure = sprites.keep_largest_component(Image.open(drawn).convert("RGBA"))
+        negative = ", ".join(x for x in (sheet_prompts.negative(passport) if passport else "", avoid(self.plan)) if x)
+        faces = self.face_closeups()
+
+        def make(seed: int, raw: Path) -> Path:
+            sdxl.render(prompt, seed, raw, IMAGE, IMAGE, references=inputs["photos"] or None, ref_weight=REFERENCE_PHOTOS,
+                        controls=[(depth, sdxl.DEPTH, depth_s), (inputs["skeleton"], sdxl.OPENPOSE, pose_s)]
+                        + ([(inputs["extras"], sdxl.DEPTH, EXTRAS_DEPTH)] if inputs["extras"] else []), loras=REFERENCE_LORAS,
+                        init_image=guide, denoise=GUIDE_DENOISE, steps=REFERENCE_STEPS, extra_negative=negative)
+            # the face of a real person: the head redrawn big from the faces on the photos (face_pass)
+            head_words = f"{self.plan['identity']} {STYLE_WORDS}" + (" Black and white, shades of gray only." if self.plan["monochrome"] else "")
+            if face_pass.redraw(raw, faces, head_words, seed + 1, IMAGE, negative, REFERENCE_LORAS, self.stance_pixels()):
+                print("  the face redrawn from the photos (InstantID)", flush=True)
+            return raw
+
+        raw_copy = self.frames / "_drawn_reference.png"
+        drawn = self.draw("reference", lambda seed, raw: shutil.copyfile(make(seed, raw), raw_copy))
+        figure = Image.open(drawn).convert("RGBA")
+        if raw_copy.exists():   # what the cut dropped inside the stance's silhouette (a pale tail) is given back
+            figure = sprites.restore_expected(figure, Image.open(raw_copy), Image.open(inputs["silhouette"]))
+        figure = sprites.keep_largest_component(figure)
         figure.save(self.reference_rgba)
         flat = Image.new("RGBA", figure.size, (128, 128, 128, 255))
         flat.alpha_composite(figure)
@@ -282,8 +346,13 @@ class Character:
         prompt = (f"{self.context.identity} {sheet_prompts.positive(self.colour_contract)} {PORTRAIT_WORDS} 16-bit pixel art with clean "
                   f"sharp outlines. Plain flat light gray background.")
         views = self.views(("head",))
+        faces = self.face_closeups()   # a real person: the face from the photos (InstantID), not only the small face of the reference
+        creature = bool(self.plan.get("nonhuman"))
+        bust = poses.render_skeleton(poses.BUST, self.frames / "_bust_skeleton.png", IMAGE)   # a portrait's composition, no raised fist
         drawn = self.draw("portrait", lambda seed, raw: sdxl.render(
-            prompt, seed, raw, IMAGE, IMAGE, references=views, ref_weight=1.0, loras=STYLE_LORAS,
+            prompt, seed, raw, IMAGE, IMAGE, references=views, ref_weight=PORTRAIT_REFERENCE[creature][0], ip_start=PORTRAIT_REFERENCE[creature][1], loras=STYLE_LORAS,
+            controls=[(bust, sdxl.OPENPOSE, PORTRAIT_POSE)],
+            identity=faces or None, identity_weight=PORTRAIT_FACE[0], identity_landmarks=PORTRAIT_FACE[1],
             extra_negative=sheet_prompts.negative(self.colour_contract) + ", " + PORTRAIT_NEGATIVE))
         out.parent.mkdir(parents=True, exist_ok=True)
         sprites.crop_to_figure(sprites.keep_largest_component(Image.open(drawn).convert("RGBA"))).save(out)   # the figure fills the square
@@ -350,7 +419,7 @@ class Character:
         if all(p.name in self.state["frames"] and fp.exists() for p, fp in zip(plist, finals)):
             return finals
         seed = self.seed + zlib.crc32(name.encode()) % 100000
-        for p, cut in zip(plist, sheets.draw(self.context, plist, seed, self.frames)):
+        for p, cut in zip(plist, sheets.draw(self.context, plist, seed, self.frames, negative_extra=avoid(self.plan))):
             shutil.copyfile(cut, self.frames / f"{p.name}.png")
             self.state["frames"][p.name] = {}
         for scratch in list(self.frames.glob("_cut_*")) + list(self.frames.glob("_cell*")) + list(self.frames.glob("_sheet_*")):
@@ -600,8 +669,9 @@ def portable(plan: dict) -> dict:
 
 
 def run_batch(entries: list[dict], plan_only: bool = False, redo: list[str] = (), rerolled: list[str] = (),
-              use_plan: bool = False) -> None:
-    plans = {}
+              use_plan: bool = False) -> list[str]:
+    """Returns the slugs that failed."""
+    plans, failed = {}, []
     if comfy.server_up():
         comfy.free_models()   # the LLM needs the card now
     print(f"=== Phase 1: LLM, photos and voice for {len(entries)} character(s) ===", flush=True)
@@ -614,24 +684,36 @@ def run_batch(entries: list[dict], plan_only: bool = False, redo: list[str] = ()
         if use_plan:   # a machine without the LLM (the server): the plan made elsewhere
             plans[slug] = portable(json.loads((CHARACTERS_DIR / slug / "plan.json").read_text(encoding="utf-8")))
             continue
-        plans[slug] = planner.make_plan(e["description"], e["seed"], CHARACTERS_DIR / slug, refs)
-        if plans[slug].get("photos") and not plans[slug].get("look"):
-            look = vlm.describe(plans[slug]["photos"])
-            if look:
-                plans[slug]["look"] = look
-                (CHARACTERS_DIR / slug / "plan.json").write_text(json.dumps(plans[slug], indent=2, ensure_ascii=False), encoding="utf-8")
-    if plan_only:
-        return
+        try:   # one character that fails does not cost the others of the batch
+            plans[slug] = planner.make_plan(e["description"], e["seed"], CHARACTERS_DIR / slug, refs)
+            if plans[slug].get("photos") and not plans[slug].get("look"):
+                look = vlm.describe(plans[slug]["photos"])
+                if look:
+                    plans[slug]["look"] = look
+                    (CHARACTERS_DIR / slug / "plan.json").write_text(json.dumps(plans[slug], indent=2, ensure_ascii=False), encoding="utf-8")
+        except Exception:
+            failed.append(slug)
+            plans.pop(slug, None)
+            print(f"[{slug}] FAILED", flush=True)
+            traceback.print_exc()
+    if plan_only or not plans:
+        return failed
     print("=== Phase 2: images (SDXL) ===", flush=True)
     comfy.ensure_server()
     comfy.free_models()
     for slug, plan in plans.items():
         print(f"[{slug}] drawing", flush=True)
-        character = Character(slug, plan)
-        if redo:
-            character.redo(list(redo))
-        character.build()
+        try:
+            character = Character(slug, plan)
+            if redo:
+                character.redo(list(redo))
+            character.build()
+        except Exception:
+            failed.append(slug)
+            print(f"[{slug}] FAILED", flush=True)
+            traceback.print_exc()
         comfy.free_models()
+    return failed
 
 
 def main() -> None:
@@ -659,7 +741,10 @@ def main() -> None:
         entries = [{"slug": args.slug, "description": args.description, "seed": args.seed, "refs": args.refs}]
     else:
         parser.error("give a description and --seed, or --roster")
-    run_batch(entries, args.plan_only, redo, rerolled, args.use_plan)
+    failed = run_batch(entries, args.plan_only, redo, rerolled, args.use_plan)
+    if failed:
+        print("Failed: " + ", ".join(failed), flush=True)
+        sys.exit(1)
 
 
 if __name__ == "__main__":

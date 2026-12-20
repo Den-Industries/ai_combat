@@ -1,18 +1,13 @@
-# ---------- environments and third-party installs (rebuilt, not ours)
+# ---------- environments and third-party installs (install.bat makes them)
 zenv/
-tts_env/
 searxng_env/
-searxng_src/
+searxng_py/
 searxng_app/
-searxng.zip
-searxng/
 ComfyUI_windows_portable/
-sd-scripts/
 __pycache__/
 *.pyc
-.dl_done
 
-# ---------- model weights (downloaded, far too big for git)
+# ---------- model weights (downloaded by install.bat, far too big for git)
 *.safetensors
 *.ckpt
 *.pt
@@ -20,36 +15,31 @@ __pycache__/
 *.bin
 *.onnx
 *.gguf
-sprite_forge/cv_models/
+sprite_forge/cv_models/*
+!sprite_forge/cv_models/haarcascade_frontalface_default.xml
 sprite_forge/tts_voices/
 
-# ---------- datasets and big inputs
-lora_dataset/
-pose_packs/
-
 # ---------- generated output
-_logs/
 *.log
-art/bots_final/
-art/bots_out/
-art/bots/design/*/
-pika_g/
-pika_h/
-pika_view/
+*.mp4
 sprite_forge/_*/
 sprite_forge/_*.png
-sprite_forge/tts_test/
 sprite_forge/references/
+sprite_forge/arenas/_overview.png
 
-# characters: only what defines one (its plan and the approved reference), not the hundreds of drawn frames
+# characters: only what defines one (its plan and the approved reference), not the hundreds of drawn frames;
+# the finished fighters ship in the release archive
 sprite_forge/characters/**
 !sprite_forge/characters/*/
 !sprite_forge/characters/*/plan.json
 !sprite_forge/characters/*/reference.png
 !sprite_forge/characters/*/reference_rgba.png
 
+# ---------- the package for a friend (make_package.bat) and the installer's downloads
+dist/
+setup/_downloads/
+
 # ---------- local and private
-.claude/settings.local.json
-*.docx
+.claude/
 .env
 *.key

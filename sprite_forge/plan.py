@@ -46,7 +46,7 @@ def make_plan(description: str, seed: int, char_dir: Path, references_dir: Path 
 
     with llm_flavor.llm_session():
         image_description = step("image_description", lambda: llm_flavor.translate_to_english(description))
-        context = step("context", lambda: llm_flavor.fetch_wikipedia_extract(image_description))
+        context = step("context", lambda: llm_flavor.fetch_wikipedia_extract(description, image_description))   # the request as written first
         step("catchphrase", lambda: llm_flavor.generate_catchphrase(description, context))
         enriched = step("enriched_description",
                         lambda: llm_flavor.enrich_description_from_wikipedia(image_description, context))
@@ -75,7 +75,10 @@ def make_plan(description: str, seed: int, char_dir: Path, references_dir: Path 
                                                                  grounded=bool(photo_paths)))
         look = step("iconic_look", lambda: llm_flavor.describe_iconic_look(base, context) if photo_paths else "")
         step("face_covered", lambda: llm_flavor.has_covered_face(base, context))
-        step("identity", lambda: character_spec.describe_character(spec, base, nonhuman) + (f" {look}" if look else ""))
+        identity = step("identity", lambda: character_spec.describe_character(spec, base, nonhuman) + (f" {look}" if look else ""))
+        step("extras", lambda: llm_flavor.body_extras(identity, context))
+        step("proportions", lambda: llm_flavor.body_proportions(identity, context))   # short legs, a big head ...: a mild nudge of the template   # a tail, long ears, horns, wings: drawn onto the depth maps
+        step("avoid", lambda: llm_flavor.things_to_avoid(identity, context))   # what is drawn wrongly onto it: clothes on an animal, a tail on the back
         attack = step("special_attack", lambda: llm_flavor.generate_special_attack(base, context))
         step("special_moves", lambda: llm_flavor.generate_special_moves(base, context))
         step("particle", lambda: dict(zip(("noun", "parts"),

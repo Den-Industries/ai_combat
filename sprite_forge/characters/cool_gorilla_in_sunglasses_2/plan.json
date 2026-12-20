@@ -2,45 +2,14 @@
   "description": "Cool gorilla in sunglasses",
   "seed": 3002,
   "image_description": "Cool gorilla in sunglasses",
-  "context": null,
   "catchphrase": "Knockout or snack time!",
-  "enriched_description": "Cool gorilla in sunglasses",
-  "nonhuman": true,
-  "features": [
-    "sunglasses"
-  ],
   "photos": [
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_0.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_1.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_2.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_3.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_4.png"
+    "D:\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_0.png",
+    "D:\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_1.png",
+    "D:\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_2.png",
+    "D:\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_3.png",
+    "D:\\ai_combat\\sprite_forge\\references\\cool_gorilla_in_sunglasses_2\\gorilla_manual_ref_4.png"
   ],
-  "shared_trait": null,
-  "base_description": "Cool gorilla in sunglasses",
-  "monochrome": false,
-  "spec": {
-    "gender": "none",
-    "age": "",
-    "build": "",
-    "face": "",
-    "hair": "",
-    "headwear": "",
-    "top_color": "",
-    "top_item": "",
-    "bottom_color": "",
-    "bottom_item": "",
-    "footwear_color": "",
-    "footwear_item": "",
-    "skin_or_fur": "",
-    "mode": "grounded",
-    "accessories": [
-      "sunglasses"
-    ]
-  },
-  "iconic_look": "",
-  "face_covered": false,
-  "identity": "Cool gorilla in sunglasses. With sunglasses.",
   "special_attack": {
     "name": "Smoky Roar",
     "pose_description": "The cool gorilla in sunglasses stands mighty, arms extended, roaring loudly, sending smoky rings swirling from his chest."
@@ -71,7 +40,7 @@
     "archetype": "heroic_human",
     "gender": "male"
   },
-  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\cool_gorilla_in_sunglasses_2\\voice\\catchphrase.wav",
+  "voice": "D:\\ai_combat\\sprite_forge\\characters\\cool_gorilla_in_sunglasses_2\\voice\\catchphrase.wav",
   "special_voices": {
     "ultimate": "voice/special_ultimate.wav",
     "neutral": "voice/special_neutral.wav",
@@ -95,73 +64,110 @@
     ]
   },
   "faces": [],
-  "look_reference": {
-    "clothes": [
-      {
-        "item": "suit jacket",
-        "colour": "grey",
-        "sleeves": "long"
-      },
-      {
-        "item": "cape",
-        "colour": "red",
-        "sleeves": "none"
-      }
-    ],
+  "context": null,
+  "enriched_description": "Cool gorilla in sunglasses",
+  "nonhuman": true,
+  "features": [
+    "sunglasses"
+  ],
+  "shared_trait": null,
+  "base_description": "Cool gorilla in sunglasses",
+  "monochrome": false,
+  "spec": {
+    "gender": "none",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
     "accessories": [
-      {
-        "item": "gloves",
-        "colour": "red",
-        "where": "hand"
-      }
-    ],
-    "hair": "black short",
-    "shoes": "black",
-    "source": "vlm",
-    "photos": 1
+      "sunglasses"
+    ]
   },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Cool gorilla in sunglasses. With sunglasses.",
+  "avoid": [
+    "clothes",
+    "shoes",
+    "loincloth",
+    "cape",
+    "hat",
+    "jewelry",
+    "armor",
+    "weapons",
+    "tail"
+  ],
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 0.92,
+    "legs": 0.9,
+    "arms": 1.08,
+    "width": 1.2,
+    "torso": 1.0
+  },
+  "look_reference": {},
   "sheet_prompts": {
-    "wear": "Wearing a grey suit jacket, a red cape, a red gloves on the hand, black short hair, black shoes.",
+    "colours": {
+      "black": 0.424,
+      "dark gray": 0.259,
+      "gray": 0.091,
+      "white": 0.082,
+      "blue": 0.07,
+      "light gray": 0.064,
+      "dark blue": 0.01
+    },
+    "bands": {
+      "headwear": "white",
+      "top": "dark gray",
+      "bottom": "dark gray",
+      "footwear": "dark gray"
+    },
+    "source": "measured",
+    "wear": "Wearing white hair, a dark gray top, dark gray trousers, dark gray shoes. The blue appears only as small details.",
     "accents": [
       {
-        "colour": "red",
+        "colour": "blue",
         "item": "a small detail"
       }
     ],
     "never": [
-      "red sleeves",
-      "red arms",
-      "red trousers",
-      "red legs",
-      "red belt",
-      "red shorts"
+      "blue sleeves",
+      "blue arms",
+      "blue trousers",
+      "blue legs"
     ],
-    "colours": {},
-    "bands": {},
     "paint": {
       "outer": [
-        41,
-        53,
-        74
+        52,
+        58,
+        76
       ],
       "lower": [
-        40,
-        51,
-        68
+        48,
+        54,
+        71
       ],
       "shoes": [
-        46,
-        54,
-        70
+        43,
+        49,
+        64
       ],
-      "hair": "black",
-      "accents": [
-        {
-          "item": "gloves",
-          "colour": "red"
-        }
-      ]
-    },
-    "source": "vlm"
+      "hair": "white",
+      "accents": []
+    }
   }
 }

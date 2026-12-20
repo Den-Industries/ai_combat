@@ -42,7 +42,7 @@ def draw(folder: Path, seed: int) -> Path:
     import comfy
     import sdxl
     place = json.loads((folder / "place.json").read_text(encoding="utf-8"))
-    scene = re.sub(r"[^.]*(fighters?|figures?|characters?|people|persons?|duel|battl\w*|square off|squares off)[^.]*\.?", "", place["scene"], flags=re.I).strip() or place["name"]
+    scene = re.sub(r"[^.]*\b(fighters?|figures?|characters?|people|persons?|duel|battl\w*|square off|squares off)\b[^.]*\.?", "", place["scene"], flags=re.I).strip() or place["name"]
     prompt = f"{scene}. {STYLE}."   # the scene may only be scenery: a sentence that names a fighter or a figure is dropped
     out = folder / "arena.png"
     comfy.resilient(sdxl.render, prompt, seed, out, WIDTH, HEIGHT, loras=[(sdxl.PIXEL, 0.4)],

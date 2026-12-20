@@ -1,17 +1,19 @@
 {
-  "description": "Shrek",
-  "seed": 3107,
-  "image_description": "Shrek",
-  "context": "Shrek is a 2001 American animated fantasy comedy film directed by Andrew Adamson and Vicky Jenson, and written by Ted Elliott, Terry Rossio, Joe Stillman, and Roger S. H. Schulman, loosely based on the 1990 children's picture book Shrek! by William Steig. It is the first installment in the Shrek film series, and stars Mike Myers, Eddie Murphy, Cameron Diaz and John Lithgow. In the film, an embittered ogre named Shrek finds his home in the swamp overrun by fairy tale creatures banished by the obsessive ruler Lord Farquaad (Lithgow). With the help of Donkey (Murphy), Shrek makes a pact with Farquaad to rescue Princess Fiona (Diaz) in exchange for regaining control of his swamp.",
-  "catchphrase": "Fairy tales are stupid, let's fight!",
-  "enriched_description": "Shrek, ogre",
+  "description": "Шрек",
+  "seed": 4242,
+  "image_description": "Shrek male",
+  "context": "Shrek — компьютерная игра по мотивам полнометражного мультфильма «Шрек». Официальный релиз игры состоялся 14 ноября 2001 года для игровой приставки Xbox.",
+  "catchphrase": "Fatty, but fiesty!",
+  "enriched_description": "Shrek male",
   "nonhuman": true,
   "features": [],
   "photos": [
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\shrek\\web_reference_0.png"
+    "D:\\AIC test\\AI_Combat\\sprite_forge\\references\\shrek\\web_reference_0.png",
+    "D:\\AIC test\\AI_Combat\\sprite_forge\\references\\shrek\\web_reference_1.png",
+    "D:\\AIC test\\AI_Combat\\sprite_forge\\references\\shrek\\web_reference_2.png"
   ],
   "shared_trait": null,
-  "base_description": "Shrek, ogre",
+  "base_description": "Shrek male",
   "monochrome": false,
   "spec": {
     "gender": "male",
@@ -30,40 +32,58 @@
     "mode": "grounded",
     "accessories": []
   },
-  "iconic_look": "Green skin, pointy ears, brown hair, signature prop is a donkey.",
+  "iconic_look": "Green skin, pointy ears, stubble beard, short curly hair, stocky build, key colors green and brown, signature prop is a sword.",
   "face_covered": false,
-  "identity": "Shrek, ogre. Green skin, pointy ears, brown hair, signature prop is a donkey.",
+  "identity": "Shrek male. Green skin, pointy ears, stubble beard, short curly hair, stocky build, key colors green and brown, signature prop is a sword.",
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 1.0,
+    "legs": 0.9,
+    "arms": 0.9,
+    "width": 1.2,
+    "torso": 1.0
+  },
+  "avoid": [
+    "tail growing from the back",
+    "tail growing from the shoulders",
+    "tail on the head"
+  ],
   "special_attack": {
-    "name": "Swampy Slam",
-    "pose_description": "Shrek raises his massive green arms, each clutching a giant swamp leaf, and brings them down with force, creating a wave of murky green water."
+    "name": "Splat Slap",
+    "pose_description": "Shrek raises his green arms, summoning gigantic green fists. The fists collide mid-air, sending a massive splatter of green goo outward."
   },
   "special_moves": [
     {
-      "name": "Fart Fog Cannon",
-      "pose_description": "Shrek raises his left arm, gripping a pointy green tube. He lets out a loud fart, thick fog billowing from his body."
+      "name": "Mushroom Toss",
+      "pose_description": "Shrek wields a giant green mushroom, flinging it forward with a mighty heave."
     },
     {
-      "name": "Donkey Dash",
-      "pose_description": "Shrek grabs Donkey by the tail and charges forward, the donkey's hind legs swinging wildly."
+      "name": "Ogretale Rush",
+      "pose_description": "Shrek holds a megaphone to his mouth, charging forward with a powerful shout echoing in the air."
     },
     {
-      "name": "Puff Up and Swoop",
-      "pose_description": "Shrek expands his body, raising his arms wide as he soars upwards, a small whirlwind forming around him."
+      "name": "Gargantuan Leap",
+      "pose_description": "Shrek flexes his muscles, launching himself into the air with a loud roar, creating a shockwave."
     },
     {
-      "name": "Stomp of the Swamp",
-      "pose_description": "Shrek plants his feet, cracking the ground as he thrusts his fists into the earth, sending a shockwave outwards."
+      "name": "Stone Slam",
+      "pose_description": "Shrek grasps a massive stone fist, slamming it into the ground with a force that shakes the earth."
     }
   ],
   "particle": {
-    "noun": "Shovel",
-    "parts": ""
+    "noun": "Green Slime",
+    "parts": "Green slime, slimy texture, oval shape, no specific material, green color"
   },
   "voice_type": {
     "archetype": "monstrous",
     "gender": "male"
   },
-  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\shrek\\voice\\catchphrase.wav",
+  "voice": "D:\\AIC test\\AI_Combat\\sprite_forge\\characters\\shrek\\voice\\catchphrase.wav",
   "special_voices": {
     "ultimate": "voice/special_ultimate.wav",
     "neutral": "voice/special_neutral.wav",
@@ -73,17 +93,141 @@
   },
   "meme": {
     "file": "meme.jpg",
-    "title": "Shrek running GIF Template meme",
-    "page": "https://imgflip.com/memesearch?q=Shrek",
+    "title": "Шрек Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=%D0%A8%D1%80%D0%B5%D0%BA",
     "licence": "imgflip meme template (the picture belongs to its owners)",
-    "url": "https://i.imgflip.com/2/5cxb8b.jpg"
+    "url": "https://i.imgflip.com/4/76iu0c.jpg"
   },
   "sounds": {
-    "query": "Shrek",
+    "query": "Шрек",
     "files": [
-      "1_shrek-oh-hello-there_nhnoZHY.wav",
-      "2_shrek-oh-hello-there.wav",
-      "3_somebodycena.wav"
+      "1_shrek-sambadi.wav",
+      "2_shrek-mstiteli.wav"
     ]
+  },
+  "look": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "brown",
+        "sleeves": "long"
+      },
+      {
+        "item": "vest",
+        "colour": "brown",
+        "sleeves": "long"
+      },
+      {
+        "item": "shirt",
+        "colour": "white",
+        "sleeves": "long"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "tie",
+        "colour": "black",
+        "where": "chest"
+      },
+      {
+        "item": "belt",
+        "colour": "brown",
+        "where": "waist"
+      }
+    ],
+    "hair": "green short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 3
+  },
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "vest",
+        "colour": "brown",
+        "sleeves": "none"
+      },
+      {
+        "item": "pants",
+        "colour": "white",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "belt",
+        "colour": "brown",
+        "where": "waist"
+      }
+    ],
+    "hair": "green short",
+    "shoes": "brown",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a brown suit jacket, a brown vest, a white shirt, a black tie on the chest, a brown belt on the waist, green short hair, black shoes.",
+    "accents": [
+      {
+        "colour": "white",
+        "item": "a small detail"
+      },
+      {
+        "colour": "black",
+        "item": "a small detail"
+      },
+      {
+        "colour": "brown",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "white sleeves",
+      "white arms",
+      "white trousers",
+      "white legs",
+      "white belt",
+      "white shorts",
+      "black sleeves",
+      "black arms",
+      "black trousers",
+      "black legs",
+      "black belt",
+      "black shorts",
+      "brown trousers",
+      "brown legs",
+      "brown shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        213,
+        226,
+        125
+      ],
+      "lower": [
+        130,
+        143,
+        103
+      ],
+      "shoes": [
+        76,
+        47,
+        31
+      ],
+      "hair": "green",
+      "accents": [
+        {
+          "item": "tie",
+          "colour": "black"
+        },
+        {
+          "item": "belt",
+          "colour": "brown"
+        }
+      ]
+    },
+    "source": "vlm"
   }
 }

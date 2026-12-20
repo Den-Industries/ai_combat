@@ -1,18 +1,22 @@
 """The one image model of the project: SDXL base in ComfyUI with SDXL ControlNets for the pose (xinsir OpenPose / depth), an
-IP-Adapter for the character's reference image, a real CFG with a negative prompt and optional LoRAs (a speed LoRA such
-as Hyper-SDXL, a style LoRA such as Pixel Art XL).
+IP-Adapter for the character's reference image, a real CFG with a negative prompt and optional LoRAs (the style LoRA
+Pixel Art XL), InstantID for the face of a real person.
 """
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 import comfy
 
-BASE = "sd_xl_base_1.0.safetensors"
+# the weights are smaller copies of the originals (the UNet and the ControlNets in fp8, CLIP-Vision in fp16: lite_weights.py): half
+# the RAM, the pictures the same; with the originals a reference took 16-18 GB of RAM and a 16 GB machine swapped
+BASE = "sd_xl_base_1.0_fp8.safetensors"
 PIXEL = "pixel-art-xl.safetensors"   # the pixel-art style LoRA (nerijs/pixel-art-xl, 170 MB)
-OPENPOSE = "xinsir-openpose-sdxl.safetensors"
-DEPTH = "xinsir-depth-sdxl.safetensors"
+OPENPOSE = "xinsir-openpose-sdxl_fp8.safetensors"
+DEPTH = "xinsir-depth-sdxl_fp8.safetensors"
 IP_ADAPTER = "ip-adapter-plus_sdxl_vit-h.safetensors"
-CLIP_VISION = "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"
+INSTANTID = "ip-adapter.bin"   # models/instantid (InstantX/InstantID); needs the ComfyUI_InstantID node and insightface antelopev2
+INSTANTID_NET = "instantid-controlnet_fp8.safetensors"
+CLIP_VISION = "CLIP-ViT-H-14-fp16.safetensors"
 
 
 @dataclass
@@ -30,6 +34,12 @@ class Settings:
     reference_weight: float = 0.6
     ip_weight_type: str = "linear"   # IPAdapterAdvanced weight_type: linear | style transfer | strong style transfer | ...
     ip_scaling: str = "V only"
+    ip_model: str = IP_ADAPTER
+    ip_start: float = 0.0           # the share of the steps before the IP-Adapter acts: the composition is set without it
+    identity: list | None = None    # photos of a real person's face for InstantID
+    identity_kps: str | None = None   # the picture whose face landmarks (place, turn) the drawn face follows; None: the photos'
+    identity_weight: float = 0.8
+    identity_landmarks: float = 0.8
     steps: int = 4
     sampler: str = "euler_ancestral"
     scheduler: str = "sgm_uniform"
@@ -71,6 +81,24 @@ def workflow(prompt: str, seed: int, width: int, height: int, controls: list, re
             "strength": strength, "start_percent": 0.0, "end_percent": end, "vae": ["ckpt", 2]}}
         positive, negative = [f"apply{i}", 0], [f"apply{i}", 1]
     model = base_model
+    if s.identity:   # InstantID: the face of a real person from photos (an insightface embedding, not the look of the picture)
+        wf["iid_model"] = {"class_type": "InstantIDModelLoader", "inputs": {"instantid_file": INSTANTID}}
+        wf["iid_face"] = {"class_type": "InstantIDFaceAnalysis", "inputs": {"provider": "CPU"}}
+        wf["iid_net"] = {"class_type": "ControlNetLoader", "inputs": {"control_net_name": INSTANTID_NET}}
+        wf["iid0"] = {"class_type": "LoadImage", "inputs": {"image": s.identity[0]}}
+        last = "iid0"
+        for i, name in enumerate(s.identity[1:], 1):
+            wf[f"iid{i}"] = {"class_type": "LoadImage", "inputs": {"image": name}}
+            wf[f"iidbatch{i}"] = {"class_type": "ImageBatch", "inputs": {"image1": [last, 0], "image2": [f"iid{i}", 0]}}
+            last = f"iidbatch{i}"
+        inputs = {"instantid": ["iid_model", 0], "insightface": ["iid_face", 0], "control_net": ["iid_net", 0], "image": [last, 0],
+                  "model": model, "positive": positive, "negative": negative, "ip_weight": s.identity_weight,
+                  "cn_strength": s.identity_landmarks, "start_at": 0.0, "end_at": 1.0, "noise": 0.0, "combine_embeds": "average"}
+        if s.identity_kps:   # where the face is and how it is turned: the landmarks of this picture, not of the photos
+            wf["iid_kps"] = {"class_type": "LoadImage", "inputs": {"image": s.identity_kps}}
+            inputs["image_kps"] = ["iid_kps", 0]
+        wf["iid"] = {"class_type": "ApplyInstantIDAdvanced", "inputs": inputs}
+        model, positive, negative = ["iid", 0], ["iid", 1], ["iid", 2]
     if reference is not None:
         names = reference if isinstance(reference, list) else [reference]
         wf["ref"] = {"class_type": "LoadImage", "inputs": {"image": names[0]}}
@@ -79,11 +107,11 @@ def workflow(prompt: str, seed: int, width: int, height: int, controls: list, re
             wf[f"ref{i}"] = {"class_type": "LoadImage", "inputs": {"image": name}}
             wf[f"refbatch{i}"] = {"class_type": "ImageBatch", "inputs": {"image1": [last, 0], "image2": [f"ref{i}", 0]}}
             last = f"refbatch{i}"
-        wf["ip_model"] = {"class_type": "IPAdapterModelLoader", "inputs": {"ipadapter_file": IP_ADAPTER}}
+        wf["ip_model"] = {"class_type": "IPAdapterModelLoader", "inputs": {"ipadapter_file": s.ip_model}}
         wf["clipvision"] = {"class_type": "CLIPVisionLoader", "inputs": {"clip_name": CLIP_VISION}}
         wf["ip"] = {"class_type": "IPAdapterAdvanced", "inputs": {
             "model": model, "ipadapter": ["ip_model", 0], "image": [last, 0], "weight": s.reference_weight,
-            "weight_type": s.ip_weight_type, "combine_embeds": "concat", "start_at": 0.0, "end_at": 1.0,
+            "weight_type": s.ip_weight_type, "combine_embeds": "concat", "start_at": s.ip_start, "end_at": 1.0,
             "embeds_scaling": s.ip_scaling, "clip_vision": ["clipvision", 0]}}
         model = ["ip", 0]
     if style:   # the art style: a second IP-Adapter on pictures of the style, applied as "style transfer" (not their content)
@@ -119,6 +147,9 @@ def generate(prompt: str, seed: int, out_path: Path, settings: Settings | None =
     reference = ([comfy.upload_image(p) for p in ref] if isinstance(ref, list) else comfy.upload_image(ref)) if ref is not None else None
     init = comfy.upload_image(init_image) if init_image is not None else None
     style = [comfy.upload_image(Path(p)) for p in settings.style] if settings.style else None
+    if settings.identity:
+        settings = replace(settings, identity=[comfy.upload_image(Path(p)) for p in settings.identity],
+                           identity_kps=comfy.upload_image(Path(settings.identity_kps)) if settings.identity_kps else None)
     return comfy.run_workflow(workflow(prompt, seed, width, height, controls, reference, settings, init, style), out_path,
                               timeout=timeout)
 
@@ -134,14 +165,17 @@ NEGATIVE = ("(three legs:1.5), (extra legs:1.5), (three arms:1.4), (extra arms:1
 def render(prompt: str, seed: int, out_path: Path, width: int = 1024, height: int = 1024, references: list | None = None,
            ref_weight: float = 0.9, controls: list | None = None, negative: str = NEGATIVE, cfg: float = 5.0,
            steps: int = 14, ip_type: str = "linear", extra_negative: str = "", loras: list | None = None,
-           style: list | None = None, style_weight: float = 0.6, init_image: Path | None = None, denoise: float = 0.8) -> Path:
+           style: list | None = None, style_weight: float = 0.6, init_image: Path | None = None, denoise: float = 0.8, ip_model: str = IP_ADAPTER, ip_start: float = 0.0,
+           identity: list | None = None, identity_kps: Path | None = None, identity_weight: float = 0.8, identity_landmarks: float = 0.8) -> Path:
     """The one way the project draws a picture: SDXL base with a real CFG and a negative prompt; the character through
     the IP-Adapter (`references`: square pictures of the same size, one batch), the body through ControlNets
     (`controls`: (image, net file, strength[, the share of the steps it acts for]): DEPTH or OPENPOSE)."""
     settings = Settings(
         controls=[Control(Path(c[0]), c[1], c[2], *(c[3:4])) for c in (controls or [])],
-        reference=[Path(r) for r in references] if references else None, reference_weight=ref_weight, ip_weight_type=ip_type,
+        reference=[Path(r) for r in references] if references else None, reference_weight=ref_weight, ip_weight_type=ip_type, ip_model=ip_model, ip_start=ip_start,
         steps=steps, sampler="dpmpp_2m", scheduler="karras", checkpoint=BASE, cfg=cfg, loras=list(loras or []),
         style=[Path(x) for x in style] if style else None, style_weight=style_weight, denoise=denoise,
-        negative=negative + (", " + extra_negative if extra_negative else ""))
+        negative=negative + (", " + extra_negative if extra_negative else ""),
+        identity=list(identity) if identity else None, identity_kps=identity_kps, identity_weight=identity_weight,
+        identity_landmarks=identity_landmarks)
     return generate(prompt, seed, out_path, settings, width, height, init_image=init_image)

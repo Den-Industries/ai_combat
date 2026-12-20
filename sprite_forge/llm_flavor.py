@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from reference_lookup import _get_json, _wikipedia_title
 
-OLLAMA_HOST = "http://127.0.0.1:11434"
+OLLAMA_HOST = os.environ.get("SPRITE_OLLAMA", "http://127.0.0.1:11434")   # a bigger model on the server through a tunnel
 # SPRITE_FORGE_LLM_CPU=1 runs the model on the CPU instead of the GPU: slower,
 # but it lets an LLM call happen while ComfyUI is busy with an unrelated job
 # (the whole project is built around the 6GB card never holding both at once).
@@ -222,14 +222,39 @@ def _strip_cast_mentions(text: str) -> str:
     return " ".join(kept)
 
 
-def fetch_wikipedia_extract(character_description: str, max_chars: int = 1500) -> str | None:
-    title = _wikipedia_title(character_description)
-    if not title:
+def fetch_wikipedia_extract(*queries: str, max_chars: int = 1500) -> str | None:
+    """The Wikipedia summary of the character: the queries in order (the request as the user wrote it first, in the Wikipedia of its language:
+    "Папич" is an article of ru.wikipedia, its transliteration "Papič" is nothing in en.wikipedia), the first that finds an article wins."""
+    from reference_lookup import wiki_host
+    for query in dict.fromkeys(q for q in queries if q):
+        title = _wikipedia_title(query)
+        if not title:
+            continue
+        host = wiki_host(query)
+        summary = _get_json(f"https://{host}/api/rest_v1/page/summary/{urllib.parse.quote(title)}")
+        if (summary or {}).get("type") == "disambiguation":   # "Папич": a list of people and a village; the character is one of them
+            title = _pick_meaning(host, title, queries)
+            summary = _get_json(f"https://{host}/api/rest_v1/page/summary/{urllib.parse.quote(title)}") if title else None
+        extract = (summary or {}).get("extract", "")
+        extract = _strip_unsafe_context(_strip_cast_mentions(extract)) if extract else extract
+        if extract:
+            return extract[:max_chars]
+    return None
+
+
+def _pick_meaning(host: str, title: str, queries: tuple) -> str | None:
+    """The article a disambiguation page means for this character: the language model picks it from the page's links, told the request and
+    its translation (the translation usually says what the character is: "Streamer Papič")."""
+    data = _get_json(f"https://{host}/w/api.php?action=query&prop=links&plnamespace=0&pllimit=60&format=json&titles={urllib.parse.quote(title)}")
+    options = [l["title"] for page in ((data or {}).get("query", {}).get("pages", {}) or {}).values() for l in page.get("links", [])]
+    if not options:
         return None
-    summary = _get_json(f"https://en.wikipedia.org/api/rest_v1/page/summary/{urllib.parse.quote(title)}")
-    extract = (summary or {}).get("extract", "")
-    extract = _strip_unsafe_context(_strip_cast_mentions(extract)) if extract else extract
-    return extract[:max_chars] if extract else None
+    listed = "\n".join(f"{i}. {o}" for i, o in enumerate(options, 1))
+    answer = _chat_safe(f"A character for a fighting game is requested as: {' / '.join(q for q in queries if q)}.\n"
+                        f"Which of these Wikipedia articles is about that character? Answer with the number only, 0 if none.\n{listed}", 0.0)
+    m = re.search(r"\d+", answer or "")
+    k = int(m.group()) if m else 0
+    return options[k - 1] if 1 <= k <= len(options) else None
 
 
 def enrich_description_from_wikipedia(character_description: str, context: str | None = None) -> str:
@@ -513,14 +538,19 @@ def classify_body_plan(character_description: str, context: str | None = None) -
     return all(v.startswith("no") for v in votes)
 
 
+_COLOR_WORDS = re.compile(
+    r"\b(?:red|orange|yellow|green|blue|purple|violet|pink|brown|black|white|gr[ae]y|golden|gold|silver)\b",
+    re.IGNORECASE,
+)
+
+
 BUILD_QUESTIONS = {
-    "head": "how big is this character's HEAD relative to its body (tiny = very small, normal = like a human, huge = much bigger than a human's)",
-    "legs": "how long are this character's LEGS relative to its height (tiny = very stubby, normal = like a human)",
-    "arms": "how long are this character's ARMS relative to its height (tiny = very stubby, normal = like a human)",
-    "width": "how wide, thick or round is this character's BODY (tiny = very thin, normal = like a human, huge = very round or very bulky)",
+    "head": "how big is its head compared to its body",
+    "legs": "how long are its legs compared to its body",
+    "arms": "how long are its arms compared to its body",
+    "width": "how wide and bulky is its body",
 }
-BUILD_SCALE = {   # the answer (one word) -> the multiplier of the human template, per part. Mild on purpose: 1.8 for the head and 1.45 for the body
-    # (the first values) turned the depth map into a blob and the sheets into faceless lumps; the profile may only nudge the template
+BUILD_SCALE = {   # the one-word answer -> the multiplier of the human template, mild on purpose (a strong profile made a doll of a person)
     "head": {"tiny": 0.92, "short": 0.96, "normal": 1.0, "long": 1.12, "huge": 1.25},
     "legs": {"tiny": 0.82, "short": 0.9, "normal": 1.0, "long": 1.08, "huge": 1.12},
     "arms": {"tiny": 0.82, "short": 0.9, "normal": 1.0, "long": 1.08, "huge": 1.12},
@@ -529,25 +559,18 @@ BUILD_SCALE = {   # the answer (one word) -> the multiplier of the human templat
 
 
 def body_proportions(character_description: str, context: str | None = None) -> dict:
-    """The build of the character against a normal human fighter (1.0 = as a human): head size, leg length, arm length, body width
-    (poses.PROFILE). The skeleton the character is drawn on, the depth map and the warp are built from it: a short-legged big-headed mascot
-    is not drawn on the skeleton of an athlete. The 7B model cannot give numbers (it copies the examples) but answers a one-word judgement
-    consistently, so every part is a separate question, three votes, the answer mapped to a multiplier (BUILD_SCALE)."""
+    """The build of the character against a normal adult human (poses.PROFILE, 1.0 = as a human): one-word judgements (tiny .. huge) of the
+    head, the legs, the arms and the width, three votes each, mapped to mild multipliers (BUILD_SCALE). A guess: it only nudges the template."""
     out = {}
     for part, question in BUILD_QUESTIONS.items():
-        prompt = (f"{_context_block(context)}Character: {character_description}\n\nCompared to a normal adult human, {question}?\nAnswer with ONE word from: tiny, short, normal, long, huge.")
+        prompt = (f"{_context_block(context)}Character: {character_description}\n\nCompared to a normal adult human, {question}?\n"
+                  f"Answer with ONE word from: tiny, short, normal, long, huge.")
         votes = [_chat(prompt, temperature=0.3).strip().lower().strip('. "') for _ in range(3)]
         votes = [v for v in votes if v in BUILD_SCALE[part]]
         word = max(set(votes), key=votes.count) if votes else "normal"
         out[part] = BUILD_SCALE[part][word]
     out["torso"] = 1.0
     return out
-
-
-_COLOR_WORDS = re.compile(
-    r"\b(?:red|orange|yellow|green|blue|purple|violet|pink|brown|black|white|gr[ae]y|golden|gold|silver)\b",
-    re.IGNORECASE,
-)
 
 
 def extract_named_items(character_description: str, context: str | None = None) -> list[str]:
@@ -801,7 +824,8 @@ def describe_iconic_look(character_description: str, context: str | None = None)
         f"{_context_block(context)}Character: {character_description}\n\n"
         f"If this is a well-known character (fictional or real), describe in ONE sentence of at most 30 words "
         f"how they are always drawn or seen: the costume, what is on the head (helmet, mask, hat, hair), "
-        f"the key colors and the signature props. Plain English, visual facts only. "
+        f"the face and the hair, the build, the key colors and the signature props. Plain English, visual facts about the person or creature "
+        f"only: never where they are, what they sit at or what they do (no room, desk, computer, chair, stage, microphone). "
         f"If you do not know this character, output exactly NONE."
     )
     answer = (_chat_safe(prompt, temperature=0.2).strip().splitlines() or [""])[0]
@@ -815,3 +839,37 @@ def has_covered_face(character_description: str, context: str | None = None) -> 
     return _judge(f"{_context_block(context)}Character: {character_description}\n"
                   f"Is this character normally drawn with the whole face hidden behind a helmet, a full mask or "
                   f"a visor, so that no human face is visible?")
+
+
+def things_to_avoid(character_description: str, context: str | None = None) -> list[str]:
+    """What an artist might wrongly add to this character and it does not have: the negative prompt of its pictures. Pieces of clothing it
+    never wears (a naked animal or creature: clothes, boots, gloves, a loincloth, a fur skirt) and a tail in the wrong place: a character
+    with a tail gets the tail forbidden on its back, its shoulders and its head (it grows from the lower back), one without a tail any tail."""
+    raw = _chat_safe(f"{_context_block(context)}Character: {character_description}\n\n"
+                     f"An artist drawing this character as a full-body fighting game sprite might add clothing, accessories or body parts it "
+                     f"does NOT have (for example clothes or a loincloth on an animal that wears none, shoes on bare paws, a cape on someone "
+                     f"without one). List up to 8 such things this character must NOT have, comma-separated, plain English nouns, "
+                     f"nothing else. Answer 'none' if there is nothing.", temperature=0.2)
+    items = [w.strip(" .'\"").lower() for w in re.split(r"[,\n]", raw or "") if w.strip(" .'\"")]
+    items = [w for w in items if w != "none" and len(w) < 40][:8]
+    if _judge(f"{_context_block(context)}Character: {character_description}\nDoes this character have a tail?", votes=3, need=2):
+        items += ["tail growing from the back", "tail growing from the shoulders", "tail on the head"]
+    else:
+        items.append("tail")
+    return items
+
+
+def body_extras(character_description: str, context: str | None = None) -> dict:
+    """What the character has beyond a human body (poses.EXTRAS, drawn onto its depth maps): a tail (none | short | long), ears (normal |
+    long: standing long ears | round: big round ears on top of the head), horns, wings. One-word answers, three votes each."""
+    def word(question: str, choices: tuple, default: str) -> str:
+        prompt = (f"{_context_block(context)}Character: {character_description}\n\n{question}\n"
+                  f"Answer with ONE word from: {', '.join(choices)}.")
+        votes = [_chat(prompt, temperature=0.3).strip().lower().strip('. "') for _ in range(3)]
+        votes = [v for v in votes if v in choices]
+        return max(set(votes), key=votes.count) if votes else default
+    return {"tail": word("Does this character have a tail, and how long is it compared to its body?", ("none", "short", "long"), "none"),
+            "ears": word("What ears does this character have? normal: like a human's or hidden; long: long ears standing up from the top of "
+                         "the head; round: big round ears on top of the head.", ("normal", "long", "round"), "normal"),
+            "horns": _judge(f"{_context_block(context)}Character: {character_description}\nDoes this character have horns?", votes=3, need=2),
+            "wings": _judge(f"{_context_block(context)}Character: {character_description}\nDoes this character have wings?", votes=3, need=2)}

@@ -305,7 +305,9 @@ def find_reference_images(character_description: str, out_dir: Path, max_images:
     # being filtered down to nothing.
     pool_size = max_images + 5
 
-    for source_fn in (_wikipedia_images, _openverse_images, _searxng_images, _brave_images):
+    # SearXNG before Openverse: Openverse matches tags, not what the picture shows ("Shrek" gave a man at an airport, a home-made
+    # costume and a statue), and the first source that answers is the only one used
+    for source_fn in (_wikipedia_images, _searxng_images, _openverse_images, _brave_images):
         urls = source_fn(character_description, pool_size)
         if not urls:
             continue

@@ -114,7 +114,7 @@ def render_mannequin(points: list, path: Path, style: str | None = None) -> Path
 # 270 = backward. "lead" is the limb nearer the opponent.
 THIGH, SHIN, UPPER_ARM, FOREARM, TORSO, HEAD = 0.21, 0.20, 0.15, 0.14, 0.24, 0.08   # of the canvas
 HEAD_RISE = 0.085   # the head's center above the base of the neck, of the canvas (it was 0.06: the head sat low)
-# The proportions of THIS character against a human fighter (1.0 = the template above): model3d.front_pose uses them,
+# The proportions of THIS character against a human fighter (1.0 = the template above):
 # forge.Character sets them before anything is drawn. The skeleton and the depth map are built from them, so a big-headed short-legged
 # character gets a big-headed short-legged skeleton to be drawn on, and the warp bends the bones that are really there.
 PROFILE = dict(head=1.0, torso=1.0, legs=1.0, arms=1.0, width=1.0)
@@ -129,6 +129,19 @@ def set_profile(profile: dict | None, limits: bool = True) -> dict:
         if k in PROFILE:
             PROFILE[k] = min(max(float(v), nudge[k][0]), nudge[k][1]) if limits else float(v)
     return dict(PROFILE)
+
+
+# What this character has beyond a human body (llm_flavor.body_extras writes it into the plan, forge.Character sets it): body_depth draws it
+# onto every depth map, so the model is shown WHERE a tail grows (the lower back, not the shoulders) and where the ears stand
+EXTRAS = dict(tail="none", ears="normal", horns=False, wings=False)
+
+
+def set_extras(extras: dict | None) -> dict:
+    EXTRAS.update(tail="none", ears="normal", horns=False, wings=False)
+    for k, v in (extras or {}).items():
+        if k in EXTRAS:
+            EXTRAS[k] = v
+    return dict(EXTRAS)
 
 
 THICKNESS = 0.0    # half the body's depth in side view: 0 = a perfect profile, both shoulders at the base of the neck and both hips at one point
@@ -170,7 +183,31 @@ def side_pose(hip=(0.45, 0.55), torso=172, head=140, lead_arm=(40, 160), rear_ar
     xs = [p[0] for p in pts if p]
     dx = c / 2 - (min(xs) + max(xs)) / 2
     dy = c * (0.94 - lift) - max(pts[ppi.RANKLE][1], pts[ppi.LANKLE][1]) if lift is not None else 0
-    return [None if p is None else (p[0] + dx, p[1] + dy) for p in pts]
+    pts = [None if p is None else (p[0] + dx, p[1] + dy) for p in pts]
+    return fit_canvas(pts, grounded=lift is not None)
+
+
+EDGE = 0.075   # the room a pose keeps from the canvas edge: a fist, a shoe and the top of the head reach that far past their keypoint
+
+
+def fit_canvas(pts: list, grounded: bool) -> list:
+    """The pose inside the canvas with room for what is drawn past the keypoints (a fist beyond the wrist, the skull above the eyes): raised
+    arms in the air reached the top edge and the fists were cut off. A pose in the air is moved down first, then (like a standing pose,
+    about its feet) made smaller when it is still too tall or too wide."""
+    c = CANVAS
+    m = EDGE * c
+    ys = [p[1] for p in pts if p]
+    xs = [p[0] for p in pts if p]
+    if not grounded and min(ys) < m:   # room below it: move it down
+        shift = min(m - min(ys), max(c - m - max(ys), 0))
+        pts = [None if p is None else (p[0], p[1] + shift) for p in pts]
+        ys = [p[1] for p in pts if p]
+    k = min(1.0, (max(ys) - m) / max(max(ys) - min(ys), 1e-6) if min(ys) < m else 1.0,
+            (c / 2 - m) / max(c / 2 - min(xs), max(xs) - c / 2, 1e-6))
+    if k >= 1.0:
+        return pts
+    foot = max(ys)   # scaled about the lowest point (the feet stay on the ground) and the middle
+    return [None if p is None else (c / 2 + (p[0] - c / 2) * k, foot + (p[1] - foot) * k) for p in pts]
 
 
 GUARD = dict(lead_arm=(40, 160), rear_arm=(25, 185))
@@ -592,6 +629,11 @@ def body_height(points: list) -> float | None:
 
 
 STANDING_HEIGHT = body_height(side_pose())
+
+
+# a head-and-shoulders portrait, the face a little turned to the right: the composition of a portrait, the arms out of the picture
+BUST = [(262, 250), (250, 400), (125, 425), (70, 520), None, (375, 425), (430, 520), None, None, None, None, None, None, None,
+        (238, 215), (292, 218), (205, 230), (318, 232)]
 
 
 def render_skeleton(points: list, path: Path, size: int = CANVAS, thickness: float = 1.0) -> Path:

@@ -75,6 +75,8 @@ def render(points: list, path: Path, size: int, thick: float, paint: dict, skin:
         return np.array(im) > 127
 
     for name, mask, z in parts["layers"]:
+        if name not in sides:   # a tail, wings, ears (body_depth extras): left to the model, the guide paints the human body
+            continue
         key, shade = sides[name]
         if name == "head":
             blit(mask, skin, 1.0, z)

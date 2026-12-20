@@ -3,7 +3,7 @@
   "seed": 3109,
   "image_description": "Albert Einstein",
   "context": "Albert Einstein was a German-born theoretical physicist best known for developing the theory of relativity. Einstein also made important contributions to quantum theory. His mass–energy equivalence formula E = mc2, which arises from special relativity, has been called \"the world's most famous equation\". He received the 1921 Nobel Prize in Physics for \"his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\".",
-  "catchphrase": "E=mc2, time to bend space!",
+  "catchphrase": "E=mc2, time to bend the rules!",
   "enriched_description": "Albert Einstein, male",
   "nonhuman": false,
   "features": [],
@@ -32,29 +32,45 @@
     "mode": "grounded",
     "accessories": []
   },
-  "iconic_look": "",
+  "iconic_look": "Albert Einstein is always drawn with a gray beard, disheveled hair, wearing a casual suit, and often holding a pipe.",
   "face_covered": false,
-  "identity": "Albert Einstein, male, black and white, monochrome, grayscale. The character is an adult man.",
+  "identity": "Albert Einstein, male, black and white, monochrome, grayscale. The character is an adult man. Albert Einstein is always drawn with a gray beard, disheveled hair, wearing a casual suit, and often holding a pipe.",
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.0,
+    "arms": 1.0,
+    "width": 1.0,
+    "torso": 1.0
+  },
+  "avoid": [
+    "tail"
+  ],
   "special_attack": {
-    "name": "Mass Eruption",
-    "pose_description": "Albert Einstein stands firm, raising his left hand to conjure a massive stone fist, his right hand glowing with blue relativistic energy, while a ring of red flames encircles his feet."
+    "name": "Mass-Energy Shift",
+    "pose_description": "Einstein raises both hands, palms out, and a pair of giant, golden-filamented light bulbs float before him. Blue energy arcs between his hands, creating a shimmering, gravitational lens effect."
   },
   "special_moves": [
     {
-      "name": "Lightning Throw",
-      "pose_description": "Einstein hurls a crackling bolt of energy from his outstretched hand, leaving a trail of light in its wake."
+      "name": "Photon Pulse",
+      "pose_description": "Einstein aims his theoretical lens, focusing energy into a concentrated pulse which zips forward like a comet."
     },
     {
-      "name": "Rushing Gravity",
-      "pose_description": "Einstein strides forward, his body enveloped in a swirling gravitational field that pulls everything toward him."
+      "name": "Relativistic Rush",
+      "pose_description": "Einstein's legs stretch as he sprints forward, his arms outstretched, warping space-time behind him."
     },
     {
       "name": "Quantum Leap",
-      "pose_description": "Einstein leaps high into the air, his form warping and distorting as he launches himself skyward."
+      "pose_description": "Einstein leaps high, his arms forming a star-like symbol that sends him soaring into the sky."
     },
     {
-      "name": "Massive Impact",
-      "pose_description": "Einstein plants both feet firmly on the ground, his body radiating energy as he smashes the earth, creating a shockwave around him."
+      "name": "Graviton Ground",
+      "pose_description": "Einstein plants both fists into the ground, causing a shockwave that ripples outward like a pebble in a pond."
     }
   ],
   "particle": {
@@ -83,9 +99,75 @@
   "sounds": {
     "query": "Albert Einstein",
     "files": [
-      "1_albert-einstein.wav",
-      "2_albert-einstein-nikola-tesla.wav",
-      "3_tmnt-albert-einstein.wav"
+      "1_omg-its-albert-einstein.wav",
+      "2_albert-einstein.wav",
+      "3_albert-einstein-nikola-tesla.wav"
     ]
+  },
+  "look": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "dark",
+        "sleeves": "long"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "tie",
+        "colour": "black",
+        "where": "chest"
+      }
+    ],
+    "hair": "white curly",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 3
+  },
+  "faces": [],
+  "look_reference": {},
+  "sheet_prompts": {
+    "wear": "Wearing a dark suit jacket, a black tie on the chest, white curly hair, black shoes.",
+    "accents": [
+      {
+        "colour": "black",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "black sleeves",
+      "black arms",
+      "black trousers",
+      "black legs",
+      "black belt",
+      "black shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        63,
+        66,
+        68
+      ],
+      "lower": [
+        60,
+        62,
+        63
+      ],
+      "shoes": [
+        59,
+        61,
+        62
+      ],
+      "hair": "white",
+      "accents": [
+        {
+          "item": "tie",
+          "colour": "black"
+        }
+      ]
+    },
+    "source": "vlm"
   }
 }

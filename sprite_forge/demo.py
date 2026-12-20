@@ -1,6 +1,6 @@
 """demo/ of a character: one GIF per animation on a stage with a ground line (so a figure that floats, slides
 or jitters is obvious at once), a slideshow of the special moves and a GIF of the ragdoll flying apart the way
-the game does it (fighting_game.RagdollPiece). For looking at a character and for debugging the pipeline.
+the game does it (game.Piece). For looking at a character and for debugging the pipeline.
 
 Usage: python demo.py characters/<slug>
 """

@@ -171,5 +171,29 @@
       ]
     },
     "source": "vlm"
+  },
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "avoid": [
+    "cape",
+    "loincloth",
+    "shoes",
+    "shirt",
+    "pants",
+    "skirt",
+    "hat",
+    "glasses",
+    "tail"
+  ],
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.0,
+    "arms": 1.0,
+    "width": 1.2,
+    "torso": 1.0
   }
 }

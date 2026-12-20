@@ -151,5 +151,37 @@
       ]
     },
     "source": "vlm"
+  },
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "avoid": [
+    "clothing",
+    "shoes",
+    "accessories",
+    "cape",
+    "armor",
+    "loincloth",
+    "hat",
+    "jewelry",
+    "tail"
+  ],
+  "look": {
+    "clothes": [],
+    "accessories": [],
+    "hair": "black slicked back",
+    "shoes": "none",
+    "source": "vlm",
+    "photos": 1
+  },
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.08,
+    "arms": 1.0,
+    "width": 1.2,
+    "torso": 1.0
   }
 }

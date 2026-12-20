@@ -1,0 +1,189 @@
+{
+  "description": "Джеки Чан",
+  "seed": 75891,
+  "image_description": "Jackie Chan male",
+  "context": "Дже́ки Чан  — гонконгский, китайский и американский актёр кино и озвучивания, каскадёр, кинорежиссёр, кинопродюсер, сценарист, постановщик трюков и боевых сцен, певец, филантроп, мастер боевых искусств. Посол доброй воли ЮНИСЕФ. Кавалер ордена Британской империи, главный режиссёр Чанчуньской киностудии — старейшей киностудии в КНР.",
+  "catchphrase": "Let's show what China can do!",
+  "enriched_description": "Jackie Chan male",
+  "nonhuman": false,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dzheki_chan\\web_reference_0.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Jackie Chan male",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Jackie Chan male. The character is an adult man.",
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.0,
+    "arms": 1.08,
+    "width": 1.2,
+    "torso": 1.0
+  },
+  "avoid": [
+    "tail"
+  ],
+  "special_attack": {
+    "name": "Fist of Chaos",
+    "pose_description": "Jackie Chan leaps high, fists glowing with blue energy, spinning mid-air to deliver dual spinning kicks with flaming fists, creating fiery rings and arcs."
+  },
+  "special_moves": [
+    {
+      "name": "Megaphone Blast",
+      "pose_description": "Jackie wields a megaphone, opening it wide as he fires a beam of sound forward, shaking the ground."
+    },
+    {
+      "name": "Crescent Kick",
+      "pose_description": "Jackie charges forward, his leg extended in a high kick, sending shockwaves across the battlefield."
+    },
+    {
+      "name": "Flying Dragon",
+      "pose_description": "Jackie soars upwards, his body transformed into a dragon of light, spinning through the air."
+    },
+    {
+      "name": "Stone Fist Strike",
+      "pose_description": "Jackie plants both fists into the ground, sending out shockwaves in all directions as boulders rise from the earth."
+    }
+  ],
+  "particle": {
+    "noun": "Nunchaku",
+    "parts": "Handle, rope, metal spheres"
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\dzheki_chan\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": null,
+  "sounds": {
+    "query": "Джеки Чан",
+    "files": [
+      "1_dzheki-toksik-mem.wav",
+      "2_dzheki-toksichit.wav"
+    ]
+  },
+  "look": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "black",
+        "sleeves": "long"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "glasses",
+        "colour": "black",
+        "where": "face"
+      }
+    ],
+    "hair": "black short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 1
+  },
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "dark blue",
+        "sleeves": "long"
+      },
+      {
+        "item": "pants",
+        "colour": "dark blue",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "tie",
+        "colour": "black",
+        "where": "chest"
+      }
+    ],
+    "hair": "brown short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a black suit jacket, a black glasses on the face, a black tie on the chest, black short hair, black shoes.",
+    "accents": [
+      {
+        "colour": "black",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "black trousers",
+      "black legs",
+      "black belt",
+      "black shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        47,
+        51,
+        74
+      ],
+      "lower": [
+        20,
+        20,
+        20
+      ],
+      "shoes": [
+        20,
+        20,
+        20
+      ],
+      "hair": "black",
+      "accents": [
+        {
+          "item": "glasses",
+          "colour": "black"
+        },
+        {
+          "item": "tie",
+          "colour": "black"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

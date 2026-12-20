@@ -1,0 +1,345 @@
+{
+  "description": "кот в сапогах",
+  "seed": 777,
+  "image_description": "a cat in boots",
+  "context": "«Кот в сапога́х» — европейская сказка об антропоморфном коте, который хитростью заполучает власть, богатство и руку принцессы для своего нищего хозяина.",
+  "catchphrase": "Purr and destroy, kitten!",
+  "enriched_description": "a cat in boots",
+  "nonhuman": true,
+  "features": [],
+  "photos": [
+    "D:\\AIC test\\AI_Combat\\sprite_forge\\references\\kot_v_sapogah\\web_reference_0.png",
+    "D:\\AIC test\\AI_Combat\\sprite_forge\\references\\kot_v_sapogah\\web_reference_1.png",
+    "D:\\AIC test\\AI_Combat\\sprite_forge\\references\\kot_v_sapogah\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "a cat in boots",
+  "monochrome": false,
+  "spec": {
+    "gender": "none",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "a cat in boots.",
+  "extras": {
+    "tail": "long",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 1.0,
+    "legs": 0.9,
+    "arms": 0.9,
+    "width": 0.92,
+    "torso": 1.0
+  },
+  "avoid": [
+    "tail growing from the back",
+    "tail growing from the shoulders",
+    "tail on the head"
+  ],
+  "special_attack": {
+    "name": "Boots of Deception",
+    "pose_description": "The cat in boots leaps high, boots glowing with mischievous blue energy, sending a swirling vortex of shadows and illusions cascading downward."
+  },
+  "special_moves": [
+    {
+      "name": "Whisker Shot",
+      "pose_description": "The cat in boots launches a glowing, purring ball of light from its paw, streaking across the screen."
+    },
+    {
+      "name": "Paw Swipe",
+      "pose_description": "With a leap forward, the cat in boots extends its boot-clad feet, creating a shockwave of force in front of it."
+    },
+    {
+      "name": "Feline Leap",
+      "pose_description": "The cat in boots soars upward, its body arched gracefully, leaving a trail of sparkling stars behind."
+    },
+    {
+      "name": "Paw Smack",
+      "pose_description": "The cat in boots plants both boot-clad feet on the ground, causing a tremor that radiates outward in all directions."
+    }
+  ],
+  "particle": {
+    "noun": "Silent Pounce",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "female"
+  },
+  "voice": "D:\\AIC test\\AI_Combat\\sprite_forge\\characters\\kot_v_sapogah\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": {
+    "file": "meme.jpg",
+    "title": "Puss in Boots Shrek cat begging Meme Template meme",
+    "page": "https://imgflip.com/memesearch?q=a%20cat%20in%20boots",
+    "licence": "imgflip meme template (the picture belongs to its owners)",
+    "url": "https://i.imgflip.com/4/1oyaiw.jpg"
+  },
+  "sounds": {
+    "query": "a cat",
+    "files": [
+      "1_divine-secret-catch-fisch.wav",
+      "2_cat-laughing-2.wav",
+      "3_steal-a-brainrot-tung-tung-tung-sahur.wav"
+    ]
+  },
+  "look": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "black",
+        "sleeves": "long"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "bow tie",
+        "colour": "white",
+        "where": "neck"
+      },
+      {
+        "item": "hat",
+        "colour": "black",
+        "where": "head"
+      },
+      {
+        "item": "belt",
+        "colour": "black",
+        "where": "waist"
+      },
+      {
+        "item": "scarf",
+        "colour": "white",
+        "where": "neck"
+      },
+      {
+        "item": "necklace",
+        "colour": "gold",
+        "where": "neck"
+      },
+      {
+        "item": "glasses",
+        "colour": "black",
+        "where": "face"
+      },
+      {
+        "item": "gloves",
+        "colour": "black",
+        "where": "hands"
+      },
+      {
+        "item": "watch",
+        "colour": "black",
+        "where": "wrist"
+      },
+      {
+        "item": "backpack",
+        "colour": "black",
+        "where": "back"
+      },
+      {
+        "item": "cape",
+        "colour": "black",
+        "where": "back"
+      },
+      {
+        "item": "badge or pin",
+        "colour": "gold",
+        "where": "chest"
+      }
+    ],
+    "hair": "black short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 3
+  },
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "black",
+        "sleeves": "long"
+      },
+      {
+        "item": "hood",
+        "colour": "black",
+        "sleeves": "none"
+      },
+      {
+        "item": "pants",
+        "colour": "blue",
+        "sleeves": "none"
+      },
+      {
+        "item": "boots",
+        "colour": "orange",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "watch",
+        "colour": "black",
+        "where": "wrist"
+      },
+      {
+        "item": "glasses",
+        "colour": "black",
+        "where": "face"
+      },
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      },
+      {
+        "item": "belt",
+        "colour": "black",
+        "where": "waist"
+      },
+      {
+        "item": "gloves",
+        "colour": "black",
+        "where": "hands"
+      }
+    ],
+    "hair": "black short",
+    "shoes": "orange",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a black suit jacket, a red tie on the chest, a black hat on the head, a black belt on the waist, a white scarf on the neck, a gold necklace on the neck, a black glasses on the face, a black gloves on the hands, a black watch on the wrist, a black backpack on the back, a black cape on the back, a gold badge or pin on the chest, black short hair, black shoes.",
+    "accents": [
+      {
+        "colour": "red",
+        "item": "a small detail"
+      },
+      {
+        "colour": "black",
+        "item": "a small detail"
+      },
+      {
+        "colour": "white",
+        "item": "a small detail"
+      },
+      {
+        "colour": "gold",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "red sleeves",
+      "red arms",
+      "red trousers",
+      "red legs",
+      "red belt",
+      "red shorts",
+      "black trousers",
+      "black legs",
+      "black shorts",
+      "white sleeves",
+      "white arms",
+      "white trousers",
+      "white legs",
+      "white belt",
+      "white shorts",
+      "gold sleeves",
+      "gold arms",
+      "gold trousers",
+      "gold legs",
+      "gold belt",
+      "gold shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        246,
+        142,
+        213
+      ],
+      "lower": [
+        4,
+        51,
+        229
+      ],
+      "shoes": [
+        144,
+        140,
+        144
+      ],
+      "hair": "black",
+      "accents": [
+        {
+          "item": "tie",
+          "colour": "red"
+        },
+        {
+          "item": "hat",
+          "colour": "black"
+        },
+        {
+          "item": "belt",
+          "colour": "black"
+        },
+        {
+          "item": "scarf",
+          "colour": "white"
+        },
+        {
+          "item": "necklace",
+          "colour": "gold"
+        },
+        {
+          "item": "glasses",
+          "colour": "black"
+        },
+        {
+          "item": "gloves",
+          "colour": "black"
+        },
+        {
+          "item": "watch",
+          "colour": "black"
+        },
+        {
+          "item": "backpack",
+          "colour": "black"
+        },
+        {
+          "item": "cape",
+          "colour": "black"
+        },
+        {
+          "item": "badge or pin",
+          "colour": "gold"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}

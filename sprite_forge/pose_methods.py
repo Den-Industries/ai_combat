@@ -116,7 +116,7 @@ def warped_guide(ctx: Context, pose: poses.Pose, cell: int, depth: Image.Image) 
 
 
 def sheet_grid(cell: int, columns: int, cfg: float, steps: int, ref: float, views: tuple, guide: float, sampler: str = "dpmpp_2m",
-               scheduler: str = "karras", loras: tuple = (), depth_strength: float = 0.99, negative_extra: str = ""):
+               scheduler: str = "karras", loras: tuple = (), depth_strength: float = 0.99, negative_extra: str = "", pose_strength: float = 0.0):
     """The sheet maker: make(ctx, plist, seed, out) draws the poses `plist` in a grid of `columns` cells of `cell` px as one picture.
     `guide` is the denoise of the img2img from the bent reference (how far the model may redraw it), `ref` the weight of the
     reference views in the IP-Adapter."""
@@ -125,12 +125,17 @@ def sheet_grid(cell: int, columns: int, cfg: float, steps: int, ref: float, view
         rows = -(-len(plist) // columns)
         size = (columns * cell, rows * cell)
         depth, start = Image.new("RGB", size, (0, 0, 0)), Image.new("RGB", size, colour_guide.BACKGROUND)
+        skeletons = Image.new("RGB", size, (0, 0, 0))
         for i, pose in enumerate(plist):
             d = Image.open(body_depth.render_body_depth(pose.points, ctx.work / f"udepth{cell}_{pose.name}.png", cell, ctx.thickness,
                                                         0.008, bulges=False)).convert("RGB")
             xy = ((i % columns) * cell, (i // columns) * cell)
             depth.paste(d, xy)
+            if pose_strength:   # the skeleton tells a hand from a foot (the depth map does not: a hand drawn as a foot, a third leg)
+                skeletons.paste(Image.open(poses.render_skeleton(pose.points, ctx.work / f"_usk{cell}_{pose.name}.png", cell)).convert("RGB"), xy)
             start.paste(warped_guide(ctx, pose, cell, d), xy)
+        skel_path = ctx.work / f"skgrid_{columns}x{rows}_{cell}_{len(plist)}.png"
+        skeletons.save(skel_path)
         control = ctx.work / f"ugrid_{columns}x{rows}_{cell}_{len(plist)}.png"
         depth.save(control)
         depth.save(out.parent / "_control.png")
@@ -142,7 +147,8 @@ def sheet_grid(cell: int, columns: int, cfg: float, steps: int, ref: float, view
                   f"in a {columns} by {rows} grid, every frame the same size, 2d game, clean sharp outlines, 16-bit pixel art, side "
                   f"view facing right, full body, solid light gray background, uniform solid background")
         settings = sdxl.Settings(
-            controls=[sdxl.Control(control, sdxl.DEPTH, depth_strength)], reference=reference_views(ctx, views) if ref else None,
+            controls=[sdxl.Control(control, sdxl.DEPTH, depth_strength)] + ([sdxl.Control(skel_path, sdxl.OPENPOSE, pose_strength)] if pose_strength else []),
+            reference=reference_views(ctx, views) if ref else None,
             reference_weight=ref, steps=steps, sampler=sampler, scheduler=scheduler, checkpoint=sdxl.BASE, loras=list(loras), cfg=cfg,
             negative=NEGATIVE_GENERIC + (", " + negative if negative else "") + (", " + negative_extra if negative_extra else ""),
             denoise=guide)

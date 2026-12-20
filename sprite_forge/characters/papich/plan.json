@@ -2,41 +2,14 @@
   "description": "Стример Папич",
   "seed": 3009,
   "image_description": "Streamer Papič",
-  "context": null,
   "catchphrase": "Papich Time!",
-  "enriched_description": "Streamer Papič",
-  "nonhuman": false,
-  "features": [],
   "photos": [
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\papich\\web_reference_0.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\papich\\web_reference_1.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\papich\\web_reference_2.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\papich\\web_reference_3.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\papich\\web_reference_4.png"
+    "D:\\ai_combat\\sprite_forge\\references\\papich\\web_reference_0.png",
+    "D:\\ai_combat\\sprite_forge\\references\\papich\\web_reference_1.png",
+    "D:\\ai_combat\\sprite_forge\\references\\papich\\web_reference_2.png",
+    "D:\\ai_combat\\sprite_forge\\references\\papich\\web_reference_3.png",
+    "D:\\ai_combat\\sprite_forge\\references\\papich\\web_reference_4.png"
   ],
-  "shared_trait": null,
-  "base_description": "Streamer Papič",
-  "monochrome": false,
-  "spec": {
-    "gender": "female",
-    "age": "adult",
-    "build": "",
-    "face": "",
-    "hair": "",
-    "headwear": "",
-    "top_color": "",
-    "top_item": "",
-    "bottom_color": "",
-    "bottom_item": "",
-    "footwear_color": "",
-    "footwear_item": "",
-    "skin_or_fur": "",
-    "mode": "grounded",
-    "accessories": []
-  },
-  "iconic_look": "",
-  "face_covered": false,
-  "identity": "Streamer Papič. The character is an adult woman.",
   "special_attack": {
     "name": "Molten Megaphone",
     "pose_description": "Papič raises a flaming megaphone, igniting red flames. With the other hand, a fiery stone fist forms. Plasma belches from the megaphone, creating a fiery tornado that engulfs the area around them."
@@ -67,7 +40,7 @@
     "archetype": "heroic_human",
     "gender": "female"
   },
-  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\papich\\voice\\catchphrase.wav",
+  "voice": "D:\\ai_combat\\sprite_forge\\characters\\papich\\voice\\catchphrase.wav",
   "special_voices": {
     "ultimate": "voice/special_ultimate.wav",
     "neutral": "voice/special_neutral.wav",
@@ -84,122 +57,97 @@
       "3_m_fixed_yC5aeoh.wav"
     ]
   },
+  "faces": [],
+  "context": null,
+  "enriched_description": "Streamer Papič",
+  "nonhuman": false,
+  "features": [],
+  "shared_trait": null,
+  "base_description": "Streamer Papič",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "face_covered": false,
   "look": {
     "clothes": [
       {
-        "item": "shirt",
+        "item": "t-shirt",
         "colour": "black",
-        "sleeves": "none"
+        "sleeves": "short"
       }
     ],
-    "accessories": [
-      {
-        "item": "logo",
-        "colour": "black",
-        "where": "chest"
-      }
-    ],
+    "accessories": [],
     "hair": "brown short",
-    "shoes": "black",
-    "source": "vlm",
-    "photos": 3
-  },
-  "faces": [],
-  "look_reference": {
-    "clothes": [
-      {
-        "item": "suit jacket",
-        "colour": "black",
-        "sleeves": "long"
-      },
-      {
-        "item": "pants",
-        "colour": "black",
-        "sleeves": "none"
-      }
-    ],
-    "accessories": [
-      {
-        "item": "watch",
-        "colour": "black",
-        "where": "left wrist"
-      },
-      {
-        "item": "tie",
-        "colour": "red",
-        "where": "chest"
-      },
-      {
-        "item": "belt",
-        "colour": "black",
-        "where": "waist"
-      }
-    ],
-    "hair": "brown short",
-    "shoes": "black",
+    "shoes": "none",
     "source": "vlm",
     "photos": 1
   },
+  "iconic_look": "A pale man with a thin build, short brown hair, and a beard, typically wearing a simple dark t-shirt.",
+  "identity": "Streamer Papič. The character is an adult man. A pale man with a thin build, short brown hair, and a beard, typically wearing a simple dark t-shirt.",
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.0,
+    "arms": 1.0,
+    "width": 1.0,
+    "torso": 1.0
+  },
+  "avoid": [
+    "cape",
+    "armor",
+    "hat",
+    "gloves",
+    "glasses",
+    "jewelry",
+    "weapons",
+    "suit",
+    "tail"
+  ],
+  "look_reference": {},
   "sheet_prompts": {
-    "wear": "Wearing a black shirt, a black logo on the chest, a black watch on the left wrist, a red tie on the chest, a black belt on the waist, brown short hair, black shoes.",
-    "accents": [
-      {
-        "colour": "black",
-        "item": "a small detail"
-      },
-      {
-        "colour": "red",
-        "item": "a small detail"
-      }
-    ],
-    "never": [
-      "black trousers",
-      "black legs",
-      "black shorts",
-      "red sleeves",
-      "red arms",
-      "red trousers",
-      "red legs",
-      "red belt",
-      "red shorts"
-    ],
+    "wear": "Wearing a black t-shirt, brown short hair, none shoes.",
+    "accents": [],
+    "never": [],
     "colours": {},
     "bands": {},
     "paint": {
       "outer": [
-        49,
-        61,
-        68
+        116,
+        144,
+        161
       ],
       "lower": [
-        68,
-        71,
-        76
+        20,
+        20,
+        20
       ],
       "shoes": [
-        74,
-        62,
-        40
+        43,
+        52,
+        74
       ],
       "hair": "brown",
-      "accents": [
-        {
-          "item": "logo",
-          "colour": "black"
-        },
-        {
-          "item": "watch",
-          "colour": "black"
-        },
-        {
-          "item": "tie",
-          "colour": "red"
-        },
-        {
-          "item": "belt",
-          "colour": "black"
-        }
-      ]
+      "accents": []
     },
     "source": "vlm"
   }

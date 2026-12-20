@@ -1,0 +1,10 @@
+* text=auto
+# cmd and Windows PowerShell read these with Windows line endings
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.gif binary
+*.ogg binary
+*.wav binary
+*.dll binary

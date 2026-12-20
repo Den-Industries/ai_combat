@@ -9,8 +9,8 @@ import time
 import wave
 from pathlib import Path
 
-PIPER_EXE = r"D:/Projects/ai_combat/ComfyUI_windows_portable/python_embeded/Scripts/piper.exe"
-VOICES_DIR = Path(r"D:/Projects/ai_combat/sprite_forge/tts_voices")
+PIPER_EXE = str(Path(__file__).resolve().parent.parent / "ComfyUI_windows_portable/python_embeded/Scripts/piper.exe")
+VOICES_DIR = Path(__file__).resolve().parent / "tts_voices"
 VOICE_MODELS = {
     ("en", "male"): VOICES_DIR / "en_US-joe-medium.onnx",
     ("en", "female"): VOICES_DIR / "en_US-amy-medium.onnx",

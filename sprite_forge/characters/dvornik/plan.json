@@ -2,41 +2,14 @@
   "description": "Дворник",
   "seed": 3001,
   "image_description": "Male street sweeper",
-  "context": "A crossing sweeper was a person working as a street sweeper who would sweep a path ahead of people crossing dirty urban streets in exchange for a gratuity. This practice was an informal occupation among the urban poor, primarily during the 19th century. It was the focus of fairly intense study and commentary, and attitudes toward the presence of crossing sweepers on city streets varied greatly among urban residents, ranging from appreciation for their work to feelings that they were a public nuisance. Crossing sweepers also found their way into 19th-century fiction and artwork, including a novel by Charles Dickens and a popular painting by William Powell Frith.",
   "catchphrase": "Path clear, let's do this!",
-  "enriched_description": "Male street sweeper",
-  "nonhuman": false,
-  "features": [],
   "photos": [
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_1.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_2.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_3.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_4.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_5.png"
+    "D:\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_1.png",
+    "D:\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_2.png",
+    "D:\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_3.png",
+    "D:\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_4.png",
+    "D:\\ai_combat\\sprite_forge\\references\\dvornik\\dvornik_manual_ref_5.png"
   ],
-  "shared_trait": null,
-  "base_description": "Male street sweeper",
-  "monochrome": false,
-  "spec": {
-    "gender": "male",
-    "age": "adult",
-    "build": "",
-    "face": "",
-    "hair": "",
-    "headwear": "",
-    "top_color": "",
-    "top_item": "",
-    "bottom_color": "",
-    "bottom_item": "",
-    "footwear_color": "",
-    "footwear_item": "",
-    "skin_or_fur": "",
-    "mode": "grounded",
-    "accessories": []
-  },
-  "iconic_look": "",
-  "face_covered": false,
-  "identity": "Male street sweeper. The character is an adult man.",
   "special_attack": {
     "name": "Path Cleaner Barrage",
     "pose_description": "The male street sweeper raises both arms, launching a flurry of miniature brooms that streak across the arena in a whirlwind of brown bristles, each a vivid shade of burnt umber."
@@ -67,7 +40,7 @@
     "archetype": "heroic_human",
     "gender": "male"
   },
-  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\dvornik\\voice\\catchphrase.wav",
+  "voice": "D:\\ai_combat\\sprite_forge\\characters\\dvornik\\voice\\catchphrase.wav",
   "special_voices": {
     "ultimate": "voice/special_ultimate.wav",
     "neutral": "voice/special_neutral.wav",
@@ -91,60 +64,95 @@
     ]
   },
   "faces": [],
-  "look_reference": {
-    "clothes": [
-      {
-        "item": "suit jacket",
-        "colour": "brown",
-        "sleeves": "long"
-      },
-      {
-        "item": "cape",
-        "colour": "white",
-        "sleeves": "none"
-      },
-      {
-        "item": "pants",
-        "colour": "blue",
-        "sleeves": "none"
-      },
-      {
-        "item": "boots",
-        "colour": "black",
-        "sleeves": "none"
-      }
-    ],
-    "accessories": [
-      {
-        "item": "hat",
-        "colour": "black",
-        "where": "head"
-      },
-      {
-        "item": "belt",
-        "colour": "brown",
-        "where": "waist"
-      },
-      {
-        "item": "tie",
-        "colour": "red",
-        "where": "chest"
-      },
-      {
-        "item": "scarf",
-        "colour": "white",
-        "where": "neck"
-      }
-    ],
-    "hair": "brown short",
-    "shoes": "black",
-    "source": "vlm",
-    "photos": 1
+  "context": "A crossing sweeper was a person working as a street sweeper who would sweep a path ahead of people crossing dirty urban streets in exchange for a gratuity. This practice was an informal occupation among the urban poor, primarily during the 19th century. It was the focus of fairly intense study and commentary, and attitudes toward the presence of crossing sweepers on city streets varied greatly among urban residents, ranging from appreciation for their work to feelings that they were a public nuisance. Crossing sweepers also found their way into 19th-century fiction and artwork, including a novel by Charles Dickens and a popular painting by William Powell Frith.",
+  "enriched_description": "Male street sweeper",
+  "nonhuman": false,
+  "features": [],
+  "shared_trait": null,
+  "base_description": "Male street sweeper",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
   },
+  "face_covered": false,
+  "iconic_look": "",
+  "identity": "Male street sweeper. The character is an adult man.",
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.0,
+    "arms": 1.0,
+    "width": 1.0,
+    "torso": 1.0
+  },
+  "avoid": [
+    "armor",
+    "cape",
+    "sword",
+    "shield",
+    "crown",
+    "jewelry",
+    "gloves",
+    "mask",
+    "tail"
+  ],
+  "look_reference": {},
   "sheet_prompts": {
-    "wear": "Wearing a brown suit jacket, a white cape, a blue pants, a black boots, a black hat on the head, a brown belt on the waist, a red tie on the chest, a white scarf on the neck, brown short hair, black shoes.",
+    "colours": {
+      "cyan": 0.158,
+      "orange": 0.154,
+      "black": 0.118,
+      "dark gray": 0.114,
+      "gray": 0.085,
+      "white": 0.079,
+      "blue": 0.068,
+      "yellow": 0.041,
+      "dark orange": 0.039,
+      "skin": 0.039,
+      "dark blue": 0.019,
+      "red": 0.018,
+      "brown": 0.018,
+      "dark cyan": 0.018,
+      "dark red": 0.017,
+      "dark brown": 0.014
+    },
+    "bands": {
+      "headwear": "light orange",
+      "top": "dark gray",
+      "bottom": "orange",
+      "footwear": "gray"
+    },
+    "source": "measured",
+    "wear": "Wearing light orange hair, a dark gray top, orange trousers, gray shoes. The cyan, black, white, blue, yellow, dark blue, red, brown, dark cyan, dark red and dark brown appear only as small details.",
     "accents": [
       {
+        "colour": "cyan",
+        "item": "a small detail"
+      },
+      {
+        "colour": "black",
+        "item": "a small detail"
+      },
+      {
         "colour": "white",
         "item": "a small detail"
       },
@@ -153,7 +161,15 @@
         "item": "a small detail"
       },
       {
-        "colour": "black",
+        "colour": "yellow",
+        "item": "a small detail"
+      },
+      {
+        "colour": "dark blue",
+        "item": "a small detail"
+      },
+      {
+        "colour": "red",
         "item": "a small detail"
       },
       {
@@ -161,75 +177,82 @@
         "item": "a small detail"
       },
       {
-        "colour": "red",
+        "colour": "dark cyan",
+        "item": "a small detail"
+      },
+      {
+        "colour": "dark red",
+        "item": "a small detail"
+      },
+      {
+        "colour": "dark brown",
         "item": "a small detail"
       }
     ],
     "never": [
-      "white sleeves",
-      "white arms",
-      "white trousers",
-      "white legs",
-      "white belt",
-      "white shorts",
-      "blue sleeves",
-      "blue arms",
-      "blue belt",
-      "blue shorts",
+      "cyan sleeves",
+      "cyan arms",
+      "cyan trousers",
+      "cyan legs",
       "black sleeves",
       "black arms",
       "black trousers",
       "black legs",
-      "black belt",
-      "black shorts",
-      "brown trousers",
-      "brown legs",
-      "brown shorts",
+      "white sleeves",
+      "white arms",
+      "white trousers",
+      "white legs",
+      "blue sleeves",
+      "blue arms",
+      "blue trousers",
+      "blue legs",
+      "yellow sleeves",
+      "yellow arms",
+      "yellow trousers",
+      "yellow legs",
+      "dark blue sleeves",
+      "dark blue arms",
+      "dark blue trousers",
+      "dark blue legs",
       "red sleeves",
       "red arms",
       "red trousers",
       "red legs",
-      "red belt",
-      "red shorts"
+      "brown sleeves",
+      "brown arms",
+      "brown trousers",
+      "brown legs",
+      "dark cyan sleeves",
+      "dark cyan arms",
+      "dark cyan trousers",
+      "dark cyan legs",
+      "dark red sleeves",
+      "dark red arms",
+      "dark red trousers",
+      "dark red legs",
+      "dark brown sleeves",
+      "dark brown arms",
+      "dark brown trousers",
+      "dark brown legs"
     ],
-    "colours": {},
-    "bands": {},
     "paint": {
       "outer": [
-        253,
-        253,
-        251
+        55,
+        65,
+        89
       ],
       "lower": [
+        222,
         93,
-        155,
-        200
+        35
       ],
       "shoes": [
-        46,
-        63,
-        76
+        64,
+        87,
+        102
       ],
-      "hair": "brown",
-      "accents": [
-        {
-          "item": "hat",
-          "colour": "black"
-        },
-        {
-          "item": "belt",
-          "colour": "brown"
-        },
-        {
-          "item": "tie",
-          "colour": "red"
-        },
-        {
-          "item": "scarf",
-          "colour": "white"
-        }
-      ]
-    },
-    "source": "vlm"
+      "hair": "orange",
+      "accents": []
+    }
   }
 }

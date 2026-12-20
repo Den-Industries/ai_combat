@@ -2,40 +2,7 @@
   "description": "Русский алкоголик в шапке ушанке",
   "seed": 3003,
   "image_description": "Russian male alcoholic in a fur hat",
-  "context": null,
   "catchphrase": "За шапкой сила!",
-  "enriched_description": "Russian male alcoholic in a fur hat",
-  "nonhuman": false,
-  "features": [
-    "ushanka (fur hat with ear flaps)"
-  ],
-  "photos": [],
-  "shared_trait": null,
-  "base_description": "Russian male alcoholic in a fur hat",
-  "monochrome": false,
-  "spec": {
-    "gender": "male",
-    "age": "middle-aged",
-    "build": "stocky",
-    "face": "round, weathered, with stubble",
-    "hair": "sparse, gray, unkempt",
-    "headwear": "brown ushanka (fur hat with ear flaps)",
-    "top_color": "dark brown",
-    "top_item": "coat",
-    "bottom_color": "gray",
-    "bottom_item": "trousers",
-    "footwear_color": "brown",
-    "footwear_item": "boots",
-    "skin_or_fur": "pale, with scars",
-    "mode": "designed",
-    "accessories": [
-      "scarf, brown",
-      "wristwatch, tarnished"
-    ]
-  },
-  "iconic_look": "",
-  "face_covered": false,
-  "identity": "Russian male alcoholic in a fur hat. The character is a middle-aged man of stocky build. Face: round, weathered, with stubble. Hair: sparse, gray, unkempt. Skin: pale, with scars. Wearing a brown ushanka (fur hat with ear flaps), a dark brown coat, gray trousers, brown boots. With scarf, brown, wristwatch, tarnished.",
   "special_attack": {
     "name": "Fur Hat Smash",
     "pose_description": "Raising his fur hat, the Russian alcoholic channels alcohol-fueled strength, sending snowflakes swirling from his outstretched fist."
@@ -66,7 +33,7 @@
     "archetype": "raspy_villain",
     "gender": "male"
   },
-  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\russian_alcoholic_ushanka\\voice\\catchphrase.wav",
+  "voice": "D:\\ai_combat\\sprite_forge\\characters\\russian_alcoholic_ushanka\\voice\\catchphrase.wav",
   "special_voices": {
     "ultimate": "voice/special_ultimate.wav",
     "neutral": "voice/special_neutral.wav",
@@ -89,98 +56,124 @@
     ]
   },
   "faces": [],
-  "look_reference": {
-    "clothes": [
-      {
-        "item": "suit jacket",
-        "colour": "brown",
-        "sleeves": "long"
-      },
-      {
-        "item": "pants",
-        "colour": "grey",
-        "sleeves": "none"
-      }
-    ],
-    "accessories": [
-      {
-        "item": "hat",
-        "colour": "brown",
-        "where": "head"
-      },
-      {
-        "item": "tie",
-        "colour": "red",
-        "where": "chest"
-      }
-    ],
-    "hair": "brown short",
-    "shoes": "brown",
-    "source": "vlm",
-    "photos": 1
+  "context": null,
+  "enriched_description": "Russian male alcoholic in a fur hat",
+  "nonhuman": false,
+  "features": [
+    "ushanka (a fur hat with ear flaps)"
+  ],
+  "photos": [
+    "D:\\ai_combat\\sprite_forge\\references\\russian_alcoholic_ushanka\\web_reference_0.png",
+    "D:\\ai_combat\\sprite_forge\\references\\russian_alcoholic_ushanka\\web_reference_1.png",
+    "D:\\ai_combat\\sprite_forge\\references\\russian_alcoholic_ushanka\\web_reference_2.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Russian male alcoholic in a fur hat",
+  "monochrome": false,
+  "spec": {
+    "gender": "male",
+    "age": "adult",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "ushanka (a fur hat with ear flaps)",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
   },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Russian male alcoholic in a fur hat. The character is an adult man. Wearing an ushanka (a fur hat with ear flaps).",
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "avoid": [
+    "cape",
+    "sword",
+    "armor",
+    "sunglasses",
+    "crown",
+    "wings",
+    "tail",
+    "mask",
+    "tail"
+  ],
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.0,
+    "arms": 1.0,
+    "width": 1.0,
+    "torso": 1.0
+  },
+  "look_reference": {},
   "sheet_prompts": {
-    "wear": "Wearing a brown suit jacket, a grey pants, a brown hat on the head, a red tie on the chest, brown short hair, brown shoes.",
+    "colours": {
+      "dark gray": 0.202,
+      "blue": 0.178,
+      "skin": 0.168,
+      "light gray": 0.137,
+      "dark brown": 0.105,
+      "gray": 0.104,
+      "black": 0.084,
+      "dark red": 0.017,
+      "white": 0.001,
+      "brown": 0.001
+    },
+    "bands": {
+      "headwear": "brown",
+      "top": "dark gray",
+      "bottom": "blue",
+      "footwear": "dark brown"
+    },
+    "source": "measured",
+    "wear": "Wearing ushanka (a fur hat with ear flaps) in brown, a dark gray top, blue trousers, dark brown shoes. The black and dark red appear only as small details.",
     "accents": [
       {
-        "colour": "grey",
+        "colour": "black",
         "item": "a small detail"
       },
       {
-        "colour": "brown",
-        "item": "a small detail"
-      },
-      {
-        "colour": "red",
+        "colour": "dark red",
         "item": "a small detail"
       }
     ],
     "never": [
-      "grey sleeves",
-      "grey arms",
-      "grey belt",
-      "grey shorts",
-      "brown trousers",
-      "brown legs",
-      "brown belt",
-      "brown shorts",
-      "red sleeves",
-      "red arms",
-      "red trousers",
-      "red legs",
-      "red belt",
-      "red shorts"
+      "black sleeves",
+      "black arms",
+      "black trousers",
+      "black legs",
+      "dark red sleeves",
+      "dark red arms",
+      "dark red trousers",
+      "dark red legs"
     ],
-    "colours": {},
-    "bands": {},
     "paint": {
       "outer": [
-        54,
-        32,
-        15
+        81,
+        75,
+        76
       ],
       "lower": [
-        63,
-        63,
-        63
+        104,
+        114,
+        137
       ],
       "shoes": [
-        20,
-        20,
-        20
+        61,
+        34,
+        23
       ],
       "hair": "brown",
-      "accents": [
-        {
-          "item": "hat",
-          "colour": "brown"
-        },
-        {
-          "item": "tie",
-          "colour": "red"
-        }
-      ]
-    },
-    "source": "vlm"
+      "accents": []
+    }
   }
 }

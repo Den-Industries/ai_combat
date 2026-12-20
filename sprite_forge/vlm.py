@@ -11,6 +11,8 @@ import io
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -19,7 +21,7 @@ from PIL import Image
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-OLLAMA = "http://127.0.0.1:11434"
+OLLAMA = os.environ.get("SPRITE_OLLAMA", "http://127.0.0.1:11434")
 MODEL = os.environ.get("SPRITE_VLM_MODEL", "qwen2.5vl:3b")
 SIDE = 448   # a smaller picture = fewer vision tokens = faster, enough to name garments and colours
 
@@ -52,7 +54,15 @@ def _chat(image: Path, prompt: str, tokens: int = 400) -> dict | None:
             "messages": [{"role": "user", "content": prompt, "images": [base64.b64encode(buf.getvalue()).decode()]}],
             "options": {"temperature": 0.1, "num_ctx": 4096, "num_predict": tokens}}
     req = urllib.request.Request(f"{OLLAMA}/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"})
-    text = json.loads(urllib.request.urlopen(req, timeout=600).read())["message"]["content"]
+    for wait in (10, 20, 30, 0):
+        try:
+            text = json.loads(urllib.request.urlopen(req, timeout=600).read())["message"]["content"]
+            break
+        except urllib.error.HTTPError as e:
+            # 500: Ollama could not load the model - the memory ComfyUI has just given back is not free yet (16 GB machine)
+            if e.code != 500 or not wait:
+                raise
+            time.sleep(wait)
     match = re.search(r"\{.*\}", text, re.DOTALL)
     try:
         return json.loads(match.group(0)) if match else None

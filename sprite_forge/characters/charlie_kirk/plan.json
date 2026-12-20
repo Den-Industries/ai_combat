@@ -192,5 +192,29 @@
       ]
     },
     "source": "vlm"
+  },
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "avoid": [
+    "armor",
+    "cape",
+    "sword",
+    "weapon",
+    "mask",
+    "helmet",
+    "wings",
+    "tail",
+    "tail"
+  ],
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.0,
+    "arms": 1.0,
+    "width": 1.0,
+    "torso": 1.0
   }
 }

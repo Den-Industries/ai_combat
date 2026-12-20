@@ -2,38 +2,11 @@
   "description": "Pikachu",
   "seed": 3004,
   "image_description": "Pikachu",
-  "context": "Pikachu is a Pokémon species in Nintendo and Game Freak's Pokémon media franchise, and the franchise's mascot. First introduced in the video games Pokémon Red and Blue, it was created by Atsuko Nishida at the request of lead designer Ken Sugimori, with the design finalized by Sugimori. Since Pikachu's debut, it has appeared in multiple games including Pokémon Go and the Pokémon Trading Card Game, as well as various merchandise.",
   "catchphrase": "Thunder striking, battle's nigh!",
-  "enriched_description": "Pikachu, Pikachu has a yellow mouse body with a lightning bolt on its back",
-  "nonhuman": true,
-  "features": [],
   "photos": [
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\pikachu\\web_reference_0.png",
-    "D:\\Projects\\ai_combat\\sprite_forge\\references\\pikachu\\web_reference_1.png"
+    "D:\\ai_combat\\sprite_forge\\references\\pikachu\\web_reference_0.png",
+    "D:\\ai_combat\\sprite_forge\\references\\pikachu\\web_reference_1.png"
   ],
-  "shared_trait": null,
-  "base_description": "Pikachu, Pikachu has a yellow mouse body with a lightning bolt on its back",
-  "monochrome": false,
-  "spec": {
-    "gender": "none",
-    "age": "",
-    "build": "",
-    "face": "",
-    "hair": "",
-    "headwear": "",
-    "top_color": "",
-    "top_item": "",
-    "bottom_color": "",
-    "bottom_item": "",
-    "footwear_color": "",
-    "footwear_item": "",
-    "skin_or_fur": "",
-    "mode": "grounded",
-    "accessories": []
-  },
-  "iconic_look": "Pikachu is always drawn as a yellow mouse with a red lightning bolt on its back, no helmet or mask, and a signature ball cap.",
-  "face_covered": false,
-  "identity": "Pikachu, Pikachu has a yellow mouse body with a lightning bolt on its back. Pikachu is always drawn as a yellow mouse with a red lightning bolt on its back, no helmet or mask, and a signature ball cap.",
   "special_attack": {
     "name": "Thunderbolt Surge",
     "pose_description": "Pikachu charges, holding its lightning bolt in both fists, arcs of blue electricity crackling and glowing intensely around its body."
@@ -64,7 +37,7 @@
     "archetype": "heroic_human",
     "gender": "male"
   },
-  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\pikachu\\voice\\catchphrase.wav",
+  "voice": "D:\\ai_combat\\sprite_forge\\characters\\pikachu\\voice\\catchphrase.wav",
   "special_voices": {
     "ultimate": "voice/special_ultimate.wav",
     "neutral": "voice/special_neutral.wav",
@@ -88,91 +61,149 @@
     ]
   },
   "faces": [],
-  "look_reference": {
-    "clothes": [
-      {
-        "item": "suit jacket",
-        "colour": "yellow",
-        "sleeves": "none"
-      },
-      {
-        "item": "pants",
-        "colour": "yellow",
-        "sleeves": "none"
-      }
-    ],
-    "accessories": [
-      {
-        "item": "belt",
-        "colour": "brown",
-        "where": "waist"
-      },
-      {
-        "item": "tie",
-        "colour": "red",
-        "where": "chest"
-      }
-    ],
-    "hair": "yellow short",
-    "shoes": "brown",
+  "context": "Pikachu is a Pokémon species in Nintendo and Game Freak's Pokémon media franchise, and the franchise's mascot. First introduced in the video games Pokémon Red and Blue, it was created by Atsuko Nishida at the request of lead designer Ken Sugimori, with the design finalized by Sugimori. Since Pikachu's debut, it has appeared in multiple games including Pokémon Go and the Pokémon Trading Card Game, as well as various merchandise.",
+  "enriched_description": "Pikachu",
+  "nonhuman": true,
+  "features": [],
+  "shared_trait": null,
+  "base_description": "Pikachu",
+  "monochrome": false,
+  "spec": {
+    "gender": "none",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "Pikachu is a small, yellow, mouse-like creature with long ears tipped in black, red cheek pouches, and a lightning-bolt-shaped tail.",
+  "face_covered": false,
+  "identity": "Pikachu. Pikachu is a small, yellow, mouse-like creature with long ears tipped in black, red cheek pouches, and a lightning-bolt-shaped tail.",
+  "look": {
+    "clothes": [],
+    "accessories": [],
+    "hair": "None None",
+    "shoes": "none",
     "source": "vlm",
     "photos": 1
   },
+  "avoid": [
+    "clothes",
+    "shoes",
+    "loincloth",
+    "cape",
+    "hat",
+    "gloves",
+    "armor",
+    "jewelry",
+    "tail growing from the back",
+    "tail growing from the shoulders",
+    "tail on the head"
+  ],
+  "extras": {
+    "tail": "long",
+    "ears": "long",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 1.25,
+    "legs": 0.9,
+    "arms": 0.9,
+    "width": 0.92,
+    "torso": 1.0
+  },
+  "look_reference": {},
   "sheet_prompts": {
-    "wear": "Wearing a yellow suit jacket, a yellow pants, a brown belt on the waist, a red tie on the chest, yellow short hair, brown shoes.",
+    "colours": {
+      "skin": 0.735,
+      "light yellow": 0.101,
+      "gray": 0.069,
+      "dark gray": 0.033,
+      "brown": 0.023,
+      "dark brown": 0.014,
+      "black": 0.013,
+      "yellow": 0.013
+    },
+    "bands": {
+      "headwear": "light yellow",
+      "top": "light yellow",
+      "bottom": "light yellow",
+      "footwear": "light yellow"
+    },
+    "source": "measured",
+    "wear": "Wearing light yellow hair, a light yellow top, light yellow trousers, light yellow shoes. The gray, dark gray, brown, dark brown and black appear only as small details.",
     "accents": [
+      {
+        "colour": "gray",
+        "item": "a small detail"
+      },
+      {
+        "colour": "dark gray",
+        "item": "a small detail"
+      },
       {
         "colour": "brown",
         "item": "a small detail"
       },
       {
-        "colour": "red",
+        "colour": "dark brown",
+        "item": "a small detail"
+      },
+      {
+        "colour": "black",
         "item": "a small detail"
       }
     ],
     "never": [
+      "gray sleeves",
+      "gray arms",
+      "gray trousers",
+      "gray legs",
+      "dark gray sleeves",
+      "dark gray arms",
+      "dark gray trousers",
+      "dark gray legs",
       "brown sleeves",
       "brown arms",
       "brown trousers",
       "brown legs",
-      "brown shorts",
-      "red sleeves",
-      "red arms",
-      "red trousers",
-      "red legs",
-      "red belt",
-      "red shorts"
+      "dark brown sleeves",
+      "dark brown arms",
+      "dark brown trousers",
+      "dark brown legs",
+      "black sleeves",
+      "black arms",
+      "black trousers",
+      "black legs"
     ],
-    "colours": {},
-    "bands": {},
     "paint": {
       "outer": [
-        244,
-        225,
-        115
+        249,
+        237,
+        150
       ],
       "lower": [
-        247,
-        228,
-        117
+        250,
+        235,
+        145
       ],
       "shoes": [
-        175,
-        134,
-        70
+        229,
+        210,
+        134
       ],
       "hair": "yellow",
-      "accents": [
-        {
-          "item": "belt",
-          "colour": "brown"
-        },
-        {
-          "item": "tie",
-          "colour": "red"
-        }
-      ]
-    },
-    "source": "vlm"
+      "accents": []
+    }
   }
 }

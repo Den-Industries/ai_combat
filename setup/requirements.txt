@@ -1,0 +1,11 @@
+# Installed by install.ps1 into the portable Python of ComfyUI (ComfyUI_windows_portable/python_embeded),
+# on top of what ComfyUI itself ships (torch, numpy, safetensors, av ...).
+pygame==2.6.1
+piper-tts==1.7.0
+pymunk==7.3.1
+scipy
+onnx
+onnxruntime
+insightface==2.1
+scikit-image
+opencv-python

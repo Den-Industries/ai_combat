@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 import shutil
+import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -15,8 +16,9 @@ import urllib.request
 import uuid
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent   # the project folder: ComfyUI and the environments lie next to sprite_forge
 COMFY_HOST = "127.0.0.1:8188"
-COMFY_INPUT_DIR = Path(os.environ.get("SPRITE_COMFY_DIR", r"D:/Projects/ai_combat/ComfyUI_windows_portable")) / "ComfyUI/input"
+COMFY_INPUT_DIR = Path(os.environ.get("SPRITE_COMFY_DIR", ROOT / "ComfyUI_windows_portable")) / "ComfyUI/input"
 CLIENT_ID = "sprite_forge"   # every prompt is queued under this id: the dashboard listens under it and sees the progress
 DEFAULT_TIMEOUT = 900   # seconds to wait for one workflow; a cold start loads ~10 GB of models
 
@@ -125,7 +127,7 @@ def _background_removal_workflow(image_filename: str) -> dict:
 def _defringe_file(path: Path) -> None:
     import sprites
     from PIL import Image
-    sprites.defringe(sprites.strip_halo(Image.open(path))).save(path)
+    sprites.defringe(sprites.strip_rim(sprites.strip_halo(Image.open(path)))).save(path)
 
 
 def remove_background(image_path: Path, out_path: Path) -> Path:
@@ -158,24 +160,29 @@ def remove_backgrounds(pairs: list) -> list[Path]:
 # --------------------------------------------------------------------------------- resilience
 # The machine this runs on: the paths and flags come from the environment (SPRITE_COMFY_DIR, SPRITE_PYTHON,
 # SPRITE_COMFY_FLAGS) so that the same code runs on the 6 GB laptop and on the 24 GB server.
-COMFY_DIR = Path(os.environ.get("SPRITE_COMFY_DIR", r"D:/Projects/ai_combat/ComfyUI_windows_portable"))
+COMFY_DIR = Path(os.environ.get("SPRITE_COMFY_DIR", ROOT / "ComfyUI_windows_portable"))
 COMFY_LOG = COMFY_DIR / "comfyui_boot.log"
-ZENV_PYTHON = Path(os.environ.get("SPRITE_PYTHON", r"D:/Projects/ai_combat/zenv/Scripts/python.exe"))
-# the default is the 6 GB machine of the player: the UNet in fp8 (bench.py on the RTX 4050 laptop: a sheet 98 -> 73 s, a special 91 -> 53 s, the
-# pictures look the same as in fp16); the 24 GB server overrides it (run_script.cmd: --highvram, fp16 is faster there)
-COMFY_FLAGS = os.environ.get("SPRITE_COMFY_FLAGS", "--disable-pinned-memory --fp8_e4m3fn-unet").split()
+# the pipeline's Python: the dev machine's `zenv` when there is one, else the portable one of ComfyUI (install.bat puts all in there)
+ZENV_PYTHON = Path(os.environ.get("SPRITE_PYTHON") or next(
+    (p for p in (ROOT / "zenv/Scripts/python.exe", COMFY_DIR / "python_embeded/python.exe") if p.exists()), ROOT / "zenv/Scripts/python.exe"))
+# the default is the player's machine (6 GB card, 16 GB RAM) that must stay usable while a fighter is drawn: the weights are the fp8/fp16
+# copies (sdxl.py: half the RAM of the originals, the pictures look the same), --cache-ram 4 drops cached models before free RAM falls
+# under 4 GB (without it SDXL + two ControlNets + CLIP-Vision took 16-18 GB and Windows swapped), no pinned memory (it crashed this
+# machine). A big card may override it (SPRITE_COMFY_FLAGS=--highvram).
+COMFY_FLAGS = os.environ.get("SPRITE_COMFY_FLAGS", "--disable-pinned-memory --fp8_e4m3fn-unet --fp8_e4m3fn-text-enc --cache-ram 4").split()
+# the generation runs below normal priority: the desktop and the game stay responsive, SDXL takes what is left
+BACKGROUND = getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0)
 
 
 def ensure_server(wait: int = 300) -> None:
     """Start ComfyUI when it is not running (it has been killed by the OS and by the desktop app in the middle
-    of long batches) and wait until it answers. It runs in the `zenv` environment (torch 2.8, nunchaku);
+    of long batches) and wait until it answers. It runs on ZENV_PYTHON (zenv, else the portable Python);
     --disable-pinned-memory: pinned host memory crashed it on this 16 GB machine."""
     if server_up():
         return
-    import subprocess
     print("ComfyUI is down - starting it", flush=True)
     log = open(COMFY_LOG, "ab")
-    flags = getattr(subprocess, "DETACHED_PROCESS", 0) | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
+    flags = getattr(subprocess, "DETACHED_PROCESS", 0) | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0) | BACKGROUND
     subprocess.Popen([str(ZENV_PYTHON), "-s", str(COMFY_DIR / "ComfyUI/main.py"), *COMFY_FLAGS],
                      cwd=str(COMFY_DIR), stdout=log, stderr=subprocess.STDOUT, creationflags=flags)
     deadline = time.time() + wait
@@ -184,6 +191,17 @@ def ensure_server(wait: int = 300) -> None:
             return
         time.sleep(3)
     raise RuntimeError("ComfyUI did not come up")
+
+
+def stop_server() -> None:
+    """Stop ComfyUI (the game does it when a fighter is done: the models it keeps would hold ~10 GB of a 16 GB machine)."""
+    if os.name != "nt" or not server_up():
+        return
+    port = COMFY_HOST.rsplit(":", 1)[1]
+    out = subprocess.run(["netstat", "-ano", "-p", "TCP"], capture_output=True, text=True, errors="ignore").stdout
+    pids = {line.split()[-1] for line in out.splitlines() if f":{port} " in line and "LISTEN" in line.upper()}
+    for pid in pids:
+        subprocess.run(["taskkill", "/T", "/F", "/PID", pid], capture_output=True)
 
 
 def resilient(fn, *args, retries: int = 3, **kwargs):

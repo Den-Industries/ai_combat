@@ -1,0 +1,188 @@
+{
+  "description": "Якубович из шоу Поле Чудес",
+  "seed": 2755,
+  "image_description": "Jakubovich from the show Jeopardy!",
+  "context": "Капитал-шоу «По́ле чуде́с» — советская и российская телеигра, выходящая каждую пятницу в 19:45 на ОРТ/«Первом канале» и являющаяся частичным аналогом американской телевизионной программы «Колесо Фортуны». Программа была создана телекомпанией ВИD и выходит в эфир с 1990 года. Её первым ведущим был Владислав Листьев, с 1991 года её ведущим является Леонид Якубович, который занимает должность художественного руководителя программы.",
+  "catchphrase": "Let's spin the wheel!",
+  "enriched_description": "Jakubovich from the show Jeopardy!",
+  "nonhuman": true,
+  "features": [],
+  "photos": [
+    "D:\\Projects\\ai_combat\\sprite_forge\\references\\yakubovich_iz_shou_pole_chudes\\web_reference_0.png"
+  ],
+  "shared_trait": null,
+  "base_description": "Jakubovich from the show Jeopardy!",
+  "monochrome": false,
+  "spec": {
+    "gender": "none",
+    "age": "",
+    "build": "",
+    "face": "",
+    "hair": "",
+    "headwear": "",
+    "top_color": "",
+    "top_item": "",
+    "bottom_color": "",
+    "bottom_item": "",
+    "footwear_color": "",
+    "footwear_item": "",
+    "skin_or_fur": "",
+    "mode": "grounded",
+    "accessories": []
+  },
+  "iconic_look": "",
+  "face_covered": false,
+  "identity": "Jakubovich from the show Jeopardy!.",
+  "extras": {
+    "tail": "none",
+    "ears": "normal",
+    "horns": false,
+    "wings": false
+  },
+  "proportions": {
+    "head": 1.0,
+    "legs": 1.0,
+    "arms": 1.0,
+    "width": 1.0,
+    "torso": 1.0
+  },
+  "avoid": [
+    "tail"
+  ],
+  "special_attack": {
+    "name": "Flame Throw",
+    "pose_description": "Leonid raises his hands, flames erupt from his megaphone as he shouts, red fire arcs in a wide arc."
+  },
+  "special_moves": [
+    {
+      "name": "Flame Thrower",
+      "pose_description": "Leonid raises his right hand, a flame-throwing megaphone erupts from his palm, blasting a fiery beam forward."
+    },
+    {
+      "name": "Wheel Rush",
+      "pose_description": "Leonid crouches, right hand extended, spinning wheel of fortune erupting from his palm, crashing forward."
+    },
+    {
+      "name": "Skyward Swing",
+      "pose_description": "Leonid leaps high into the air, his left hand holding a giant spinning wheel, sending it spiraling upwards."
+    },
+    {
+      "name": "Earthquake Slam",
+      "pose_description": "Leonid stands firm, raising both hands, and the ground beneath him rumbles as giant stone fists emerge, smashing the area around him."
+    }
+  ],
+  "particle": {
+    "noun": "Money Bag",
+    "parts": ""
+  },
+  "voice_type": {
+    "archetype": "heroic_human",
+    "gender": "male"
+  },
+  "voice": "D:\\Projects\\ai_combat\\sprite_forge\\characters\\yakubovich_iz_shou_pole_chudes\\voice\\catchphrase.wav",
+  "special_voices": {
+    "ultimate": "voice/special_ultimate.wav",
+    "neutral": "voice/special_neutral.wav",
+    "side": "voice/special_side.wav",
+    "up": "voice/special_up.wav",
+    "down": "voice/special_down.wav"
+  },
+  "meme": null,
+  "sounds": {
+    "query": "Чудес",
+    "files": [
+      "1_vrashchaite-baraban-p-ch.wav",
+      "2_aaaaaavtomobiiiil.wav",
+      "3_pobeditel-pole-chudes.wav"
+    ]
+  },
+  "look": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "black",
+        "sleeves": "long"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "tie",
+        "colour": "black",
+        "where": "chest"
+      }
+    ],
+    "hair": "black short",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 1
+  },
+  "look_reference": {
+    "clothes": [
+      {
+        "item": "suit jacket",
+        "colour": "beige",
+        "sleeves": "long"
+      },
+      {
+        "item": "pants",
+        "colour": "beige",
+        "sleeves": "none"
+      }
+    ],
+    "accessories": [
+      {
+        "item": "tie",
+        "colour": "red",
+        "where": "chest"
+      }
+    ],
+    "hair": "none none",
+    "shoes": "black",
+    "source": "vlm",
+    "photos": 1
+  },
+  "sheet_prompts": {
+    "wear": "Wearing a black suit jacket, a red tie on the chest, black short hair, black shoes.",
+    "accents": [
+      {
+        "colour": "red",
+        "item": "a small detail"
+      }
+    ],
+    "never": [
+      "red sleeves",
+      "red arms",
+      "red trousers",
+      "red legs",
+      "red belt",
+      "red shorts"
+    ],
+    "colours": {},
+    "bands": {},
+    "paint": {
+      "outer": [
+        253,
+        244,
+        225
+      ],
+      "lower": [
+        253,
+        240,
+        207
+      ],
+      "shoes": [
+        64,
+        57,
+        59
+      ],
+      "hair": "black",
+      "accents": [
+        {
+          "item": "tie",
+          "colour": "red"
+        }
+      ]
+    },
+    "source": "vlm"
+  }
+}
